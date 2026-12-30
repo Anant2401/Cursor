@@ -1,0 +1,29 @@
+name: Tell search engines about changed pages
+
+# IndexNow is free and needs no account. Bing and some other engines use it. Google does not.
+on:
+  push:
+    branches: [main]
+    paths: ["**.html", "sitemap.xml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for the website to update
+        run: sleep 180
+      - name: Send the sitemap addresses
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          key = "7c1f0b6e9d3a4e52b8a6d0c4f2e19b35"
+          urls = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml").read())
+          body = json.dumps({"host": "pehchaancareers.in", "key": key, "keyLocation": f"https://pehchaancareers.in/{key}.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", body, {"Content-Type": "application/json; charset=utf-8"})
+          print(len(urls), "addresses, answer:", urllib.request.urlopen(req, timeout=30).status)
+          PY

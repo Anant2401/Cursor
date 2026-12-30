@@ -14,6 +14,13 @@
       a.rel = "noopener noreferrer";
       a.textContent = "Chat on WhatsApp";
       card.appendChild(a);
+      var s = document.createElement("a");
+      s.className = "pc-wa pc-wa-share";
+      s.href = "https://wa.me/?text=" + encodeURIComponent(tool + ": a free tool for students. No login. " + location.origin + location.pathname);
+      s.target = "_blank";
+      s.rel = "noopener noreferrer";
+      s.textContent = "Share this tool with a friend";
+      card.appendChild(s);
     });
   });
 })();
