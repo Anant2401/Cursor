@@ -107,6 +107,20 @@ function initCareerToolsSection() {
   let startHereToolKeys = null;
 
   const toolInsights = {
+    myplan: {
+      bestFor: "Any student who wants one clear plan to show at home",
+      time: "1 minute",
+      output: "A one-page plan to print or send on WhatsApp",
+      highlights: [
+        "Shows your main path and your backup side by side",
+        "Adds the form dates for your goal",
+        "Saves on your own phone. We do not receive your answers",
+      ],
+      pairsWith: [
+        { label: "Career Assessment", href: "Tools/pehchaan_career_assessment.html" },
+        { label: "Deadline Calendar", href: "Tools/pehchaan_deadline_calendar.html" },
+      ],
+    },
     deadlines: {
       bestFor: "Anyone filling exam or scholarship forms this year",
       time: "1-2 minutes",
@@ -504,6 +518,7 @@ function initStartHere() {
     roi: "ROI & Reality Bridge",
     financing: "Financing & EMI",
     deadlines: "Deadline Calendar",
+    myplan: "My Plan",
     scholarship: "Scholarship Finder",
     roadmap: "Exam Roadmap",
     planb: "Plan B",
@@ -615,7 +630,7 @@ function initStartHere() {
   };
 
   const slideIds = ["path-slide-q1", "path-slide-q2", "path-slide-result"];
-  const stepPercent = { "path-slide-q1": 25, "path-slide-q2": 75, "path-slide-result": 100 };
+  const stepPercent = { "path-slide-q1": 0, "path-slide-q2": 50, "path-slide-result": 100 };
 
   const setActiveSlide = (slideId) => {
     const current = document.querySelector(".pathfinder-slide.is-active");
@@ -631,7 +646,9 @@ function initStartHere() {
       el.classList.remove("is-leaving");
       el.classList.add("is-active");
     });
-    progressFill.style.width = `${stepPercent[slideId] || 25}%`;
+    progressFill.style.width = `${stepPercent[slideId] ?? 0}%`;
+    const step = document.getElementById("pathfinder-step");
+    if (step) step.textContent = { "path-slide-q1": "Question 1 of 2", "path-slide-q2": "Question 2 of 2" }[slideId] || "Done";
   };
 
   const renderResult = (toolKey, toolOverride) => {
@@ -932,6 +949,9 @@ initNavScrollSpy();
 
 const contactForm = document.getElementById("contact-form");
 if (contactForm) {
+  // The form server sleeps when idle and takes up to a minute to start, so wake it while the student types.
+  contactForm.addEventListener("focusin", () => { fetch(`${API_BASE}/health`).catch(() => {}); }, { once: true });
+
   contactForm.addEventListener("submit", async (e) => {
     e.preventDefault();
     const formData = new FormData(contactForm);
@@ -955,7 +975,7 @@ if (contactForm) {
       contactForm.reset();
     } catch (error) {
       if (saveNote) {
-        saveNote.textContent = `${error.message} Your message is still in the form. You can also email us: `;
+        saveNote.textContent = `${error.message} Your message is still in the form. You can also WhatsApp us, or email `;
         const mail = document.createElement("a");
         mail.href = `mailto:hello.pehchaan@gmail.com?subject=${encodeURIComponent("Career guidance: " + (payload.name || ""))}&body=${encodeURIComponent(payload.message || "")}`;
         mail.textContent = "hello.pehchaan@gmail.com";

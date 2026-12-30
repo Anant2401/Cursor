@@ -17,7 +17,8 @@
     ,
     collegeFinder: "pehchaan_college_finder.html",
     deadlines: "pehchaan_deadline_calendar.html",
-    scholarship: "pehchaan_scholarship_finder.html"
+    scholarship: "pehchaan_scholarship_finder.html",
+    myPlan: "pehchaan_my_plan.html"
   };
 
   function u(fileKey, params) {

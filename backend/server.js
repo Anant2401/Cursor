@@ -358,14 +358,22 @@ app.post("/api/contact/submit", formLimiter, async (req, res) => {
         current_qualification,
         message,
       };
-      fetch(process.env.GOOGLE_SHEET_WEBHOOK_URL, {
+      // This server's disk is temporary, so the Sheet is the real record: never report success without it.
+      const saved = await fetch(process.env.GOOGLE_SHEET_WEBHOOK_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(sheetPayload),
-      }).catch(() => null);
+        signal: AbortSignal.timeout(20000),
+      }).then((r) => r.ok, () => false);
+      if (!saved) {
+        console.error("Contact form: Google Sheet did not accept the row");
+        return res.status(502).json({ message: "We could not save your message just now." });
+      }
+    } else {
+      console.warn("Contact form: GOOGLE_SHEET_WEBHOOK_URL is not set, so leads are kept only on temporary disk");
     }
 
-    res.json({ message: "Contact form submitted successfully." });
+    res.json({ message: "Thank you. We have your message and will write back soon." });
   } catch (error) {
     res.status(500).json({ message: "Could not submit contact form." });
   }
