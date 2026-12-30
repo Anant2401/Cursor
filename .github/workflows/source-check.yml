@@ -19,18 +19,23 @@ jobs:
           node-version: "20"
       - name: Download official sources
         run: node scripts/source-check.cjs
+      - name: Show the report
+        run: cat data-sources/CHANGES.md | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Open review pull request if anything changed
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git diff --quiet -- data-sources/manifest.json; then
+          # Stage first: on the first run the manifest is a new file that plain "git diff" would miss.
+          git add data-sources/manifest.json
+          if git diff --cached --quiet; then
             echo "No source changed."; exit 0
           fi
-          BRANCH="data-check/$(date +%F)"
+          BRANCH="data-check/$(date +%F)-${GITHUB_RUN_NUMBER}"
           git config user.name "pehchaan-source-check"
           git config user.email "actions@users.noreply.github.com"
           git checkout -b "$BRANCH"
           git add data-sources
           git commit -m "Source check: changed official sources"
           git push -u origin "$BRANCH"
-          gh pr create --base main --head "$BRANCH" --title "Source check: changed official sources ($(date +%F))" --body-file data-sources/CHANGES.md --draft || true
+          gh pr create --base main --head "$BRANCH" --title "Source check: changed official sources ($(date +%F))" --body-file data-sources/CHANGES.md
