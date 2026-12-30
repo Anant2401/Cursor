@@ -9,3 +9,4 @@ a{color:#085041;font-weight:600}a:focus-visible{outline:2px solid #ef9f27;outlin
 .pg-foot{background:#1a1a2e;color:#fff;text-align:center;padding:24px 20px;font-size:14.5px}.pg-foot a{color:#fff;font-weight:400;display:inline-block;padding:8px 10px}
 @media(min-width:640px){.go{grid-template-columns:1fr 1fr}}
 @media(max-width:639px){.tbl table{min-width:0}.tbl tr:first-child{display:none}.tbl tr,.tbl td{display:block}.tbl tr{padding:12px 14px;border-bottom:1px solid #d1e8df}.tbl td{padding:0;border:0}.tbl td:first-child{font-weight:600}.tbl td:nth-child(2){color:#3d5a53;font-size:14px}}
+.helpbox{background:#fff;border:2px solid #1d9e75;border-radius:16px;padding:18px 20px;margin:18px 0}.helpbox p:last-child{margin:0;font-size:15px}.pg blockquote{background:#e1f5ee;border-radius:12px;padding:14px 18px;margin:0 0 12px}
