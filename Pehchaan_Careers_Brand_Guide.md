@@ -242,7 +242,7 @@ Very average student in school. Got through 10th. Wanted Commerce — ended up i
 |---|---|---|
 | SSC CGL 2026 vacancies (notification, May 2026) | 12,256 (may change) | SSC notification, via news reports |
 | Active vacancies on NCS portal (15 July 2026) | 17.68 lakh | PIB, Ministry of Labour and Employment |
-| Graduates in jobs matching their degree | 8.25% | NITI Aayog, Reimagining Skilling (Aug 2026) |
+| Graduates in jobs matching their degree | 8.25% | NITI Aayog report |
 | SSC CGL 2024 applicants | Not verified: do not use | Remove until an official figure is found |
 | CG urban youth unemployment (15–29) | 21% | CMIE 2024 |
 | CG workforce in agriculture | 67% | PLFS 2023-24 |
