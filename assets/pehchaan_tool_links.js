@@ -199,10 +199,10 @@
     if (!linksInnerHtml) return "";
     return (
       '<div class="pehchaan-journey-next" style="margin-top:14px;padding:14px 16px;background:linear-gradient(135deg,#FAF6EE,#FFF9F0);border:1.5px solid rgba(232,165,74,0.45);border-radius:14px;">' +
-      '<div style="font-size:11px;font-weight:700;color:#085041;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">' +
+      '<div style="font-size:12px;font-weight:700;color:#085041;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:6px;">' +
       (title || "Continue with other tools") +
       "</div>" +
-      '<p style="font-size:11px;color:#64748B;margin-bottom:10px;line-height:1.55;">Links pass context when we know it — you can still change everything on the next page.</p>' +
+      '<p style="font-size:12px;color:#64748B;margin-bottom:10px;line-height:1.55;">Links pass context when we know it — you can still change everything on the next page.</p>' +
       '<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">' +
       linksInnerHtml +
       "</div></div>"

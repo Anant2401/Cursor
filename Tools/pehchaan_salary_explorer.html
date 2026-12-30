@@ -12,6 +12,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Career & Salary Explorer – Pehchaan Careers</title>
+<meta name="description" content="See what 58 careers pay in India, which stream they need and how long they take to enter.">
+<link rel="canonical" href="https://pehchaancareers.in/Tools/pehchaan_salary_explorer.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pehchaan Careers">
+<meta property="og:title" content="Career & Salary Explorer – Pehchaan Careers">
+<meta property="og:description" content="See what 58 careers pay in India, which stream they need and how long they take to enter.">
+<meta property="og:url" content="https://pehchaancareers.in/Tools/pehchaan_salary_explorer.html">
+<meta property="og:image" content="https://pehchaancareers.in/assets/pehchaan_og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='10' fill='%23085041'/><path d='M8 22 A12 12 0 0 1 32 22 Z' fill='%23EF9F27'/><path d='M6 36 L20 24 L34 36' stroke='%231D9E75' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/pehchaan_tool_ui.css">
@@ -67,7 +78,7 @@
   .topbar-logo { width: 40px; height: 40px; background: var(--teal-dark); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .topbar-logo svg { width: 24px; height: 24px; }
   .topbar-name { font-size: 15px; font-weight: 700; color: var(--teal-dark); }
-  .topbar-tag { font-size: 11px; color: var(--gray-text); }
+  .topbar-tag { font-size: 12px; color: var(--gray-text); }
   .topbar-back {
     display: flex; align-items: center; justify-content: center; flex-shrink: 0;
     width: 40px; height: 40px; border-radius: 12px;
@@ -85,17 +96,17 @@
   .hero-card { background: var(--teal-dark); border-radius: 22px; padding: 34px 28px; color: var(--white); margin-bottom: 16px; position: relative; overflow: hidden; }
   .hero-card::before { content: ''; position: absolute; top: -50px; right: -50px; width: 180px; height: 180px; background: rgba(255,255,255,.05); border-radius: 50%; }
   .hero-card::after { content: ''; position: absolute; bottom: -30px; right: 30px; width: 110px; height: 110px; background: rgba(239,159,39,.12); border-radius: 50%; }
-  .hero-tag { display: inline-block; background: rgba(239,159,39,.2); border: 1px solid rgba(239,159,39,.4); color: var(--amber); font-size: 11px; font-weight: 600; padding: 4px 14px; border-radius: 20px; margin-bottom: 16px; letter-spacing: .03em; }
+  .hero-tag { display: inline-block; background: rgba(239,159,39,.2); border: 1px solid rgba(239,159,39,.4); color: var(--amber); font-size: 12px; font-weight: 600; padding: 4px 14px; border-radius: 20px; margin-bottom: 16px; letter-spacing: .03em; }
   .hero-card h1 { font-size: 26px; font-weight: 700; line-height: 1.25; margin-bottom: 10px; }
   .hero-card h1 span { color: var(--amber); }
   .hero-card p { font-size: 13px; opacity: .85; line-height: 1.75; margin-bottom: 22px; }
   .hero-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin: 18px 0 0; }
   .hero-stat { background: rgba(255,255,255,.1); border-radius: 12px; padding: 14px 8px; text-align: center; border: 1px solid rgba(255,255,255,.12); }
   .hero-stat .v { font-size: 24px; font-weight: 700; color: var(--amber); }
-  .hero-stat .l { font-size: 11px; opacity: .75; margin-top: 2px; }
+  .hero-stat .l { font-size: 12px; opacity: .75; margin-top: 2px; }
 
   .card.filter-card .search-wrap { position: relative; margin-bottom: 6px; }
-  .search-input { width: 100%; padding: 12px 16px 12px 42px; border: 1.5px solid var(--border); border-radius: 14px; font-family: 'Poppins', sans-serif; font-size: 13px; color: var(--text); outline: none; transition: border-color .2s, box-shadow .2s; background: #fff; box-shadow: 0 1px 2px rgba(8,80,65,.04); }
+  .search-input { width: 100%; padding: 12px 16px 12px 42px !important; border: 1.5px solid var(--border); border-radius: 14px; font-family: 'Poppins', sans-serif; font-size: 13px; color: var(--text); outline: none; transition: border-color .2s, box-shadow .2s; background: #fff; box-shadow: 0 1px 2px rgba(8,80,65,.04); }
   .search-input:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(29,158,117,.12); background: var(--white); }
   .search-input::placeholder { color: #b0c4bb; }
   .search-icon { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); font-size: 16px; pointer-events: none; }
@@ -121,7 +132,7 @@
       padding-left: 8px;
     }
   }
-  .results-count { font-size: 11px; color: var(--gray-text); margin-top: 10px; }
+  .results-count { font-size: 12px; color: var(--gray-text); margin-top: 10px; }
 
   .career-grid { display: flex; flex-direction: column; gap: 12px; }
 
@@ -148,22 +159,22 @@
   .career-head-info { flex: 1; min-width: 0; }
   .career-name { font-size: 14px; font-weight: 700; color: var(--teal-dark); margin-bottom: 5px; }
   .career-tags-row { display: flex; flex-wrap: wrap; gap: 4px; }
-  .ctag { font-size: 10px; font-weight: 600; padding: 2px 8px; border-radius: 20px; }
+  .ctag { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 20px; }
   .ctag-stream { background: var(--teal-light); color: var(--teal-dark); border: 1px solid var(--teal); }
   .ctag-type { background: var(--amber-light); color: #7A4A00; border: 1px solid #F5C878; }
   .ctag-govt { background: var(--blue-light); color: #185FA5; border: 1px solid #85B7EB; }
   .ctag-creative { background: var(--purple-light); color: #3C3489; border: 1px solid #C4C0F5; }
   .salary-preview { text-align: right; flex-shrink: 0; padding-left: 8px; margin-left: auto; min-width: 0; }
   .salary-entry { font-size: 13px; font-weight: 700; color: var(--teal-dark); white-space: nowrap; }
-  .salary-entry-lbl { font-size: 10px; color: var(--gray-text); }
-  .career-chevron { font-size: 11px; color: var(--gray-text); margin-left: 6px; transition: transform .2s; flex-shrink: 0; }
+  .salary-entry-lbl { font-size: 12px; color: var(--gray-text); }
+  .career-chevron { font-size: 12px; color: var(--gray-text); margin-left: 6px; transition: transform .2s; flex-shrink: 0; }
   .career-chevron.open { transform: rotate(180deg); }
 
   .reality-row { display: flex; align-items: center; gap: 10px; padding: 0 20px 14px; }
-  .reality-label { font-size: 11px; color: var(--gray-text); font-weight: 500; min-width: 80px; }
+  .reality-label { font-size: 12px; color: var(--gray-text); font-weight: 500; min-width: 80px; }
   .reality-track { flex: 1; background: #F0F4F0; border-radius: 4px; height: 6px; overflow: hidden; }
   .reality-fill { height: 6px; border-radius: 4px; width: 0; transition: width 0.8s ease; }
-  .reality-score { font-size: 11px; font-weight: 700; min-width: 80px; text-align: right; }
+  .reality-score { font-size: 12px; font-weight: 700; min-width: 80px; text-align: right; }
 
   .career-body { display: none; border-top: 1px solid var(--teal-light); padding: 20px; }
   .career-body.open { display: block; }
@@ -171,21 +182,21 @@
   .salary-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-bottom: 16px; }
   .sal-box { border-radius: 12px; padding: 14px 10px; text-align: center; }
   .sal-box .sal-amt { font-size: 16px; font-weight: 700; margin-bottom: 3px; }
-  .sal-box .sal-lbl { font-size: 10px; font-weight: 500; opacity: .85; }
+  .sal-box .sal-lbl { font-size: 12px; font-weight: 500; opacity: .85; }
 
   .career-section { margin-bottom: 14px; }
-  .career-section h4 { font-size: 11px; font-weight: 700; color: var(--teal-dark); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 8px; }
+  .career-section h4 { font-size: 12px; font-weight: 700; color: var(--teal-dark); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 8px; }
   .career-section p { font-size: 12px; color: var(--gray-text); line-height: 1.75; }
   .insight-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:12px; }
   .insight-cell { background:var(--card-bg); border:1px solid var(--border); border-radius:10px; padding:9px 10px; }
-  .insight-k { font-size:10px; color:var(--gray-text); font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:2px; }
+  .insight-k { font-size:12px; color:var(--gray-text); font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:2px; }
   .insight-v { font-size:12px; color:var(--teal-dark); font-weight:600; line-height:1.45; }
   .career-section ul { list-style: none; display: flex; flex-direction: column; gap: 5px; }
   .career-section ul li { font-size: 12px; color: var(--text); line-height: 1.6; padding-left: 16px; position: relative; }
-  .career-section ul li::before { content: '→'; position: absolute; left: 0; color: var(--teal); font-size: 11px; top: 1px; }
+  .career-section ul li::before { content: '→'; position: absolute; left: 0; color: var(--teal); font-size: 12px; top: 1px; }
 
   .path-row { display: flex; gap: 7px; flex-wrap: wrap; }
-  .path-chip { font-size: 11px; font-weight: 500; padding: 4px 11px; border-radius: 20px; border: 1px solid var(--border); background: var(--card-bg); color: var(--text); }
+  .path-chip { font-size: 12px; font-weight: 500; padding: 4px 11px; border-radius: 20px; border: 1px solid var(--border); background: var(--card-bg); color: var(--text); }
 
   .honest-box { background: var(--amber-light); border: 1.5px solid #F5C878; border-radius: 12px; padding: 13px 16px; margin-bottom: 10px; }
   .honest-box p { font-size: 12px; color: #5A3200; line-height: 1.8; }
@@ -204,7 +215,7 @@
   .disclaimer-box p { font-size: 12px; color: var(--gray-text); line-height: 1.75; }
 
   .brand-footer { text-align: center; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--teal-light); }
-  .brand-footer p { font-size: 11px; color: var(--gray-text); line-height: 1.8; }
+  .brand-footer p { font-size: 12px; color: var(--gray-text); line-height: 1.8; }
   .brand-footer strong { color: var(--teal-dark); }
   .brand-tagline { font-size: 13px; font-weight: 600; color: var(--teal); margin-top: 4px; }
 
@@ -212,17 +223,18 @@
     .hero-card h1 { font-size: 22px; }
     .salary-grid { grid-template-columns: repeat(3,1fr); }
     .sal-box .sal-amt { font-size: 13px; }
-    .filter-btn { padding: 6px 10px; font-size: 11px; }
+    .filter-btn { padding: 6px 10px; font-size: 12px; }
     .career-head { gap: 10px; padding: 14px 14px 8px; }
     .career-head-info { flex: 1 1 160px; min-width: 0; }
     .salary-preview { flex: 1 1 100%; margin-left: 0; padding-left: 0; text-align: left; margin-top: 4px; }
     .career-body { padding: 16px; }
     .reality-row { padding: 0 14px 12px; }
   }
+.search-wrap .search-icon{z-index:1}
 </style>
 </head>
 <body class="pc-tool-ui">
-<div class="translate-strip no-print" style="display:flex;justify-content:flex-end;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 14px;background:#f8fafc;border-bottom:1px solid var(--border);font-size:11px;color:var(--gray-text);"><span>Translate this page</span><div id="google_translate_element"></div></div>
+<div class="translate-strip no-print" style="display:flex;justify-content:flex-end;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 14px;background:#f8fafc;border-bottom:1px solid var(--border);font-size:12px;color:var(--gray-text);"><span>Translate this page</span><div id="google_translate_element"></div></div>
 <div class="container">
 
   <div class="topbar">
@@ -332,7 +344,7 @@
     <div class="brand-tagline">Aapki pehchaan, aapki raah.</div>
     <p>This tool is brought to you by <strong>Pehchaan Careers</strong><br>
     hello.pehchaan@gmail.com &nbsp;·&nbsp; buddy@pehchaancareers.in &nbsp;·&nbsp; pehchaancareers.in</p>
-    <p class="brand-consultation" style="font-size:11px;color:#64748B;line-height:1.75;margin-top:12px;max-width:42rem;margin-left:auto;margin-right:auto;">This information is for discussion purposes only. Final decisions must be taken independently after consulting parents, guardians, teachers, and professional career counselors.</p>
+    <p class="brand-consultation" style="font-size:12px;color:#64748B;line-height:1.75;margin-top:12px;max-width:42rem;margin-left:auto;margin-right:auto;">This information is for discussion purposes only. Final decisions must be taken independently after consulting parents, guardians, teachers, and professional career counselors.</p>
   </div>
 
 </div>
@@ -942,7 +954,7 @@ function loadCareerData() {
     })
     .catch(function(err) {
       document.getElementById('career-grid').innerHTML =
-        '<div class="no-results"><p>Could not load career data. If you opened this file directly from disk, try serving the site over HTTP or open it from pehchaancareers.in.</p><p style="font-size:11px;margin-top:8px;color:#94a3b8">' +
+        '<div class="no-results"><p>Could not load career data. If you opened this file directly from disk, try serving the site over HTTP or open it from pehchaancareers.in.</p><p style="font-size:12px;margin-top:8px;color:#94a3b8">' +
         escapeHtml(String(err.message || err)) +
         '</p></div>';
       document.getElementById('results-count').textContent = 'Data failed to load';

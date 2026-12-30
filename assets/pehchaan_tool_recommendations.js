@@ -198,7 +198,7 @@
     html += '<div class="pehchaan-next-tools" style="margin-top:16px;margin-bottom:14px;display:block;width:100%;min-width:100%;flex:1 1 100%;box-sizing:border-box;">';
     html += '<div style="width:100%;box-sizing:border-box;padding:16px;background:linear-gradient(135deg,#FAF6EE,#FFF9F0);border:1.5px solid rgba(232,165,74,0.45);border-radius:14px;">';
     html += '<div style="font-size:12px;font-weight:800;color:#0E6B57;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:8px;">Continue exploring</div>';
-    html += '<div style="font-size:11px;color:#64748B;line-height:1.55;margin-bottom:10px;">Links pass context when we know it - you can still change everything on the next page.</div>';
+    html += '<div style="font-size:12px;color:#64748B;line-height:1.55;margin-bottom:10px;">Links pass context when we know it - you can still change everything on the next page.</div>';
     html += '<div style="display:flex;flex-wrap:wrap;gap:7px;align-items:stretch;">';
     quickLinks.forEach(function (q, idx) {
       var primaryPill = idx === 0;
@@ -216,8 +216,8 @@
       html += '<a style="display:inline-flex;align-items:center;justify-content:center;min-height:40px;max-width:100%;white-space:normal;line-height:1.3;padding:9px 12px;border-radius:10px;background:#fff;color:#085041;font-size:12px;font-weight:700;text-decoration:none;border:1.5px solid #085041;" href="' + esc(sec.href) + '">' + esc(sec.label) + ' -></a>';
     }
     html += '</div>';
-    html += '<div style="font-size:11px;color:#64748B;line-height:1.55;margin-bottom:8px;">' + esc(rec.primary.reason || "") + '</div>';
-    if (sec) html += '<div style="font-size:11px;color:#64748B;line-height:1.55;">' + esc(sec.reason || "") + "</div>";
+    html += '<div style="font-size:12px;color:#64748B;line-height:1.55;margin-bottom:8px;">' + esc(rec.primary.reason || "") + '</div>';
+    if (sec) html += '<div style="font-size:12px;color:#64748B;line-height:1.55;">' + esc(sec.reason || "") + "</div>";
     html += '</div>';
     html += "</div>";
     return html;

@@ -19,6 +19,16 @@
     name="description"
     content="Pehchaan Careers helps students of class 10th, 12th, and college choose the right career path through counselling, skill development, and guidance."
   />
+<link rel="canonical" href="https://pehchaancareers.in/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pehchaan Careers">
+<meta property="og:title" content="You worked hard. Nobody told you what to do next.">
+<meta property="og:description" content="Honest career guidance for students after Class 10, 12 and college. Find your stream, college, exam dates and scholarships.">
+<meta property="og:url" content="https://pehchaancareers.in/">
+<meta property="og:image" content="https://pehchaancareers.in/assets/pehchaan_og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -29,6 +39,7 @@
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://pehchaancareers.in/sitemap.xml" />
   <link rel="stylesheet" href="styles.css" />
   <script src="assets/pehchaan_journey.js"></script>
+  <script src="assets/pehchaan_exam_status.js"></script>
 </head>
 <body>
   <div class="translate-strip no-print" aria-label="Page language">
@@ -54,7 +65,9 @@
           <div class="nav-tools-menu" id="nav-tools-menu" role="menu" aria-label="Featured tools">
             <a href="Tools/pehchaan_career_assessment.html" role="menuitem">Career Assessment</a>
             <a href="Tools/pehchaan_stream_advisor.html" role="menuitem">Stream Advisor</a>
-            <a href="Tools/pehchaan_career_roi_reality_bridge.html" role="menuitem">Career ROI &amp; Reality Bridge</a>
+            <a href="Tools/pehchaan_college_finder.html" role="menuitem">College Finder</a>
+            <a href="Tools/pehchaan_deadline_calendar.html" role="menuitem">Deadline Calendar</a>
+            <a href="Tools/pehchaan_scholarship_finder.html" role="menuitem">Scholarship Finder</a>
             <a href="Tools/pehchaan_plan_b_strategy_builder.html" role="menuitem">Plan B Strategy Builder</a>
             <a href="Tools/parents-guide/index.html" role="menuitem">Parent's Guide</a>
             <a href="#tools" role="menuitem">All tools</a>
@@ -90,8 +103,8 @@
             </p>
 
             <div class="hero-cta-row">
-              <a href="#tools" class="btn-hero-primary">Explore Career Tools →</a>
-              <a href="#contact" class="btn-hero-secondary">Book a Session</a>
+              <a href="#start-here-card" class="btn-hero-primary">Find my next step →</a>
+              <a href="#tools" class="btn-hero-secondary">See all tools</a>
             </div>
 
             <div class="hero-trust-row">
@@ -112,31 +125,42 @@
 
           <!-- Right: Who we support cards -->
           <div class="hero-cards">
-            <div class="hero-support-label">Who we support</div>
+            <div class="hero-support-label">Start here: who are you?</div>
 
-            <div class="hero-card-item">
-              <div class="hc-icon" aria-hidden="true">🏫</div>
-              <div class="hc-content">
-                <div class="hc-title">After Class 10</div>
-                <div class="hc-desc">Stream choice, roadmap clarity, and what each option actually leads to.</div>
-              </div>
-            </div>
+            <a class="hero-card-item" href="#start-here-card" data-persona="school_9_10">
+              <span class="hc-icon" aria-hidden="true">🏫</span>
+              <span class="hc-content">
+                <span class="hc-title">I am in Class 9 or 10</span>
+                <span class="hc-desc">Which stream should I take, and where does it lead?</span>
+              </span>
+              <span class="hc-arrow" aria-hidden="true">→</span>
+            </a>
 
-            <div class="hero-card-item">
-              <div class="hc-icon" aria-hidden="true">📚</div>
-              <div class="hc-content">
-                <div class="hc-title">After Class 12</div>
-                <div class="hc-desc">Right courses, right colleges, and which career genuinely fits you.</div>
-              </div>
-            </div>
+            <a class="hero-card-item" href="#start-here-card" data-persona="school_11_12">
+              <span class="hc-icon" aria-hidden="true">📚</span>
+              <span class="hc-content">
+                <span class="hc-title">I am in Class 11 or 12</span>
+                <span class="hc-desc">Which course, college or exam is right for me?</span>
+              </span>
+              <span class="hc-arrow" aria-hidden="true">→</span>
+            </a>
 
-            <div class="hero-card-item">
-              <div class="hc-icon" aria-hidden="true">🎯</div>
-              <div class="hc-content">
-                <div class="hc-title">College and Beyond</div>
-                <div class="hc-desc">Skills, direction, first job strategy, and long-term growth planning.</div>
-              </div>
-            </div>
+            <a class="hero-card-item" href="#start-here-card" data-persona="college_grad">
+              <span class="hc-icon" aria-hidden="true">🎯</span>
+              <span class="hc-content">
+                <span class="hc-title">I am in college or a graduate</span>
+                <span class="hc-desc">How do I build skills and get my first job?</span>
+              </span>
+              <span class="hc-arrow" aria-hidden="true">→</span>
+            </a>
+            <a class="hero-card-item" href="#start-here-card" data-persona="parent">
+              <span class="hc-icon" aria-hidden="true">👪</span>
+              <span class="hc-content">
+                <span class="hc-title">I am a parent</span>
+                <span class="hc-desc">How do I guide my child on marks, money and choices?</span>
+              </span>
+              <span class="hc-arrow" aria-hidden="true">→</span>
+            </a>
 
             <div class="hero-tagline-block">
               <span class="hero-tagline-hindi">Aapki pehchaan, aapki raah.</span>
@@ -144,6 +168,16 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="deadline-strip" class="deadline-strip" aria-labelledby="deadline-strip-title" hidden>
+      <div class="container">
+        <div class="ds-head">
+          <h2 id="deadline-strip-title">Forms closing or opening soon</h2>
+          <a href="Tools/pehchaan_deadline_calendar.html">See all dates →</a>
+        </div>
+        <ul class="ds-list" id="ds-list"></ul>
       </div>
     </section>
 
@@ -429,7 +463,7 @@
 
     <section id="story" class="section">
       <div class="container">
-        <h2>Why Pehchaan Exists</h2>
+        <div class="section-head section-head--compact"><h2>Why Pehchaan Exists</h2></div>
         <div class="brochure-wrap reveal founder-wrap">
           <div class="founder-card">
           <div class="founder-text-block">
@@ -440,7 +474,7 @@
             <p class="founder-para">
               Anant Tripathi started at HCL Technologies as a data analyst — after a degree in
               Computer Engineering from Bilaspur, a wrong stream choice after Class 10, and no campus
-              placement. Over the next 14 years he built his career entirely on his own, working
+              placement. Over the next 15+ years he built his career entirely on his own, working
               across HCL, Goldman Sachs, Cognizant, and Acuity Analytics, where he now leads
               teams in business operations, automation, and sales enablement for global financial
               clients.
@@ -515,7 +549,7 @@
             </ol>
           </div>
           <div class="start-here-card" id="start-here-card">
-            <div class="start-here-title">Not sure where to start? Take the 30-second pathfinder.</div>
+            <div class="start-here-title">Not sure where to start? Answer two quick questions.</div>
             <p class="start-here-lead">We will match you to the best next step from our 58 career paths.</p>
             <div class="pathfinder-progress" aria-hidden="true">
               <div class="pathfinder-progress-fill" id="pathfinder-progress-fill"></div>
@@ -564,26 +598,26 @@
           <div class="tools-panel is-active" id="tools-panel-all" aria-label="All career tools">
             <div class="tools-grid" id="tools-grid">
   <div class="phase-divider phase-1">📍 Phase 1: Self-Discovery &amp; Direction</div>
-  <article class="tool-card" data-phase="1" data-tool="assessment"><div class="tool-card-chip">For students exploring options</div><h3>Career Assessment</h3><p>Discover your strengths and interests, then get practical career directions you can discuss with family and mentors confidently.</p><a href="Tools/pehchaan_career_assessment.html" class="btn-assessment-primary">Launch Tool →</a></article>
-  <article class="tool-card" data-phase="1" data-tool="stream"><div class="tool-card-chip">For Class 10 students and parents</div><h3>Stream Advisor (10th Class)</h3><p>Compare Science, Commerce, and Arts with clarity so your stream decision is based on fit, goals, and real outcomes.</p><a href="Tools/pehchaan_stream_advisor.html" class="btn-assessment-primary">Launch Tool →</a></article>
-  <article class="tool-card" data-phase="1" data-tool="salary"><div class="tool-card-chip">For students comparing opportunities</div><h3>Salary Explorer</h3><p>Compare entry and growth salary ranges across paths to set realistic expectations before choosing courses, exams, and job tracks.</p><a href="Tools/pehchaan_salary_explorer.html" class="btn-assessment-primary">Launch Tool →</a></article>
+  <article class="tool-card" data-phase="1" data-tool="assessment"><div class="tool-card-chip">For students exploring options</div><h3>Career Assessment</h3><p>Discover your strengths and interests, then get practical career directions you can discuss with family and mentors confidently.</p><a href="Tools/pehchaan_career_assessment.html" class="btn-assessment-primary">Open tool →</a></article>
+  <article class="tool-card" data-phase="1" data-tool="stream"><div class="tool-card-chip">For Class 10 students and parents</div><h3>Stream Advisor (10th Class)</h3><p>Compare Science, Commerce, and Arts with clarity so your stream decision is based on fit, goals, and real outcomes.</p><a href="Tools/pehchaan_stream_advisor.html" class="btn-assessment-primary">Open tool →</a></article>
+  <article class="tool-card" data-phase="1" data-tool="salary"><div class="tool-card-chip">For students comparing opportunities</div><h3>Salary Explorer</h3><p>Compare entry and growth salary ranges across paths to set realistic expectations before choosing courses, exams, and job tracks.</p><a href="Tools/pehchaan_salary_explorer.html" class="btn-assessment-primary">Open tool →</a></article>
 
   <div class="phase-divider phase-2">🗺️ Phase 2: Mapping the Path</div>
-  <article class="tool-card" data-phase="2" data-tool="roadmap"><div class="tool-card-chip">For students preparing exam strategies</div><h3>Exam Roadmap Builder</h3><p>Build a personalized exam timeline with key deadlines, prep windows, and next actions matched to your class and goal.</p><a href="Tools/pehchaan_exam_roadmap.html" class="btn-assessment-primary">Launch Tool →</a></article>
-  <article class="tool-card" data-phase="2" data-tool="deadlines"><div class="tool-card-chip">For students filling forms this year</div><h3>Deadline Calendar</h3><p>See which exam and scholarship forms are open now, which open next, and save the last dates to your phone calendar.</p><a href="Tools/pehchaan_deadline_calendar.html" class="btn-assessment-primary">Launch Tool →</a></article>
-  <article class="tool-card" data-phase="2" data-tool="collegefinder"><div class="tool-card-chip">For students comparing specific colleges</div><h3>College Finder</h3><p>Find colleges by state, stream, and course with exact matches first, then fallback options so your planning never stalls.</p><a href="Tools/pehchaan_college_finder.html" class="btn-assessment-primary">Launch Tool →</a></article>
-  <article class="tool-card" data-phase="2" data-tool="skillgap"><div class="tool-card-chip">For learners targeting a role</div><h3>Skill Gap Analyser</h3><p>Pick a role, mark current skills, and get a focused learning plan with resources and timelines to become interview-ready.</p><a href="Tools/pehchaan_skill_gap_analyser.html" class="btn-assessment-primary">Launch Tool →</a></article>
+  <article class="tool-card" data-phase="2" data-tool="roadmap"><div class="tool-card-chip">For students preparing exam strategies</div><h3>Exam Roadmap Builder</h3><p>Build a personalized exam timeline with key deadlines, prep windows, and next actions matched to your class and goal.</p><a href="Tools/pehchaan_exam_roadmap.html" class="btn-assessment-primary">Open tool →</a></article>
+  <article class="tool-card" data-phase="2" data-tool="deadlines"><div class="tool-card-chip">For students filling forms this year</div><h3>Deadline Calendar</h3><p>See which exam and scholarship forms are open now, which open next, and save the last dates to your phone calendar.</p><a href="Tools/pehchaan_deadline_calendar.html" class="btn-assessment-primary">Open tool →</a></article>
+  <article class="tool-card" data-phase="2" data-tool="collegefinder"><div class="tool-card-chip">For students comparing specific colleges</div><h3>College Finder</h3><p>Find colleges by state, stream, and course with exact matches first, then fallback options so your planning never stalls.</p><a href="Tools/pehchaan_college_finder.html" class="btn-assessment-primary">Open tool →</a></article>
+  <article class="tool-card" data-phase="2" data-tool="skillgap"><div class="tool-card-chip">For learners targeting a role</div><h3>Skill Gap Analyser</h3><p>Pick a role, mark current skills, and get a focused learning plan with resources and timelines to become interview-ready.</p><a href="Tools/pehchaan_skill_gap_analyser.html" class="btn-assessment-primary">Open tool →</a></article>
 
   <div class="phase-divider phase-3">💰 Phase 3: The Reality Check</div>
-  <article class="tool-card" data-phase="3" data-tool="roi"><div class="tool-card-chip">For students and families planning money</div><h3>Career ROI &amp; Reality Bridge</h3><p>Estimate total education investment and compare it with salary outcomes so decisions stay honest, practical, and long-term.</p><a href="Tools/pehchaan_career_roi_reality_bridge.html" class="btn-assessment-primary">Launch Tool →</a></article>
-  <article class="tool-card" data-phase="3" data-tool="financing"><div class="tool-card-chip">For families discussing loans and EMI</div><h3>Financing &amp; EMI Reality</h3><p>Estimate education-loan EMI against expected starting pay and review key scholarship and bank-conversation points before committing.</p><a href="Tools/pehchaan_financing_reality.html" class="btn-assessment-primary">Launch Tool →</a></article>
-  <article class="tool-card" data-phase="3" data-tool="scholarship"><div class="tool-card-chip">For families who need help with fees</div><h3>Scholarship Finder</h3><p>Answer a few questions to see scholarships and government-supported loans you may be able to apply for.</p><a href="Tools/pehchaan_scholarship_finder.html" class="btn-assessment-primary">Launch Tool →</a></article>
-  <article class="tool-card" data-phase="3" data-tool="planb"><div class="tool-card-chip">For aspirants needing backup pathways</div><h3>Plan B Strategy Builder</h3><p>Create practical backup routes across jobs, colleges, and courses so one exam result never becomes a career dead end.</p><a href="Tools/pehchaan_plan_b_strategy_builder.html" class="btn-assessment-primary">Launch Tool →</a></article>
+  <article class="tool-card" data-phase="3" data-tool="roi"><div class="tool-card-chip">For students and families planning money</div><h3>Career ROI &amp; Reality Bridge</h3><p>Estimate total education investment and compare it with salary outcomes so decisions stay honest, practical, and long-term.</p><a href="Tools/pehchaan_career_roi_reality_bridge.html" class="btn-assessment-primary">Open tool →</a></article>
+  <article class="tool-card" data-phase="3" data-tool="financing"><div class="tool-card-chip">For families discussing loans and EMI</div><h3>Financing &amp; EMI Reality</h3><p>Estimate education-loan EMI against expected starting pay and review key scholarship and bank-conversation points before committing.</p><a href="Tools/pehchaan_financing_reality.html" class="btn-assessment-primary">Open tool →</a></article>
+  <article class="tool-card" data-phase="3" data-tool="scholarship"><div class="tool-card-chip">For families who need help with fees</div><h3>Scholarship Finder</h3><p>Answer a few questions to see scholarships and government-supported loans you may be able to apply for.</p><a href="Tools/pehchaan_scholarship_finder.html" class="btn-assessment-primary">Open tool →</a></article>
+  <article class="tool-card" data-phase="3" data-tool="planb"><div class="tool-card-chip">For aspirants needing backup pathways</div><h3>Plan B Strategy Builder</h3><p>Create practical backup routes across jobs, colleges, and courses so one exam result never becomes a career dead end.</p><a href="Tools/pehchaan_plan_b_strategy_builder.html" class="btn-assessment-primary">Open tool →</a></article>
 
   <div class="phase-divider phase-4">🚀 Phase 4: Beyond Education</div>
-  <article class="tool-card" data-phase="4" data-tool="privatejourney"><div class="tool-card-chip">For students targeting private-sector roles</div><h3>Private Sector Journey</h3><p>Get role suggestions, a 30/60/90 action plan, and direct links to the next tools needed for real job movement.</p><a href="Tools/pehchaan_private_sector_journey.html" class="btn-assessment-primary">Launch Tool →</a></article>
-  <article class="tool-card" data-phase="4" data-tool="mentor"><div class="tool-card-chip">For students who need proof and guidance</div><h3>Mentor Connect</h3><p>Find relevant mentors and send respectful outreach drafts so you can learn from professionals who already walked that path.</p><a href="Tools/pehchaan_mentor_connect.html" class="btn-assessment-primary">Launch Tool →</a></article>
-  <article class="tool-card" data-phase="4" data-tool="parentguide"><div class="tool-card-chip">For parents and families</div><h3>Parent's Guide (FAQ)</h3><p>Browse parent-focused answers on marks, costs, careers, and choices in simple language built for real family discussions.</p><a href="Tools/parents-guide/index.html" class="btn-assessment-primary">Launch Tool →</a></article>
+  <article class="tool-card" data-phase="4" data-tool="privatejourney"><div class="tool-card-chip">For students targeting private-sector roles</div><h3>Private Sector Journey</h3><p>Get role suggestions, a 30/60/90 action plan, and direct links to the next tools needed for real job movement.</p><a href="Tools/pehchaan_private_sector_journey.html" class="btn-assessment-primary">Open tool →</a></article>
+  <article class="tool-card" data-phase="4" data-tool="mentor"><div class="tool-card-chip">For students who need proof and guidance</div><h3>Mentor Connect</h3><p>Find relevant mentors and send respectful outreach drafts so you can learn from professionals who already walked that path.</p><a href="Tools/pehchaan_mentor_connect.html" class="btn-assessment-primary">Open tool →</a></article>
+  <article class="tool-card" data-phase="4" data-tool="parentguide"><div class="tool-card-chip">For parents and families</div><h3>Parent's Guide (FAQ)</h3><p>Browse parent-focused answers on marks, costs, careers, and choices in simple language built for real family discussions.</p><a href="Tools/parents-guide/index.html" class="btn-assessment-primary">Open tool →</a></article>
 </div>
           </div>
         </div>
@@ -731,13 +765,13 @@
           <p class="small">Fill this form and we will connect with you soon.</p>
           <form class="contact-form" id="contact-form">
             <label for="name">Full name</label>
-            <input id="name" name="name" type="text" required placeholder="Anant Tripathi" autocomplete="name" />
+            <input id="name" name="name" type="text" required placeholder="Your name" autocomplete="name" />
 
             <label for="email">Email</label>
-            <input id="email" name="email" type="email" required />
+            <input id="email" name="email" type="email" required autocomplete="email" />
 
-            <label for="phone">Phone</label>
-            <input id="phone" name="phone" type="tel" />
+            <label for="phone">Phone <span class="opt">(optional)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" />
 
             <div class="two-col">
               <div>
@@ -764,7 +798,7 @@
             <textarea id="message" name="message" rows="4" required></textarea>
 
             <button type="submit" class="btn primary">Send Message</button>
-            <p class="otp-note" id="contact-save-note"></p>
+            <p class="otp-note" id="contact-save-note" role="status"></p>
           </form>
         </div>
       </div>
