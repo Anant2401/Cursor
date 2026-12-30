@@ -7,7 +7,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-KE1EW5E2BS');
+  gtag('config', 'G-KE1EW5E2BS', { allow_google_signals: false, allow_ad_personalization_signals: false });
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -286,6 +286,7 @@ select:focus,input:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(29,1
     </div>
     <div class="filter-actions">
       <button class="btn-analyse btn-pe-primary" id="btn-analyse" onclick="analyse()" disabled>Analyse My Skill Gap →</button>
+      <p class="field-hint" id="analyse-hint" style="padding-left:0;margin-top:8px;">Choose your qualification above to continue.</p>
     </div>
   </section>
   <div class="disclaimer-box">
@@ -783,6 +784,7 @@ function renderExistingSkillsCheckboxes(){
 function checkReady(){
   var ready = selJob && selQual;
   document.getElementById('btn-analyse').disabled = !ready;
+  document.getElementById('analyse-hint').hidden = !!ready;
 }
 
 // ────────────────────────────────────────────
@@ -964,6 +966,7 @@ function resetTool(){
   document.getElementById('card-profile').classList.add('hidden');
   document.getElementById('skill-bulk-row').hidden = true;
   document.getElementById('btn-analyse').disabled = true;
+  document.getElementById('analyse-hint').hidden = false;
   document.getElementById('screen-results').classList.add('hidden');
   document.getElementById('screen-input').classList.add('hidden');
   document.getElementById('screen-cover').classList.remove('hidden');
@@ -974,5 +977,6 @@ function resetTool(){
 function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 </script>
 <script src="../assets/pehchaan_translate.js"></script>
+<script src="../assets/pehchaan_whatsapp.js"></script>
 </body>
 </html>

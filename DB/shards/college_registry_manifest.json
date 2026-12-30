@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "1.0.0",
-    "generated_on": "2026-05-09",
+    "generated_on": "2026-12-30",
     "generated_from": "DB/pehchaan_college_registry.json",
     "notes": "State-sharded institution and program datasets for lazy browser loading."
   },
@@ -66,6 +66,10 @@
       {
         "id": "veterinary",
         "label": "Veterinary (BVSc)"
+      },
+      {
+        "id": "agriculture",
+        "label": "Agriculture (B.Sc. Agriculture / Horticulture)"
       }
     ],
     "courses": [
@@ -611,6 +615,14 @@
           "veterinary"
         ],
         "aliases": []
+      },
+      {
+        "id": "agriculture_bsc",
+        "label": "B.Sc. (Hons) Agriculture",
+        "stream_ids": [
+          "agriculture"
+        ],
+        "aliases": []
       }
     ],
     "states": [
@@ -1060,8 +1072,8 @@
     {
       "state_id": "CG",
       "state_label": "Chhattisgarh",
-      "institutions_count": 16,
-      "programs_count": 101,
+      "institutions_count": 53,
+      "programs_count": 282,
       "institutions_file": "DB/shards/college_registry/institutions/CG.json",
       "programs_file": "DB/shards/college_registry/programs/CG.json"
     },
@@ -1332,8 +1344,8 @@
     "CG": {
       "institutions_file": "DB/shards/college_registry/institutions/CG.json",
       "programs_file": "DB/shards/college_registry/programs/CG.json",
-      "institutions_count": 16,
-      "programs_count": 101
+      "institutions_count": 53,
+      "programs_count": 282
     },
     "CH": {
       "institutions_file": "DB/shards/college_registry/institutions/CH.json",

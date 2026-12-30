@@ -3,8 +3,8 @@
     "shard_type": "institutions",
     "state_id": "CG",
     "state_label": "Chhattisgarh",
-    "count": 16,
-    "generated_on": "2026-05-09"
+    "count": 53,
+    "generated_on": "2026-12-30"
   },
   "institutions": [
     {
@@ -178,36 +178,30 @@
     },
     {
       "id": "government_engineering_college_raipur_example_state_college",
-      "name": "Government Engineering College, Raipur (example state college)",
+      "name": "Chhattisgarh Institute of Technology, Raipur (earlier Govt. Engineering College)",
       "state_id": "CG",
       "city": "Raipur",
-      "type": "State",
-      "ownership": "",
-      "confidence_level": "medium",
+      "type": "Engineering college",
+      "ownership": "State government",
+      "confidence_level": "high",
       "contact_missing_reason": "",
       "contacts": {
-        "website": "https://csvtu.ac.in/",
+        "website": "https://www.gecraipur.ac.in/",
         "email": "",
         "phone": ""
       },
       "highlights": {
-        "founded": "Confirm founding milestones on the institute’s official ‘About’ or gazette — do not rely on third-party wiki dates alone.",
-        "notable_alumni": [
-          "Treat alumni lists as directional only; verify on official institute pages or convocation records — avoid unverifiable viral posts."
-        ],
-        "best_for": "Students evaluating Government Engineering College, Raipur (example state college) for stream-aligned pathways in and around Raipur.",
-        "specialization": "Government Engineering College, Raipur (example state college) is positioned as a state with  context; verify department-level offerings and current intake on official pages.",
-        "unique_point": "Government Engineering College, Raipur (example state college) contributes a distinct local option in Raipur and is useful for shortlist comparison by institution type and ecosystem fit.",
-        "why_choose": "Choose Government Engineering College, Raipur (example state college) when your priority is matching stream preference with location, institution profile, and verified admission information.",
-        "notes": "Lower fee than many private colleges; you own outcomes via GATE/projects."
+        "notes": ""
       },
       "verification": {
-        "nirf_band": "Varies — verify on NIRF",
-        "last_verified_on": "2026-05-07",
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
         "source_urls": [
-          "https://csvtu.ac.in/"
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
         ]
       },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
       "cost_band": {
         "living_city_band": "low",
         "hostel_context": "unknown",
@@ -225,45 +219,39 @@
         ],
         "regulators_verified": [],
         "verification_urls": [
-          "https://csvtu.ac.in/"
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
         ],
-        "confidence": "low",
-        "last_updated": "2026-05-09",
-        "notes": "Required regulators inferred by stream/course; verification pending official regulator checks."
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
       }
     },
     {
       "id": "shri_shankaracharya_technical_campus_sstc_bhilai",
-      "name": "Shri Shankaracharya Technical Campus (SSTC) Bhilai",
+      "name": "Shri Shankaracharya Technical Campus, Bhilai",
       "state_id": "CG",
       "city": "Bhilai",
-      "type": "Private autonomous (CSVTU-affiliated legacy — verify)",
-      "ownership": "",
-      "confidence_level": "medium",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
       "contact_missing_reason": "",
       "contacts": {
-        "website": "https://www.sstc.ac.in/",
+        "website": "https://www.sscet.ac.in/",
         "email": "",
         "phone": ""
       },
       "highlights": {
-        "founded": "Confirm founding milestones on the institute’s official ‘About’ or gazette — do not rely on third-party wiki dates alone.",
-        "notable_alumni": [
-          "Treat alumni lists as directional only; verify on official institute pages or convocation records — avoid unverifiable viral posts."
-        ],
-        "best_for": "Students evaluating Shri Shankaracharya Technical Campus (SSTC) Bhilai for stream-aligned pathways in and around Bhilai.",
-        "specialization": "Shri Shankaracharya Technical Campus (SSTC) Bhilai is positioned as a private autonomous (csvtu-affiliated legacy — verify) with  context; verify department-level offerings and current intake on official pages.",
-        "unique_point": "Shri Shankaracharya Technical Campus (SSTC) Bhilai contributes a distinct local option in Bhilai and is useful for shortlist comparison by institution type and ecosystem fit.",
-        "why_choose": "Choose Shri Shankaracharya Technical Campus (SSTC) Bhilai when your priority is matching stream preference with location, institution profile, and verified admission information.",
-        "notes": "Large peer group; ask for NBA branch status and campus placement cell data."
+        "notes": ""
       },
       "verification": {
-        "nirf_band": "Verify NIRF Engineering",
-        "last_verified_on": "2026-05-07",
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
         "source_urls": [
-          "https://www.sstc.ac.in/"
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
         ]
       },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
       "cost_band": {
         "living_city_band": "low",
         "hostel_context": "limited",
@@ -275,51 +263,45 @@
         "notes": "Estimated from city band and institution type; verify with official hostel/fee pages."
       },
       "recognition": {
-        "university_status": "autonomous",
+        "university_status": "unknown",
         "regulators_required": [
           "UGC_or_AICTE_context"
         ],
         "regulators_verified": [],
         "verification_urls": [
-          "https://www.sstc.ac.in/"
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
         ],
-        "confidence": "low",
-        "last_updated": "2026-05-09",
-        "notes": "Required regulators inferred by stream/course; verification pending official regulator checks."
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
       }
     },
     {
       "id": "rungta_college_of_engineering_and_technology_r1_r2_campuses_verify",
-      "name": "Rungta College of Engineering & Technology (R1 / R2 campuses — verify)",
+      "name": "Rungta College of Engineering & Technology, Bhilai",
       "state_id": "CG",
       "city": "Bhilai",
-      "type": "Private",
-      "ownership": "",
+      "type": "Engineering college",
+      "ownership": "Private",
       "confidence_level": "high",
-      "contact_missing_reason": "",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
       "contacts": {
-        "website": "https://www.rungta.ac.in/",
+        "website": "https://cgdteraipur.cgstate.gov.in/",
         "email": "",
         "phone": ""
       },
       "highlights": {
-        "founded": "Confirm founding milestones on the institute’s official ‘About’ or gazette — do not rely on third-party wiki dates alone.",
-        "notable_alumni": [
-          "Treat alumni lists as directional only; verify on official institute pages or convocation records — avoid unverifiable viral posts."
-        ],
-        "best_for": "Students evaluating Rungta College of Engineering & Technology (R1 / R2 campuses — verify) for stream-aligned pathways in and around Bhilai.",
-        "specialization": "Rungta College of Engineering & Technology (R1 / R2 campuses — verify) is positioned as a private with  context; verify department-level offerings and current intake on official pages.",
-        "unique_point": "Rungta College of Engineering & Technology (R1 / R2 campuses — verify) contributes a distinct local option in Bhilai and is useful for shortlist comparison by institution type and ecosystem fit.",
-        "why_choose": "Choose Rungta College of Engineering & Technology (R1 / R2 campuses — verify) when your priority is matching stream preference with location, institution profile, and verified admission information.",
-        "notes": "Multiple campuses — confirm which campus your seat maps to before fee payment."
+        "notes": ""
       },
       "verification": {
-        "nirf_band": "Verify",
-        "last_verified_on": "2026-05-07",
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
         "source_urls": [
-          "https://www.rungta.ac.in/"
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
         ]
       },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
       "cost_band": {
         "living_city_band": "low",
         "hostel_context": "limited",
@@ -331,73 +313,17 @@
         "notes": "Estimated from city band and institution type; verify with official hostel/fee pages."
       },
       "recognition": {
-        "university_status": "private_university",
+        "university_status": "unknown",
         "regulators_required": [
           "UGC_or_AICTE_context"
         ],
         "regulators_verified": [],
         "verification_urls": [
-          "https://www.rungta.ac.in/"
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
         ],
-        "confidence": "low",
-        "last_updated": "2026-05-09",
-        "notes": "Required regulators inferred by stream/course; verification pending official regulator checks."
-      }
-    },
-    {
-      "id": "other_aicte_affiliated_colleges_in_cg",
-      "name": "Other AICTE-affiliated colleges in CG",
-      "state_id": "CG",
-      "city": "Multiple cities",
-      "type": "Private / state",
-      "ownership": "",
-      "confidence_level": "medium",
-      "contact_missing_reason": "",
-      "contacts": {
-        "website": "https://facilities.aicte-india.org/",
-        "email": "",
-        "phone": ""
-      },
-      "highlights": {
-        "founded": "Confirm founding milestones on the institute’s official ‘About’ or gazette — do not rely on third-party wiki dates alone.",
-        "notable_alumni": [
-          "Treat alumni lists as directional only; verify on official institute pages or convocation records — avoid unverifiable viral posts."
-        ],
-        "best_for": "Students evaluating Other AICTE-affiliated colleges in CG for stream-aligned pathways in and around Multiple cities.",
-        "specialization": "Other AICTE-affiliated colleges in CG is positioned as a private / state with  context; verify department-level offerings and current intake on official pages.",
-        "unique_point": "Other AICTE-affiliated colleges in CG contributes a distinct local option in Multiple cities and is useful for shortlist comparison by institution type and ecosystem fit.",
-        "why_choose": "Choose Other AICTE-affiliated colleges in CG when your priority is matching stream preference with location, institution profile, and verified admission information.",
-        "notes": "Verify NBA accreditation for branch; plan internships + coding portfolio early."
-      },
-      "verification": {
-        "nirf_band": "Wide",
-        "last_verified_on": "2026-05-07",
-        "source_urls": [
-          "https://facilities.aicte-india.org/"
-        ]
-      },
-      "cost_band": {
-        "living_city_band": "low",
-        "hostel_context": "limited",
-        "monthly_budget_min": 8000,
-        "monthly_budget_max": 15000,
-        "method": "heuristic",
-        "confidence": "low",
-        "last_updated": "2026-05-09",
-        "notes": "Estimated from city band and institution type; verify with official hostel/fee pages."
-      },
-      "recognition": {
-        "university_status": "private_university",
-        "regulators_required": [
-          "UGC_or_AICTE_context"
-        ],
-        "regulators_verified": [],
-        "verification_urls": [
-          "https://facilities.aicte-india.org/"
-        ],
-        "confidence": "low",
-        "last_updated": "2026-05-09",
-        "notes": "Required regulators inferred by stream/course; verification pending official regulator checks."
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
       }
     },
     {
@@ -457,37 +383,32 @@
       }
     },
     {
-      "id": "all_india_institute_of_medical_sciences_aiims_kalyani_other_new_aiims_if_seats_l",
-      "name": "All India Institute of Medical Sciences (AIIMS) Kalyani / other new AIIMS (if seats listed for CG domicile in your year)",
+      "id": "late_baliram_kashyap_memorial_government_medical_college_jagdalpur_example_distr",
+      "name": "Late Baliram Kashyap Memorial Government Medical College, Jagdalpur",
       "state_id": "CG",
-      "city": "Outside CG (national option)",
-      "type": "AIIMS",
-      "ownership": "",
+      "city": "Jagdalpur",
+      "type": "Government medical college",
+      "ownership": "State government",
       "confidence_level": "medium",
       "contact_missing_reason": "",
       "contacts": {
-        "website": "https://mcc.nic.in/",
+        "website": "http://www.gmcjagdalpur.ac.in/",
         "email": "",
         "phone": ""
       },
       "highlights": {
-        "founded": "Confirm founding milestones on the institute’s official ‘About’ or gazette — do not rely on third-party wiki dates alone.",
-        "notable_alumni": [
-          "Treat alumni lists as directional only; verify on official institute pages or convocation records — avoid unverifiable viral posts."
-        ],
-        "best_for": "Students evaluating All India Institute of Medical Sciences (AIIMS) Kalyani / other new AIIMS (if seats listed for CG domicile in your year) for stream-aligned pathways in and around Outside CG (national option).",
-        "specialization": "All India Institute of Medical Sciences (AIIMS) Kalyani / other new AIIMS (if seats listed for CG domicile in your year) is positioned as a aiims with  context; verify department-level offerings and current intake on official pages.",
-        "unique_point": "All India Institute of Medical Sciences (AIIMS) Kalyani / other new AIIMS (if seats listed for CG domicile in your year) contributes a distinct local option in Outside CG (national option) and is useful for shortlist comparison by institution type and ecosystem fit.",
-        "why_choose": "Choose All India Institute of Medical Sciences (AIIMS) Kalyani / other new AIIMS (if seats listed for CG domicile in your year) when your priority is matching stream preference with location, institution profile, and verified admission information.",
-        "notes": "Some students from CG take AIIMS outside state — track MCC seat matrix for your category."
+        "notes": ""
       },
       "verification": {
-        "nirf_band": "Varies",
-        "last_verified_on": "2026-05-07",
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
         "source_urls": [
-          "https://mcc.nic.in/"
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges",
+          "https://www.edufever.com/chhattisgarh-neet-counselling-seat-matrix/"
         ]
       },
+      "programs_verified": true,
+      "programs_note": "In the 2026 Chhattisgarh MBBS seat lists. Admission needs NEET UG. Seat numbers change, so check the state DME and MCC lists. Private medical colleges in the state are not listed here yet.",
       "cost_band": {
         "living_city_band": "low",
         "hostel_context": "unknown",
@@ -499,163 +420,46 @@
         "notes": "Estimated from city band and institution type; verify with official hostel/fee pages."
       },
       "recognition": {
-        "university_status": "ugc",
+        "university_status": "unknown",
         "regulators_required": [
           "NMC"
         ],
         "regulators_verified": [],
         "verification_urls": [
-          "https://mcc.nic.in/"
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges"
         ],
         "confidence": "medium",
-        "last_updated": "2026-05-09",
-        "notes": "Required regulators inferred by stream/course; verification pending official regulator checks."
-      }
-    },
-    {
-      "id": "gmc_raipur_other_cg_gmcs_as_per_state_list",
-      "name": "GMC Raipur / other CG GMCs (as per state list)",
-      "state_id": "CG",
-      "city": "Chhattisgarh",
-      "type": "State GMC",
-      "ownership": "",
-      "confidence_level": "high",
-      "contact_missing_reason": "",
-      "contacts": {
-        "website": "https://www.cghealth.nic.in/",
-        "email": "",
-        "phone": ""
-      },
-      "highlights": {
-        "founded": "Confirm founding milestones on the institute’s official ‘About’ or gazette — do not rely on third-party wiki dates alone.",
-        "notable_alumni": [
-          "Treat alumni lists as directional only; verify on official institute pages or convocation records — avoid unverifiable viral posts."
-        ],
-        "best_for": "Students evaluating GMC Raipur / other CG GMCs (as per state list) for stream-aligned pathways in and around Chhattisgarh.",
-        "specialization": "GMC Raipur / other CG GMCs (as per state list) is positioned as a state gmc with  context; verify department-level offerings and current intake on official pages.",
-        "unique_point": "GMC Raipur / other CG GMCs (as per state list) contributes a distinct local option in Chhattisgarh and is useful for shortlist comparison by institution type and ecosystem fit.",
-        "why_choose": "Choose GMC Raipur / other CG GMCs (as per state list) when your priority is matching stream preference with location, institution profile, and verified admission information.",
-        "notes": "Read CGDME / Ayush dept counselling PDF for domicile."
-      },
-      "verification": {
-        "nirf_band": "Verify",
-        "last_verified_on": "2026-05-07",
-        "source_urls": [
-          "https://www.cghealth.nic.in/"
-        ]
-      },
-      "cost_band": {
-        "living_city_band": "low",
-        "hostel_context": "unknown",
-        "monthly_budget_min": 8000,
-        "monthly_budget_max": 15000,
-        "method": "heuristic",
-        "confidence": "low",
-        "last_updated": "2026-05-09",
-        "notes": "Estimated from city band and institution type; verify with official hostel/fee pages."
-      },
-      "recognition": {
-        "university_status": "unknown",
-        "regulators_required": [
-          "NMC"
-        ],
-        "regulators_verified": [],
-        "verification_urls": [
-          "https://www.cghealth.nic.in/"
-        ],
-        "confidence": "low",
-        "last_updated": "2026-05-09",
-        "notes": "Required regulators inferred by stream/course; verification pending official regulator checks."
-      }
-    },
-    {
-      "id": "late_baliram_kashyap_memorial_government_medical_college_jagdalpur_example_distr",
-      "name": "Late Baliram Kashyap Memorial Government Medical College, Jagdalpur (example district GMC)",
-      "state_id": "CG",
-      "city": "Bastar / Jagdalpur",
-      "type": "State GMC",
-      "ownership": "",
-      "confidence_level": "medium",
-      "contact_missing_reason": "",
-      "contacts": {
-        "website": "https://www.cghealth.nic.in/",
-        "email": "",
-        "phone": ""
-      },
-      "highlights": {
-        "founded": "Confirm founding milestones on the institute’s official ‘About’ or gazette — do not rely on third-party wiki dates alone.",
-        "notable_alumni": [
-          "Treat alumni lists as directional only; verify on official institute pages or convocation records — avoid unverifiable viral posts."
-        ],
-        "best_for": "Students evaluating Late Baliram Kashyap Memorial Government Medical College, Jagdalpur (example district GMC) for stream-aligned pathways in and around Bastar / Jagdalpur.",
-        "specialization": "Late Baliram Kashyap Memorial Government Medical College, Jagdalpur (example district GMC) is positioned as a state gmc with  context; verify department-level offerings and current intake on official pages.",
-        "unique_point": "Late Baliram Kashyap Memorial Government Medical College, Jagdalpur (example district GMC) contributes a distinct local option in Bastar / Jagdalpur and is useful for shortlist comparison by institution type and ecosystem fit.",
-        "why_choose": "Choose Late Baliram Kashyap Memorial Government Medical College, Jagdalpur (example district GMC) when your priority is matching stream preference with location, institution profile, and verified admission information.",
-        "notes": "Good for students who want Bastar-region service; read bond and security advisories for internships."
-      },
-      "verification": {
-        "nirf_band": "Verify",
-        "last_verified_on": "2026-05-07",
-        "source_urls": [
-          "https://www.cghealth.nic.in/"
-        ]
-      },
-      "cost_band": {
-        "living_city_band": "low",
-        "hostel_context": "unknown",
-        "monthly_budget_min": 8000,
-        "monthly_budget_max": 15000,
-        "method": "heuristic",
-        "confidence": "low",
-        "last_updated": "2026-05-09",
-        "notes": "Estimated from city band and institution type; verify with official hostel/fee pages."
-      },
-      "recognition": {
-        "university_status": "unknown",
-        "regulators_required": [
-          "NMC"
-        ],
-        "regulators_verified": [],
-        "verification_urls": [
-          "https://www.cghealth.nic.in/"
-        ],
-        "confidence": "low",
-        "last_updated": "2026-05-09",
-        "notes": "Required regulators inferred by stream/course; verification pending official regulator checks."
+        "last_updated": "2026-12-30",
+        "notes": ""
       }
     },
     {
       "id": "chhattisgarh_institute_of_medical_sciences_cims_bilaspur_verify_mbbs_recognition",
-      "name": "Chhattisgarh Institute of Medical Sciences (CIMS) Bilaspur — verify MBBS recognition status yearly",
+      "name": "Chhattisgarh Institute of Medical Sciences (CIMS), Bilaspur",
       "state_id": "CG",
       "city": "Bilaspur",
-      "type": "Government / society (verify category)",
-      "ownership": "",
+      "type": "Government medical college",
+      "ownership": "State government",
       "confidence_level": "medium",
-      "contact_missing_reason": "",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the national medical counselling site.",
       "contacts": {
-        "website": "https://www.nmc.org.in/",
+        "website": "https://mcc.nic.in/",
         "email": "",
         "phone": ""
       },
       "highlights": {
-        "founded": "Confirm founding milestones on the institute’s official ‘About’ or gazette — do not rely on third-party wiki dates alone.",
-        "notable_alumni": [
-          "Treat alumni lists as directional only; verify on official institute pages or convocation records — avoid unverifiable viral posts."
-        ],
-        "best_for": "Students evaluating Chhattisgarh Institute of Medical Sciences (CIMS) Bilaspur — verify MBBS recognition status yearly for stream-aligned pathways in and around Bilaspur.",
-        "specialization": "Chhattisgarh Institute of Medical Sciences (CIMS) Bilaspur — verify MBBS recognition status yearly is positioned as a government / society (verify category) with  context; verify department-level offerings and current intake on official pages.",
-        "unique_point": "Chhattisgarh Institute of Medical Sciences (CIMS) Bilaspur — verify MBBS recognition status yearly contributes a distinct local option in Bilaspur and is useful for shortlist comparison by institution type and ecosystem fit.",
-        "why_choose": "Choose Chhattisgarh Institute of Medical Sciences (CIMS) Bilaspur — verify MBBS recognition status yearly when your priority is matching stream preference with location, institution profile, and verified admission information.",
-        "notes": "Cross-check NMC state recognition list and MCC seat type before choosing."
+        "notes": ""
       },
       "verification": {
-        "nirf_band": "Verify",
-        "last_verified_on": "2026-05-07",
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
         "source_urls": [
-          "https://www.nmc.org.in/"
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges",
+          "https://www.edufever.com/chhattisgarh-neet-counselling-seat-matrix/"
         ]
       },
+      "programs_verified": true,
+      "programs_note": "In the 2026 Chhattisgarh MBBS seat lists. Admission needs NEET UG. Seat numbers change, so check the state DME and MCC lists. Private medical colleges in the state are not listed here yet.",
       "cost_band": {
         "living_city_band": "low",
         "hostel_context": "unknown",
@@ -667,73 +471,17 @@
         "notes": "Estimated from city band and institution type; verify with official hostel/fee pages."
       },
       "recognition": {
-        "university_status": "ugc",
+        "university_status": "unknown",
         "regulators_required": [
           "NMC"
         ],
         "regulators_verified": [],
         "verification_urls": [
-          "https://www.nmc.org.in/"
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges"
         ],
         "confidence": "medium",
-        "last_updated": "2026-05-09",
-        "notes": "Required regulators inferred by stream/course; verification pending official regulator checks."
-      }
-    },
-    {
-      "id": "private_mbbs_colleges_in_cg_verify_mcc_state",
-      "name": "Private MBBS colleges in CG (verify MCC + state)",
-      "state_id": "CG",
-      "city": "Chhattisgarh",
-      "type": "Private",
-      "ownership": "",
-      "confidence_level": "medium",
-      "contact_missing_reason": "",
-      "contacts": {
-        "website": "https://mcc.nic.in/",
-        "email": "",
-        "phone": ""
-      },
-      "highlights": {
-        "founded": "Confirm founding milestones on the institute’s official ‘About’ or gazette — do not rely on third-party wiki dates alone.",
-        "notable_alumni": [
-          "Treat alumni lists as directional only; verify on official institute pages or convocation records — avoid unverifiable viral posts."
-        ],
-        "best_for": "Students evaluating Private MBBS colleges in CG (verify MCC + state) for stream-aligned pathways in and around Chhattisgarh.",
-        "specialization": "Private MBBS colleges in CG (verify MCC + state) is positioned as a private with  context; verify department-level offerings and current intake on official pages.",
-        "unique_point": "Private MBBS colleges in CG (verify MCC + state) contributes a distinct local option in Chhattisgarh and is useful for shortlist comparison by institution type and ecosystem fit.",
-        "why_choose": "Choose Private MBBS colleges in CG (verify MCC + state) when your priority is matching stream preference with location, institution profile, and verified admission information.",
-        "notes": "Compare bond, fees, and clinical exposure."
-      },
-      "verification": {
-        "nirf_band": "Varies",
-        "last_verified_on": "2026-05-07",
-        "source_urls": [
-          "https://mcc.nic.in/"
-        ]
-      },
-      "cost_band": {
-        "living_city_band": "low",
-        "hostel_context": "limited",
-        "monthly_budget_min": 8000,
-        "monthly_budget_max": 15000,
-        "method": "heuristic",
-        "confidence": "low",
-        "last_updated": "2026-05-09",
-        "notes": "Estimated from city band and institution type; verify with official hostel/fee pages."
-      },
-      "recognition": {
-        "university_status": "private_university",
-        "regulators_required": [
-          "NMC"
-        ],
-        "regulators_verified": [],
-        "verification_urls": [
-          "https://mcc.nic.in/"
-        ],
-        "confidence": "low",
-        "last_updated": "2026-05-09",
-        "notes": "Required regulators inferred by stream/course; verification pending official regulator checks."
+        "last_updated": "2026-12-30",
+        "notes": ""
       }
     },
     {
@@ -904,6 +652,2071 @@
         "confidence": "medium",
         "last_updated": "2026-05-09",
         "notes": "Required regulators inferred by stream/course; verification pending official regulator checks."
+      }
+    },
+    {
+      "id": "cgit_bilaspur",
+      "name": "Chhattisgarh Institute of Technology, Bilaspur (earlier Govt. Engineering College)",
+      "state_id": "CG",
+      "city": "Bilaspur",
+      "type": "Engineering college",
+      "ownership": "State government",
+      "confidence_level": "high",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "http://gecbsp.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "cgit_jagdalpur",
+      "name": "Chhattisgarh Institute of Technology, Jagdalpur (earlier Govt. Engineering College)",
+      "state_id": "CG",
+      "city": "Jagdalpur",
+      "type": "Engineering college",
+      "ownership": "State government",
+      "confidence_level": "high",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "http://www.gecjdp.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "cgit_raigarh",
+      "name": "Chhattisgarh Institute of Technology, Raigarh",
+      "state_id": "CG",
+      "city": "Raigarh",
+      "type": "Engineering college",
+      "ownership": "State government",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "cgit_jashpur",
+      "name": "Chhattisgarh Institute of Technology, Jashpur",
+      "state_id": "CG",
+      "city": "Jashpur",
+      "type": "Engineering college",
+      "ownership": "State government",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "cgit_kabirdham",
+      "name": "Chhattisgarh Institute of Technology, Kabirdham",
+      "state_id": "CG",
+      "city": "Kabirdham (Kawardha)",
+      "type": "Engineering college",
+      "ownership": "State government",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "cipet_raipur",
+      "name": "CIPET Raipur (Petrochemicals Engineering & Technology)",
+      "state_id": "CG",
+      "city": "Raipur",
+      "type": "Engineering college",
+      "ownership": "Central government",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "csvtu_bhilai_utd",
+      "name": "CSVTU Bhilai, University Teaching Department",
+      "state_id": "CG",
+      "city": "Bhilai",
+      "type": "University",
+      "ownership": "State university",
+      "confidence_level": "high",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://csvtu.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gec_ambikapur",
+      "name": "Government Engineering College, Ambikapur",
+      "state_id": "CG",
+      "city": "Ambikapur",
+      "type": "Engineering college",
+      "ownership": "State government",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "bit_raipur",
+      "name": "Bhilai Institute of Technology, Raipur",
+      "state_id": "CG",
+      "city": "Raipur",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://www.bitraipur.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "bit_durg",
+      "name": "Bhilai Institute of Technology, Durg",
+      "state_id": "CG",
+      "city": "Durg",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://www.bitdurg.org/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "csit_durg",
+      "name": "Chhatrapati Shivaji Institute of Technology, Durg",
+      "state_id": "CG",
+      "city": "Durg",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "cec_durg",
+      "name": "Chhattisgarh Engineering College, Durg",
+      "state_id": "CG",
+      "city": "Durg",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "chouksey_bilaspur",
+      "name": "Chouksey Engineering College, Bilaspur",
+      "state_id": "CG",
+      "city": "Bilaspur",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://cecbilaspur.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "christian_college_bhilai",
+      "name": "Christian College of Engineering & Technology, Bhilai",
+      "state_id": "CG",
+      "city": "Bhilai",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://www.ccetbhilai.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "jk_institute_bilaspur",
+      "name": "J.K. Institute of Engineering, Bilaspur",
+      "state_id": "CG",
+      "city": "Bilaspur",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "krishna_engineering_bhilai",
+      "name": "Krishna Engineering College, Bhilai",
+      "state_id": "CG",
+      "city": "Bhilai",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "lcit_bilaspur",
+      "name": "Lakhmi Chand Institute of Technology, Bilaspur",
+      "state_id": "CG",
+      "city": "Bilaspur",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "rit_raipur",
+      "name": "Raipur Institute of Technology, Raipur",
+      "state_id": "CG",
+      "city": "Raipur",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://www.rit.edu.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "rsr_rungta_bhilai",
+      "name": "RSR Rungta College of Engineering & Technology, Bhilai",
+      "state_id": "CG",
+      "city": "Bhilai",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ssipmt_raipur",
+      "name": "Shri Shankaracharya Institute (SSIPMT), Raipur",
+      "state_id": "CG",
+      "city": "Raipur",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://www.ssipmt.com/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "yugantar_rajnandgaon",
+      "name": "Yugantar Institute of Technology & Management, Rajnandgaon",
+      "state_id": "CG",
+      "city": "Rajnandgaon",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "anjaneya_raipur",
+      "name": "Anjaneya University, Raipur",
+      "state_id": "CG",
+      "city": "Raipur",
+      "type": "University",
+      "ownership": "Private university",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "columbia_raipur",
+      "name": "Columbia Institute of Engineering & Technology, Raipur",
+      "state_id": "CG",
+      "city": "Raipur",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "cvraman_bilaspur",
+      "name": "Dr. C.V. Raman Institute of Science & Technology, Kota (Bilaspur)",
+      "state_id": "CG",
+      "city": "Kota, Bilaspur",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://cvru.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "kvit_raipur",
+      "name": "Krishna's Vikash Institute of Technology, Raipur",
+      "state_id": "CG",
+      "city": "Raipur",
+      "type": "Engineering college",
+      "ownership": "Private",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "mats_raipur",
+      "name": "MATS School of Engineering & IT, Aarang (Raipur)",
+      "state_id": "CG",
+      "city": "Aarang, Raipur",
+      "type": "University",
+      "ownership": "Private university",
+      "confidence_level": "high",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the Directorate of Technical Education.",
+      "contacts": {
+        "website": "https://cgdteraipur.cgstate.gov.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "On the official list of colleges in the 2026 Chhattisgarh B.Tech counselling. Branches are from a published CG PET seat list, so new branches may be missing. Confirm on the college or counselling website.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://cdnbbsr.s3waas.gov.in/s32eefd571ad72f6712a22e6f6636f0b4c/uploads/2026/06/20260630405260165.pdf"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "ggu_bilaspur_central_university",
+      "name": "Guru Ghasidas Vishwavidyalaya (Central University), Bilaspur",
+      "state_id": "CG",
+      "city": "Bilaspur",
+      "type": "Central university",
+      "ownership": "Central government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://www.ggu.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": "B.Tech seats are all-India seats, with no home-state quota."
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://www.ggu.ac.in/",
+          "https://expertie.com/university/guru-ghasidas-vishwavidyalaya-bilaspur/"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "From 2026 admission pages. B.Tech admission is through JEE Main (JoSAA and CSAB). Most other courses use CUET UG. Confirm on ggu.ac.in.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://www.ggu.ac.in/"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "opju_raigarh",
+      "name": "OP Jindal University, Raigarh",
+      "state_id": "CG",
+      "city": "Raigarh",
+      "type": "Private university",
+      "ownership": "Private",
+      "confidence_level": "medium",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://www.opju.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://www.opju.ac.in/",
+          "https://collegeandfees.com/colleges/o-p-jindal-university-raigarh"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "From 2026 admission pages. Private university fees are much higher than government colleges. Compare the full 4-year cost first.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://www.opju.ac.in/"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "snpv_raigarh",
+      "name": "Shaheed Nandkumar Patel Vishwavidyalaya, Raigarh",
+      "state_id": "CG",
+      "city": "Raigarh",
+      "type": "State university",
+      "ownership": "State government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://snpv.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://snpv.ac.in/",
+          "https://uni-admission.aglasem.com/chhattisgarh/snpv-raigarh/"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "State university. Most students study in its affiliated colleges, so ask which subjects are taught at the college nearest to you. Covers colleges in Raigarh, Korba, Janjgir-Champa and Sakti.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://snpv.ac.in/"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "abvv_bilaspur",
+      "name": "Atal Bihari Vajpayee Vishwavidyalaya (Bilaspur University)",
+      "state_id": "CG",
+      "city": "Bilaspur",
+      "type": "State university",
+      "ownership": "State government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://www.bilaspuruniversity.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://www.bilaspuruniversity.ac.in/",
+          "https://www.careers360.com/university/atal-bihari-vajpayee-vishwavidyalaya-bilaspur"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "State university. Most students study in its affiliated colleges, so ask which subjects are taught at the college nearest to you.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_AICTE_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://www.bilaspuruniversity.ac.in/"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gmc_korba",
+      "name": "Government Medical College, Korba (Late Bisahu Das Mahant Memorial)",
+      "state_id": "CG",
+      "city": "Korba",
+      "type": "Government medical college",
+      "ownership": "State government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://sbdmscm.edu.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges",
+          "https://www.edufever.com/chhattisgarh-neet-counselling-seat-matrix/"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "In the 2026 Chhattisgarh MBBS seat lists. Admission needs NEET UG. Seat numbers change, so check the state DME and MCC lists. Private medical colleges in the state are not listed here yet.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "NMC"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gmc_raigarh",
+      "name": "Government Medical College, Raigarh (Late Shri Lakhiram Agrawal Memorial)",
+      "state_id": "CG",
+      "city": "Raigarh",
+      "type": "Government medical college",
+      "ownership": "State government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://www.gmcraigarh.edu.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges",
+          "https://www.edufever.com/chhattisgarh-neet-counselling-seat-matrix/"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "In the 2026 Chhattisgarh MBBS seat lists. Admission needs NEET UG. Seat numbers change, so check the state DME and MCC lists. Private medical colleges in the state are not listed here yet.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "NMC"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "jnm_medical_raipur",
+      "name": "Pt. Jawahar Lal Nehru Memorial Medical College, Raipur",
+      "state_id": "CG",
+      "city": "Raipur",
+      "type": "Government medical college",
+      "ownership": "State government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the national medical counselling site.",
+      "contacts": {
+        "website": "https://mcc.nic.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges",
+          "https://www.edufever.com/chhattisgarh-neet-counselling-seat-matrix/"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "In the 2026 Chhattisgarh MBBS seat lists. Admission needs NEET UG. Seat numbers change, so check the state DME and MCC lists. Private medical colleges in the state are not listed here yet.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "NMC"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gmc_rajnandgaon",
+      "name": "Government Medical College, Rajnandgaon",
+      "state_id": "CG",
+      "city": "Rajnandgaon",
+      "type": "Government medical college",
+      "ownership": "State government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the national medical counselling site.",
+      "contacts": {
+        "website": "https://mcc.nic.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges",
+          "https://www.edufever.com/chhattisgarh-neet-counselling-seat-matrix/"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "In the 2026 Chhattisgarh MBBS seat lists. Admission needs NEET UG. Seat numbers change, so check the state DME and MCC lists. Private medical colleges in the state are not listed here yet.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "NMC"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gmc_ambikapur",
+      "name": "Government Medical College, Ambikapur",
+      "state_id": "CG",
+      "city": "Ambikapur",
+      "type": "Government medical college",
+      "ownership": "State government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the national medical counselling site.",
+      "contacts": {
+        "website": "https://mcc.nic.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges",
+          "https://www.edufever.com/chhattisgarh-neet-counselling-seat-matrix/"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "In the 2026 Chhattisgarh MBBS seat lists. Admission needs NEET UG. Seat numbers change, so check the state DME and MCC lists. Private medical colleges in the state are not listed here yet.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "NMC"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gmc_kanker",
+      "name": "Government Medical College, Kanker",
+      "state_id": "CG",
+      "city": "Kanker",
+      "type": "Government medical college",
+      "ownership": "State government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the national medical counselling site.",
+      "contacts": {
+        "website": "https://mcc.nic.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges",
+          "https://www.edufever.com/chhattisgarh-neet-counselling-seat-matrix/"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "In the 2026 Chhattisgarh MBBS seat lists. Admission needs NEET UG. Seat numbers change, so check the state DME and MCC lists. Private medical colleges in the state are not listed here yet.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "NMC"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "gmc_mahasamund",
+      "name": "Government Medical College, Mahasamund",
+      "state_id": "CG",
+      "city": "Mahasamund",
+      "type": "Government medical college",
+      "ownership": "State government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "The college website is not confirmed, so this link goes to the national medical counselling site.",
+      "contacts": {
+        "website": "https://mcc.nic.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges",
+          "https://www.edufever.com/chhattisgarh-neet-counselling-seat-matrix/"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "In the 2026 Chhattisgarh MBBS seat lists. Admission needs NEET UG. Seat numbers change, so check the state DME and MCC lists. Private medical colleges in the state are not listed here yet.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "NMC"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://neet2seat.com/guides/chhattisgarh/chhattisgarh-medical-colleges"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "igkv_raipur",
+      "name": "College of Agriculture, Raipur (IGKV)",
+      "state_id": "CG",
+      "city": "Raipur",
+      "type": "Government agriculture college",
+      "ownership": "State government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://igkv.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://igkv.ac.in/",
+          "https://www.collegedekho.com/articles/list-of-colleges-accepting-cg-pat-scores/"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "Government agriculture college under Indira Gandhi Krishi Vishwavidyalaya. Admission is through CG PAT. Confirm seats on igkv.ac.in.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_state_university_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://igkv.ac.in/"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "igkv_bilaspur",
+      "name": "TCB College of Agriculture, Bilaspur (IGKV)",
+      "state_id": "CG",
+      "city": "Bilaspur",
+      "type": "Government agriculture college",
+      "ownership": "State government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://igkv.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://igkv.ac.in/",
+          "https://www.collegedekho.com/articles/list-of-colleges-accepting-cg-pat-scores/"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "Government agriculture college under Indira Gandhi Krishi Vishwavidyalaya. Admission is through CG PAT. Confirm seats on igkv.ac.in.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_state_university_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://igkv.ac.in/"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "igkv_janjgir_champa",
+      "name": "College of Agriculture, Janjgir-Champa (IGKV)",
+      "state_id": "CG",
+      "city": "Janjgir-Champa",
+      "type": "Government agriculture college",
+      "ownership": "State government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://igkv.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://igkv.ac.in/",
+          "https://www.collegedekho.com/articles/list-of-colleges-accepting-cg-pat-scores/"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "Government agriculture college under Indira Gandhi Krishi Vishwavidyalaya. Admission is through CG PAT. Confirm seats on igkv.ac.in.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_state_university_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://igkv.ac.in/"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
+      }
+    },
+    {
+      "id": "igkv_raigarh",
+      "name": "College of Agriculture, Raigarh (IGKV)",
+      "state_id": "CG",
+      "city": "Raigarh",
+      "type": "Government agriculture college",
+      "ownership": "State government",
+      "confidence_level": "medium",
+      "contact_missing_reason": "",
+      "contacts": {
+        "website": "https://igkv.ac.in/",
+        "email": "",
+        "phone": ""
+      },
+      "highlights": {
+        "notes": ""
+      },
+      "verification": {
+        "nirf_band": "",
+        "last_verified_on": "2026-12-30",
+        "source_urls": [
+          "https://igkv.ac.in/",
+          "https://www.collegedekho.com/articles/list-of-colleges-accepting-cg-pat-scores/"
+        ]
+      },
+      "programs_verified": true,
+      "programs_note": "Government agriculture college under Indira Gandhi Krishi Vishwavidyalaya. Admission is through CG PAT. Confirm seats on igkv.ac.in.",
+      "cost_band": {
+        "living_city_band": "low",
+        "hostel_context": "unknown",
+        "monthly_budget_min": 8000,
+        "monthly_budget_max": 15000,
+        "method": "heuristic",
+        "confidence": "low",
+        "last_updated": "2026-12-30",
+        "notes": "Estimated from city band; verify with official hostel or fee pages."
+      },
+      "recognition": {
+        "university_status": "unknown",
+        "regulators_required": [
+          "UGC_or_state_university_context"
+        ],
+        "regulators_verified": [],
+        "verification_urls": [
+          "https://igkv.ac.in/"
+        ],
+        "confidence": "medium",
+        "last_updated": "2026-12-30",
+        "notes": ""
       }
     }
   ]

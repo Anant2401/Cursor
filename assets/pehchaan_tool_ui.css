@@ -753,3 +753,5 @@ details.pc-how.pc-how { margin-top: 14px; padding: 0 16px; border: 1px solid rgb
 .pc-how > summary:focus-visible, .pc-adv > summary:focus-visible { outline: 2px solid #ef9f27; outline-offset: 2px; border-radius: 6px; }
 .pc-adv > summary { color: var(--teal-dark); }
 .pc-adv[open] > summary { margin-bottom: 10px; }
+.pc-wa { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin: 10px 0 0; padding: 0 18px; border-radius: 12px; background: #0f7a4f; color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; }
+.pc-wa:hover, .pc-wa:focus-visible { background: #085041; }

@@ -4,7 +4,7 @@
     "state_id": "IN",
     "state_label": "All-India (national counselling)",
     "count": 77,
-    "generated_on": "2026-05-09"
+    "generated_on": "2026-12-30"
   },
   "programs": [
     {
@@ -153,13 +153,12 @@
       },
       "last_verified_on": "2026-05-07",
       "admission_route": {
-        "primary": "mixed",
+        "primary": "all_india_counselling",
         "exam_ids": [
           "neet"
         ],
         "pathways": [
-          "mcc",
-          "state_counselling"
+          "MCC all-India counselling"
         ],
         "verification_url": "https://mcc.nic.in/",
         "confidence": "medium",

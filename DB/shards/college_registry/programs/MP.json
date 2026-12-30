@@ -4,7 +4,7 @@
     "state_id": "MP",
     "state_label": "Madhya Pradesh",
     "count": 85,
-    "generated_on": "2026-05-09"
+    "generated_on": "2026-12-30"
   },
   "programs": [
     {
@@ -254,15 +254,14 @@
       },
       "last_verified_on": "2026-05-07",
       "admission_route": {
-        "primary": "mixed",
+        "primary": "all_india_counselling",
         "exam_ids": [
           "neet"
         ],
         "pathways": [
-          "mcc",
-          "state_counselling"
+          "MCC all-India counselling"
         ],
-        "verification_url": "https://www.aiimsbhopal.edu.in/",
+        "verification_url": "https://mcc.nic.in/",
         "confidence": "medium",
         "last_updated": "2026-05-09",
         "notes": "Rule-based backfill; verify on official counselling/institute portals."

@@ -7,7 +7,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-KE1EW5E2BS');
+  gtag('config', 'G-KE1EW5E2BS', { allow_google_signals: false, allow_ad_personalization_signals: false });
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -827,13 +827,17 @@ document.getElementById('input-lastname').addEventListener('keydown', function(e
   if (e.key==='Enter') document.getElementById('btn-continue').click();
 });
 
+function updateProgress() {
+  document.getElementById('prog-fill').style.width = (Object.keys(answers).length/(TOTAL_SECTIONS*7)*100)+'%';
+}
+
 function renderQuiz(idx) {
   var sec = SECTIONS[idx];
   var sc  = SECTION_COLORS[sec.id];
   var totalQ = TOTAL_SECTIONS * 7;
   document.getElementById('quiz-part-label').textContent = 'Part '+(idx+1)+' of '+TOTAL_SECTIONS+' — '+sec.name;
   document.getElementById('quiz-count').textContent = 'Q '+(idx*7+1)+'–'+(idx*7+7)+' of '+totalQ;
-  document.getElementById('prog-fill').style.width = (idx/TOTAL_SECTIONS*100)+'%';
+  updateProgress();
   document.getElementById('sec-icon').textContent = sec.emoji;
   document.getElementById('sec-icon').style.background = sc.bg;
   document.getElementById('sec-name').textContent = sec.name;
@@ -873,6 +877,7 @@ document.getElementById('q-list').addEventListener('click', function(e){
   var val = parseInt(t.getAttribute('data-val'), 10);
   if (!key || val !== val) return;
   answers[key]=val;
+  updateProgress();
   var row = t.closest ? t.closest('.btn-row') : null;
   if (row) { var btns=row.querySelectorAll('.opt'); for (var i=0;i<btns.length;i++) btns[i].classList.remove('sel'); }
   t.classList.add('sel');
@@ -1065,5 +1070,6 @@ function buildResults() {
 }
 </script>
 <script src="../assets/pehchaan_translate.js"></script>
+<script src="../assets/pehchaan_whatsapp.js"></script>
 </body>
 </html>

@@ -7,7 +7,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-KE1EW5E2BS');
+  gtag('config', 'G-KE1EW5E2BS', { allow_google_signals: false, allow_ad_personalization_signals: false });
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -237,6 +237,8 @@ a.btn-pe-primary{display:block;text-align:center;text-decoration:none;box-sizing
         <option value="all_india_counselling">All-India counselling</option>
         <option value="state_counselling">State counselling</option>
         <option value="institute_level">Institute-level process</option>
+        <option value="national_exam">National entrance exam</option>
+        <option value="state_university_merit">Class 12 marks (merit)</option>
         <option value="mixed">Mixed route</option>
         <option value="verify">Verify first</option>
       </select>
@@ -274,6 +276,7 @@ a.btn-pe-primary{display:block;text-align:center;text-decoration:none;box-sizing
   </div>
 </div>
 
+<script src="../assets/pehchaan_exam_status.js"></script>
 <script src="../assets/pehchaan_journey.js"></script>
 <script src="../assets/db-adapters.js"></script>
 <script src="../assets/pehchaan_career_registry_prefill.js"></script>
@@ -408,6 +411,11 @@ function isCollegeGroup(c){
   var n = cleanCollegeName(c && c.name);
   if (/^(Acharya|Sir J\.J\.|PES University|University of Mumbai|Bangalore Medical College|Banaras Hindu University)/.test(n)) return false;
   return /\s\/\s/.test(n) || /\b(colleges|universities|campuses|clusters?|GMCs|NITs|IITs|IIITs|NLUs|schemes)\b/i.test(n) || /^Unknown city$/i.test((c && c.city) || '') && /examples|etc\./i.test(c.name);
+}
+
+function niceDate(s){
+  var t = window.PehchaanExamStatus ? PehchaanExamStatus.iso(s) : null;
+  return t === null ? 'recently' : new Date(t).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 }
 
 function cardsFromPrograms(programs){
@@ -562,6 +570,9 @@ function renderResults(reason, programs){
       clat_ug: 'CLAT UG',
       clat26: 'CLAT UG',
       cuet_ug: 'CUET UG',
+      cuet: 'CUET UG',
+      cg_pet: 'CG PET',
+      cg_pat: 'CG PAT',
       nift: 'NIFT',
       arch: 'NATA / Architecture entrance'
     };
@@ -584,6 +595,8 @@ function renderResults(reason, programs){
     if (v === 'state_counselling') return 'State counselling';
     if (v === 'all_india_counselling') return 'All-India counselling';
     if (v === 'institute_level') return 'Institute-level process';
+    if (v === 'national_exam') return 'National entrance exam';
+    if (v === 'state_university_merit') return 'Class 12 marks (merit)';
     if (v === 'mixed') return 'Mixed route';
     return 'Verify with official sources';
   }
@@ -605,7 +618,8 @@ function renderResults(reason, programs){
       UGC_or_AICTE_context: 'UGC / AICTE context',
       UGC_or_state_university_context: 'UGC / state university context',
       DCI_or_equivalent: 'Dental regulator (DCI/equivalent)',
-      NCISM_or_NCH: 'AYUSH regulator (NCISM/NCH)'
+      NCISM_or_NCH: 'AYUSH regulator (NCISM/NCH)',
+      NMC: 'National Medical Commission (NMC)'
     };
     return map[id] || id;
   }
@@ -649,8 +663,9 @@ function renderResults(reason, programs){
     var cityStateHtml = '<span>' + esc(c.city || '—') + '</span>';
     if (state) cityStateHtml += '<span class="college-meta-dot" aria-hidden="true"> · </span><span>' + esc(state.label) + '</span>';
     var livingV = (c.cost_band && c.cost_band.living_city_band) ? (titleCaseId(c.cost_band.living_city_band) + ' band') : '—';
-    var snapV = row.snapshotDate ? esc(row.snapshotDate) : '—';
+    var snapV = row.snapshotDate ? esc(niceDate(row.snapshotDate)) : '—';
     var nirf = (c.verification && c.verification.nirf_band) ? String(c.verification.nirf_band).trim() : '';
+    if (/verify/i.test(nirf)) nirf = '';
     if (/^varies/i.test(nirf)) nirf = '';
     var chipWrapClass = 'course-chip-wrap' + ((row.courses || []).length > 12 ? ' course-chip-wrap--scroll' : '');
     var courseChips = (row.courses || []).map(function(courseLabel){
@@ -666,16 +681,16 @@ function renderResults(reason, programs){
     html += '<div class="college-pill-row">';
     if (c.type) html += '<span class="pill pill-type">' + esc(c.type) + '</span>';
     if (c.ownership) html += '<span class="pill pill-own">' + esc(c.ownership) + '</span>';
-    if (c.programs_verified) html += '<span class="pill pill-curate">Curated programmes</span>';
+    if (c.programs_verified) html += '<span class="pill pill-curate">Checked ' + esc(niceDate(c.verification && c.verification.last_verified_on)) + '</span>';
     if (isCollegeGroup(c)) html += '<span class="pill pill-data">Group of colleges, not one college</span>';
     if (row.unverifiedProgrammes) html += '<span class="pill pill-data">Branch list not yet verified</span>';
     html += '</div></div>';
-    html += '<span class="pill pill-data">' + esc(titleCaseId(c.confidence_level || 'medium')) + ' data confidence</span>';
+    if (!c.programs_verified) html += '<span class="pill pill-data">' + esc(titleCaseId(c.confidence_level || 'medium')) + ' data confidence</span>';
     html += '</div>';
 
     html += '<div class="college-stat-grid">';
     html += '<div class="stat-tile"><div class="stat-tile-k">Location</div><div class="stat-tile-v">' + esc(locPlain) + '</div></div>';
-    html += '<div class="stat-tile"><div class="stat-tile-k">Dataset snapshot</div><div class="stat-tile-v">' + snapV + '</div></div>';
+    html += '<div class="stat-tile"><div class="stat-tile-k">Data last updated</div><div class="stat-tile-v">' + snapV + '</div></div>';
     html += '<div class="stat-tile"><div class="stat-tile-k">Living cost cue</div><div class="stat-tile-v">' + esc(livingV) + '</div></div>';
     html += '</div>';
     if (nirf) html += '<p class="meta" style="margin:-4px 0 12px;">NIRF context (if listed): <strong>' + esc(nirf) + '</strong> — use only as orientation; verify current cycle on official sources.</p>';
@@ -684,7 +699,7 @@ function renderResults(reason, programs){
     html += '<div class="' + chipWrapClass + '" role="list">' + courseChips + '</div>';
     html += '<p class="meta course-list-footnote">' + esc(
       (c.programs_verified)
-        ? 'These programme names are from curator-reviewed overrides. Cutoffs, intake, and offerings still change every year — confirm on the official admissions page.'
+        ? (c.programs_note || 'Course list checked. Seats and fees change every year, so confirm on the official admissions page.')
         : (row.unverifiedProgrammes
             ? 'These branches are suggestions, not checked against this college\'s official list yet. Confirm every branch, seat and fee on the institute admissions page before you plan around them.'
             : 'Branches may include catalogue-style suggestions for this stream. Confirm every programme on the institute admissions page.')
@@ -695,7 +710,9 @@ function renderResults(reason, programs){
       html += '<p style="margin:0;font-size:12px;color:var(--gray);line-height:1.65">' + esc(row.exams.join(' · ')) + '</p></div>';
     }
 
-    if ((c.highlights && c.highlights.unique_point) || (c.highlights && c.highlights.why_choose)) {
+    /* Skip template sentences that say nothing specific about the college. */
+    var templated = /contributes a distinct local option|priority is matching stream/i.test(JSON.stringify(c.highlights || {}));
+    if (!templated && ((c.highlights && c.highlights.unique_point) || (c.highlights && c.highlights.why_choose))) {
       html += '<div class="section-card"><div class="section-head"><span class="section-head-icon" aria-hidden="true">' + svgHighlight + '</span><div class="section-title">Why this college</div></div>';
       if (c.highlights && c.highlights.unique_point) html += '<p style="margin:0 0 8px;font-size:12px;color:var(--text);line-height:1.65"><strong>Unique angle:</strong> ' + esc(c.highlights.unique_point) + '</p>';
       if (c.highlights && c.highlights.why_choose) html += '<p style="margin:0;font-size:12px;color:var(--gray);line-height:1.65"><strong>Fit signal:</strong> ' + esc(c.highlights.why_choose) + '</p>';
@@ -742,6 +759,7 @@ function renderResults(reason, programs){
     }
     if (hasAdmissionDetail || hasCostDetail || hasRecognitionDetail) html += '</div>';
 
+    if (c.contact_missing_reason && c.programs_verified) html += '<p class="meta" style="margin:10px 0 0">' + esc(c.contact_missing_reason) + '</p>';
     if (c.contacts && c.contacts.website) {
       html += '<a class="cta-website" href="' + esc(safeHttp(c.contacts.website)) + '" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>Open official website</a>';
     }
@@ -925,5 +943,6 @@ Promise.all([
 });
 </script>
 <script src="../assets/pehchaan_translate.js"></script>
+<script src="../assets/pehchaan_whatsapp.js"></script>
 </body>
 </html>
