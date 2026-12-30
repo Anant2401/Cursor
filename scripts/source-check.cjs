@@ -22,8 +22,18 @@ async function fetchOne(src) {
     signal: AbortSignal.timeout(60000),
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const buf = Buffer.from(await res.arrayBuffer());
-  return { sha256: crypto.createHash("sha256").update(buf).digest("hex"), bytes: buf.length };
+  let buf = Buffer.from(await res.arrayBuffer());
+  // Web pages carry tokens and scripts that change on every visit, so compare only the visible text.
+  if (/html/i.test(res.headers.get("content-type") || "")) {
+    const text = buf.toString("utf8")
+      .replace(/<(script|style|noscript)\b[\s\S]*?<\/\1>/gi, " ")
+      .replace(/<!--[\s\S]*?-->/g, " ").replace(/<[^>]+>/g, " ")
+      .replace(/(visitors?|hits?|last updated)\W*[\d,:/ .-]+/gi, " ")
+      .replace(/\s+/g, " ").trim();
+    if (text.length < 200) throw new Error("page has almost no readable text (it may need a browser)");
+    buf = Buffer.from(text);
+  }
+  return { sha256: crypto.createHash("sha256").update(buf).digest("hex") };
 }
 
 (async () => {
@@ -36,7 +46,7 @@ async function fetchOne(src) {
   for (const src of cfg.sources) {
     try {
       const now = await fetchOne(src);
-      next[src.id] = { ...now, checked: new Date().toISOString() };
+      next[src.id] = now;
       const before = prev[src.id]?.sha256;
       let status;
       if (!before) status = "NEW (first check)";

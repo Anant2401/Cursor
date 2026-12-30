@@ -12,7 +12,7 @@
       "id": "upsc_calendar_2027",
       "group": "exam_calendar",
       "url": "https://upsc.gov.in/examination-calendar/",
-      "feeds": "DB/pehchaan_exam_data.json",
+      "feeds": "DB/pehchaan_exam_data.json and DB/pehchaan_deadlines.json",
       "note": "UPSC examination calendar page (lists the 2027 annual calendar PDF)"
     },
     {
@@ -28,6 +28,62 @@
       "url": "https://www.nirfindia.org/Home",
       "feeds": "DB/pehchaan_college_registry.json (ranking fields)",
       "note": "NIRF home page; 2026 rankings not yet published at last check"
+    },
+    {
+      "id": "cgpsc",
+      "group": "exam_calendar",
+      "url": "https://psc.cg.gov.in",
+      "feeds": "DB/pehchaan_deadlines.json and DB/pehchaan_exam_data.json",
+      "note": "CGPSC notices"
+    },
+    {
+      "id": "cgssb",
+      "group": "exam_calendar",
+      "url": "https://cgssb.cgstate.gov.in",
+      "feeds": "DB/pehchaan_deadlines.json and DB/pehchaan_exam_data.json",
+      "note": "CG Vyapam / CGSSB: PET, PPT, PAT, B.Ed., TET dates"
+    },
+    {
+      "id": "nta_jee",
+      "group": "exam_calendar",
+      "url": "https://jeemain.nta.nic.in",
+      "feeds": "DB/pehchaan_deadlines.json and DB/pehchaan_exam_data.json",
+      "note": "JEE Main notices"
+    },
+    {
+      "id": "nta_neet",
+      "group": "exam_calendar",
+      "url": "https://neet.nta.nic.in",
+      "feeds": "DB/pehchaan_deadlines.json and DB/pehchaan_exam_data.json",
+      "note": "NEET UG notices"
+    },
+    {
+      "id": "nta_cuet",
+      "group": "exam_calendar",
+      "url": "https://cuet.nta.nic.in",
+      "feeds": "DB/pehchaan_deadlines.json and DB/pehchaan_exam_data.json",
+      "note": "CUET UG notices"
+    },
+    {
+      "id": "ssc",
+      "group": "exam_calendar",
+      "url": "https://ssc.gov.in",
+      "feeds": "DB/pehchaan_deadlines.json and DB/pehchaan_exam_data.json",
+      "note": "SSC notices and calendar"
+    },
+    {
+      "id": "nsp",
+      "group": "scholarships",
+      "url": "https://scholarships.gov.in/",
+      "feeds": "DB/pehchaan_scholarships.json and DB/pehchaan_deadlines.json",
+      "note": "National Scholarship Portal last dates"
+    },
+    {
+      "id": "cg_scholarship",
+      "group": "scholarships",
+      "url": "https://postmatric-scholarship.cg.nic.in",
+      "feeds": "DB/pehchaan_scholarships.json and DB/pehchaan_deadlines.json",
+      "note": "CG post-matric scholarship last dates"
     }
   ]
 }

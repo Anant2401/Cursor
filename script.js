@@ -107,6 +107,34 @@ function initCareerToolsSection() {
   let startHereToolKeys = null;
 
   const toolInsights = {
+    deadlines: {
+      bestFor: "Anyone filling exam or scholarship forms this year",
+      time: "1-2 minutes",
+      output: "Open forms, upcoming forms and exam dates",
+      highlights: [
+        "Shows which forms close first, so nothing is missed",
+        "Includes Chhattisgarh exams as well as national ones",
+        "Tells you how sure each date is, with a link to the official website",
+      ],
+      pairsWith: [
+        { label: "Exam Roadmap Builder", href: "Tools/pehchaan_exam_roadmap.html" },
+        { label: "Scholarship Finder", href: "Tools/pehchaan_scholarship_finder.html" },
+      ],
+    },
+    scholarship: {
+      bestFor: "College and diploma students who need help with fees",
+      time: "1 minute",
+      output: "Scholarships and supported loans you may be able to get",
+      highlights: [
+        "Checks income, course, category and state rules for you",
+        "Keeps scholarships and loans separate, so you know what must be repaid",
+        "Lists the papers to keep ready before you apply",
+      ],
+      pairsWith: [
+        { label: "Financing & EMI", href: "Tools/pehchaan_financing_reality.html" },
+        { label: "Deadline Calendar", href: "Tools/pehchaan_deadline_calendar.html" },
+      ],
+    },
     assessment: {
       bestFor: "Students unsure about best-fit careers",
       time: "8-10 minutes",
@@ -443,7 +471,8 @@ function initCareerToolsSection() {
     const clearBtn = document.getElementById("start-here-clear");
     if (clearBtn) clearBtn.hidden = false;
     requestAnimationFrame(() => {
-      toolsSection.querySelector("#tools-grid")?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      // Keep the answer card in view: it holds the student's next step.
+      document.getElementById("start-here-card")?.scrollIntoView({ behavior: "smooth", block: "start" });
     });
   };
 
@@ -474,6 +503,8 @@ function initStartHere() {
     privatejourney: "Private Sector Journey",
     roi: "ROI & Reality Bridge",
     financing: "Financing & EMI",
+    deadlines: "Deadline Calendar",
+    scholarship: "Scholarship Finder",
     roadmap: "Exam Roadmap",
     planb: "Plan B",
     skillgap: "Skill Gap",
@@ -487,14 +518,14 @@ function initStartHere() {
       title: "Stream Advisor (10th Class)",
       text: "Your first priority is picking the right subjects. Start with stream clarity, then move to deeper career planning.",
       href: "Tools/pehchaan_stream_advisor.html",
-      summary: "Result A: Start with Stream Advisor.",
+      summary: "Start with Stream Advisor.",
       tools: ["stream", "assessment", "salary"],
     },
     parentguide: {
       title: "Parent's Guide (FAQ)",
       text: "We have a dedicated hub for parent concerns on marks, costs, choices, and practical next steps.",
       href: "Tools/parents-guide/index.html",
-      summary: "Result E: Parent's Guide is your best starting point.",
+      summary: "Parent's Guide is your best starting point.",
       tools: ["parentguide", "financing", "roi"],
     },
     collegefinder: {
@@ -517,6 +548,20 @@ function initStartHere() {
       href: "Tools/pehchaan_career_assessment.html",
       summary: "Best next step: Career Assessment.",
       tools: ["assessment", "salary", "collegefinder"],
+    },
+    scholarship: {
+      title: "Scholarship Finder",
+      text: "Answer a few questions to see scholarships and government-supported loans you may be able to apply for.",
+      href: "Tools/pehchaan_scholarship_finder.html",
+      summary: "Best next step: Scholarship Finder.",
+      tools: ["scholarship", "financing", "roi"],
+    },
+    deadlines: {
+      title: "Deadline Calendar",
+      text: "See which exam and scholarship forms are open now and which open next.",
+      href: "Tools/pehchaan_deadline_calendar.html",
+      summary: "Best next step: Deadline Calendar.",
+      tools: ["deadlines", "roadmap", "planb"],
     },
     financing: {
       title: "Financing & EMI Reality",
@@ -656,7 +701,7 @@ function initStartHere() {
     if (persona === "school_11_12") {
       if (choice === "clarity_career") return renderResult("assessment", ["assessment", "salary", "collegefinder"]);
       if (choice === "clarity_path") return renderResult("collegefinder", ["roadmap", "collegefinder", "planb", "roi"]);
-      if (choice === "clarity_money") return renderResult("financing", ["financing", "roi", "salary"]);
+      if (choice === "clarity_money") return renderResult("scholarship", ["scholarship", "financing", "roi", "salary"]);
       if (choice === "clarity_execution") return renderResult("roadmap", ["roadmap", "planb", "collegefinder"]);
     }
 
@@ -679,7 +724,63 @@ function initStartHere() {
 
   restartBtn.addEventListener("click", restart);
   restart();
+
+  // "Who are you?" cards in the hero answer question 1 and jump to question 2.
+  document.querySelectorAll("[data-persona]").forEach((card) => {
+    card.addEventListener("click", () => {
+      restart();
+      q1.value = card.dataset.persona;
+      q1.dispatchEvent(new Event("change"));
+      if (card.dataset.persona !== "parent") window.setTimeout(() => q2.focus({ preventScroll: true }), 500);
+    });
+  });
 }
+
+/** Up to three forms closing within 30 days or opening within 21 days, from the same file as the Deadline Calendar. */
+async function initDeadlineStrip() {
+  const box = document.getElementById("deadline-strip");
+  const list = document.getElementById("ds-list");
+  const S = window.PehchaanExamStatus;
+  if (!box || !list || !S) return;
+  try {
+    const res = await fetch("DB/pehchaan_deadlines.json");
+    if (!res.ok) return;
+    const { items } = await res.json();
+    const today = S.todayIST();
+    const days = (iso) => Math.round((S.iso(iso) - today) / S.DAY);
+    const when = (n) => (n === 0 ? "today" : n === 1 ? "tomorrow" : `in ${n} days`);
+    const soon = items
+      .map((it) => {
+        const open = it.apply_start ? days(it.apply_start) : null;
+        const close = it.apply_end ? days(it.apply_end) : null;
+        if (open !== null && open > 0) return open <= 21 ? { it, n: open, text: `Opens ${when(open)}`, hot: false } : null;
+        return close !== null && close >= 0 && close <= 30 ? { it, n: close, text: `Closes ${when(close)}`, hot: close <= 7 } : null;
+      })
+      .filter(Boolean)
+      .sort((a, b) => a.n - b.n)
+      .slice(0, 3);
+    if (!soon.length) return;
+    soon.forEach(({ it, text, hot }) => {
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = "Tools/pehchaan_deadline_calendar.html";
+      const name = document.createElement("span");
+      name.className = "ds-name";
+      name.textContent = it.name;
+      const pill = document.createElement("span");
+      pill.className = hot ? "ds-pill is-hot" : "ds-pill";
+      pill.textContent = text;
+      a.append(name, pill);
+      li.append(a);
+      list.append(li);
+    });
+    box.hidden = false;
+  } catch {
+    // The strip is a bonus: if dates cannot load, it simply stays hidden.
+  }
+}
+
+initDeadlineStrip();
 
 initStartHere();
 
@@ -836,6 +937,15 @@ if (contactForm) {
     const formData = new FormData(contactForm);
     const payload = Object.fromEntries(formData.entries());
     const saveNote = document.getElementById("contact-save-note");
+    const sendBtn = contactForm.querySelector('button[type="submit"]');
+    sendBtn.disabled = true;
+    sendBtn.textContent = "Sending…";
+    const slowNote = window.setTimeout(() => {
+      if (saveNote) {
+        saveNote.textContent = "Still sending. This can take up to a minute, so please keep this page open.";
+        saveNote.className = "otp-note";
+      }
+    }, 5000);
     try {
       const data = await apiPost("/contact/submit", payload, "Could not submit contact form.");
       if (saveNote) {
@@ -845,9 +955,17 @@ if (contactForm) {
       contactForm.reset();
     } catch (error) {
       if (saveNote) {
-        saveNote.textContent = error.message;
+        saveNote.textContent = `${error.message} Your message is still in the form. You can also email us: `;
+        const mail = document.createElement("a");
+        mail.href = `mailto:hello.pehchaan@gmail.com?subject=${encodeURIComponent("Career guidance: " + (payload.name || ""))}&body=${encodeURIComponent(payload.message || "")}`;
+        mail.textContent = "hello.pehchaan@gmail.com";
+        saveNote.append(mail);
         saveNote.className = "otp-note err";
       }
+    } finally {
+      window.clearTimeout(slowNote);
+      sendBtn.disabled = false;
+      sendBtn.textContent = "Send Message";
     }
   });
 }

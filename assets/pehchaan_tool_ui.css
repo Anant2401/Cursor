@@ -39,7 +39,7 @@
   }
 }
 .filter-card-eyebrow {
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--teal);
   letter-spacing: 0.08em;
@@ -67,7 +67,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 11px;
+  font-size: 12px;
   color: var(--pc-gray);
   background: var(--card-bg, #f8fafc);
   border: 1px solid var(--border);
@@ -81,7 +81,7 @@
   background: var(--teal-light);
   color: var(--teal-dark);
   font-weight: 700;
-  font-size: 11px;
+  font-size: 12px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -142,7 +142,7 @@
   display: block;
 }
 .field-hint {
-  font-size: 11px;
+  font-size: 12px;
   color: var(--pc-gray);
   line-height: 1.45;
   margin-top: 2px;
@@ -294,7 +294,7 @@
 }
 .pc-stat-k,
 .stat-tile-k {
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -526,7 +526,7 @@ body.pc-tool-ui .card.contact-help-card {
   position: relative;
 }
 body.pc-tool-ui .card.contact-help-card .card-title {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--teal-dark);
   text-transform: uppercase;
@@ -677,7 +677,7 @@ body.pc-tool-ui #test-platforms > div > div:last-child {
   min-height: 0;
   overflow: hidden;
   background: #f8fafc;
-  font-size: 11px;
+  font-size: 12px;
   color: #64748b;
   position: relative;
   z-index: 5;
@@ -743,3 +743,13 @@ body.pc-tool-ui #test-platforms > div > div:last-child {
 body {
   top: 0 !important;
 }
+
+/* Short instructions: closed by default so the first question is visible on a phone */
+details.pc-how.pc-how { margin-top: 14px; padding: 0 16px; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 12px; background: rgba(255, 255, 255, 0.08); color: #fff; position: relative; z-index: 1; }
+.pc-how > summary, .pc-adv > summary { cursor: pointer; font-size: 13px; font-weight: 600; padding: 12px 0; min-height: 44px; }
+.pc-how > summary { color: #ef9f27; }
+.pc-how ul { margin: 0 0 14px 1.1rem; padding: 0; }
+.pc-how li { font-size: 13px; line-height: 1.7; margin-bottom: 6px; }
+.pc-how > summary:focus-visible, .pc-adv > summary:focus-visible { outline: 2px solid #ef9f27; outline-offset: 2px; border-radius: 6px; }
+.pc-adv > summary { color: var(--teal-dark); }
+.pc-adv[open] > summary { margin-bottom: 10px; }
