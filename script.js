@@ -107,6 +107,34 @@ function initCareerToolsSection() {
   let startHereToolKeys = null;
 
   const toolInsights = {
+    deadlines: {
+      bestFor: "Anyone filling exam or scholarship forms this year",
+      time: "1-2 minutes",
+      output: "Open forms, upcoming forms and exam dates",
+      highlights: [
+        "Shows which forms close first, so nothing is missed",
+        "Includes Chhattisgarh exams as well as national ones",
+        "Tells you how sure each date is, with a link to the official website",
+      ],
+      pairsWith: [
+        { label: "Exam Roadmap Builder", href: "Tools/pehchaan_exam_roadmap.html" },
+        { label: "Scholarship Finder", href: "Tools/pehchaan_scholarship_finder.html" },
+      ],
+    },
+    scholarship: {
+      bestFor: "College and diploma students who need help with fees",
+      time: "1 minute",
+      output: "Scholarships and supported loans you may be able to get",
+      highlights: [
+        "Checks income, course, category and state rules for you",
+        "Keeps scholarships and loans separate, so you know what must be repaid",
+        "Lists the papers to keep ready before you apply",
+      ],
+      pairsWith: [
+        { label: "Financing & EMI", href: "Tools/pehchaan_financing_reality.html" },
+        { label: "Deadline Calendar", href: "Tools/pehchaan_deadline_calendar.html" },
+      ],
+    },
     assessment: {
       bestFor: "Students unsure about best-fit careers",
       time: "8-10 minutes",
@@ -474,6 +502,8 @@ function initStartHere() {
     privatejourney: "Private Sector Journey",
     roi: "ROI & Reality Bridge",
     financing: "Financing & EMI",
+    deadlines: "Deadline Calendar",
+    scholarship: "Scholarship Finder",
     roadmap: "Exam Roadmap",
     planb: "Plan B",
     skillgap: "Skill Gap",

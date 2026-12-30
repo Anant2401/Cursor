@@ -15,7 +15,9 @@
     assessment: "pehchaan_career_assessment.html",
     mentor: "pehchaan_mentor_connect.html"
     ,
-    collegeFinder: "pehchaan_college_finder.html"
+    collegeFinder: "pehchaan_college_finder.html",
+    deadlines: "pehchaan_deadline_calendar.html",
+    scholarship: "pehchaan_scholarship_finder.html"
   };
 
   function u(fileKey, params) {

@@ -524,6 +524,7 @@
 
 </div><!-- /container -->
 
+<script src="../assets/pehchaan_exam_status.js"></script>
 <script src="../assets/pehchaan_journey.js"></script>
 <script src="../assets/db-adapters.js"></script>
 <script src="../assets/pehchaan_career_registry_prefill.js"></script>
@@ -850,6 +851,9 @@ async function loadPehchaanExamData() {
           ' Open the tool at /Tools/pehchaan_exam_roadmap.html (capital T) and ensure DB/pehchaan_exam_data.json is deployed.'
       );
     }
+    (data.exams || []).forEach(function (ex) {
+      if (ex && ex.examDate) ex.status = PehchaanExamStatus.derive(ex);
+    });
     assignParsedPayload(data);
     applyHeroStatsFromData();
     hideBootstrapOverlay();
@@ -1427,10 +1431,6 @@ function dotClass(status) {
   var map = {urgent:'urgent', soon:'soon', upcoming:'upcoming', future:'future', done:'done'};
   return map[status] || 'upcoming';
 }
-function urgencyLabel(status) {
-  var map = {urgent:'Register Now', soon:'Exam Soon', upcoming:'Upcoming', future:'2027', done:'Completed'};
-  return map[status] || 'Upcoming';
-}
 function urgencyClass(status) {
   var map = {urgent:'urg-reg', soon:'urg-exam', upcoming:'urg-prep', future:'urg-result', done:'urg-done'};
   return map[status] || 'urg-prep';
@@ -1438,7 +1438,7 @@ function urgencyClass(status) {
 
 function buildTimeline(exams) {
   var html = '';
-  var order = {done:99, future:10, upcoming:5, soon:2, urgent:1};
+  var order = {done:99, check:20, future:10, upcoming:5, soon:2, urgent:1};
   var list = Array.isArray(exams) ? exams.slice() : [];
   list.sort(function(a, b) { return (order[a.status] || 5) - (order[b.status] || 5); });
 
@@ -1459,7 +1459,7 @@ function buildTimeline(exams) {
     html += '<div class="exam-block-top">';
     html += '<div class="exam-icon">' + escapeHtml(e.emoji) + '</div>';
     html += '<div class="exam-name">' + escapeHtml(e.name) + '</div>';
-    html += '<span class="exam-urgency ' + urgencyClass(e.status) + '">' + escapeHtml(urgencyLabel(e.status)) + '</span>';
+    html += '<span class="exam-urgency ' + urgencyClass(e.status) + '">' + escapeHtml(PehchaanExamStatus.label(e, e.status)) + '</span>';
     html += '</div>';
     if (verifiedLabel) {
       html += '<div class="exam-meta-row"><span class="verified-badge">' + checkSvg + escapeHtml(verifiedLabel) + '</span></div>';
