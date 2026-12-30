@@ -1,0 +1,36 @@
+name: Weekly source check
+
+on:
+  schedule:
+    - cron: "30 3 * * 1"   # Mondays 09:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Download official sources
+        run: node scripts/source-check.cjs
+      - name: Open review pull request if anything changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet -- data-sources/manifest.json; then
+            echo "No source changed."; exit 0
+          fi
+          BRANCH="data-check/$(date +%F)"
+          git config user.name "pehchaan-source-check"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add data-sources
+          git commit -m "Source check: changed official sources"
+          git push -u origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" --title "Source check: changed official sources ($(date +%F))" --body-file data-sources/CHANGES.md --draft || true

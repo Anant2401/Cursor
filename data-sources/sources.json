@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "description": "Official sources checked weekly. A changed file opens a review pull request. Nothing is published automatically.",
+    "priority_order": ["exam_calendar", "college_registry", "rankings"]
+  },
+  "sources": [
+    { "id": "upsc_calendar_2027", "group": "exam_calendar", "url": "https://upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf", "feeds": "DB/pehchaan_exam_data.json", "note": "UPSC programme of examinations 2027" },
+    { "id": "aishe_2023_24", "group": "college_registry", "url": "https://www.dohe-education.gov.in/static/uploads/2026/07/8616f33dfee644ab6b87a2bd0658b18d.pdf", "feeds": "DB/pehchaan_college_registry.json", "note": "AISHE 2023-24 report; checked for a newer year" },
+    { "id": "nirf_home", "group": "rankings", "url": "https://www.nirfindia.org/Home/univ", "feeds": "DB/pehchaan_college_registry.json (ranking fields)", "note": "NIRF ranking index page; change means a new ranking may be out" }
+  ]
+}
