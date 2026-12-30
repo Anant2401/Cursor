@@ -493,7 +493,8 @@ function cardsFromPrograms(programs){
       admissionRouteVerificationUrl: routeVerificationUrl,
       admissionRouteConfidence: Object.keys(routeConfidence)[0] || 'low',
       matchedStreamIds: Object.keys(matchedStreamIds),
-      matchedCourseIds: Object.keys(matchedCourseIds)
+      matchedCourseIds: Object.keys(matchedCourseIds),
+      unverifiedProgrammes: !c.programs_verified && rows.some(isCatalogueExpansionProgram)
     });
   });
   out.sort(function(a, b){
@@ -661,6 +662,7 @@ function renderResults(reason, programs){
     if (c.type) html += '<span class="pill pill-type">' + esc(c.type) + '</span>';
     if (c.ownership) html += '<span class="pill pill-own">' + esc(c.ownership) + '</span>';
     if (c.programs_verified) html += '<span class="pill pill-curate">Curated programmes</span>';
+    if (row.unverifiedProgrammes) html += '<span class="pill pill-data">Branch list not yet verified</span>';
     html += '</div></div>';
     html += '<span class="pill pill-data">' + esc(titleCaseId(c.confidence_level || 'medium')) + ' data confidence</span>';
     html += '</div>';
@@ -677,7 +679,9 @@ function renderResults(reason, programs){
     html += '<p class="meta course-list-footnote">' + esc(
       (c.programs_verified)
         ? 'These programme names are from curator-reviewed overrides. Cutoffs, intake, and offerings still change every year — confirm on the official admissions page.'
-        : 'Branches may include catalogue-style suggestions for this stream. For colleges marked curated, heuristic rows are hidden — confirm every programme on the institute admissions page.'
+        : (row.unverifiedProgrammes
+            ? 'These branches are suggestions, not checked against this college\'s official list yet. Confirm every branch, seat and fee on the institute admissions page before you plan around them.'
+            : 'Branches may include catalogue-style suggestions for this stream. Confirm every programme on the institute admissions page.')
     ) + '</p></div>';
 
     if (row.exams.length) {
