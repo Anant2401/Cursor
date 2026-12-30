@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "description": "Official sources checked weekly. A changed file opens a review pull request. Nothing is published automatically.",
+    "priority_order": [
+      "exam_calendar",
+      "college_registry",
+      "rankings"
+    ]
+  },
+  "sources": [
+    {
+      "id": "upsc_calendar_2027",
+      "group": "exam_calendar",
+      "url": "https://upsc.gov.in/examination-calendar/",
+      "feeds": "DB/pehchaan_exam_data.json",
+      "note": "UPSC examination calendar page (lists the 2027 annual calendar PDF)"
+    },
+    {
+      "id": "aishe_2023_24",
+      "group": "college_registry",
+      "url": "https://pib.gov.in/FactsheetDetails.aspx?Id=150983",
+      "feeds": "DB/pehchaan_college_registry.json",
+      "note": "PIB factsheet on AISHE 2023-24; links to the official reports"
+    },
+    {
+      "id": "nirf_home",
+      "group": "rankings",
+      "url": "https://www.nirfindia.org/Home",
+      "feeds": "DB/pehchaan_college_registry.json (ranking fields)",
+      "note": "NIRF home page; 2026 rankings not yet published at last check"
+    }
+  ]
+}
