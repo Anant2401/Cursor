@@ -1,5 +1,5 @@
 {
-  "last_updated_global": "2026-12-30",
+  "last_updated_global": "2027-01-01",
   "schema_version": "canonical-compat-1.0",
   "notes": "V2.1 — Expanded to 13 states: CG, MH, DL, UP, KA (original) + MP, Odisha, Bihar, Jharkhand, AP, Telangana, Assam, NE states, WB, Rajasthan, Gujarat, Tamil Nadu, Kerala added. All exams have full metadata.",
   "career_fit_summaries": {
@@ -1077,13 +1077,8 @@
       "stream": "any",
       "scope": "National",
       "state_name": "None",
-      "status": "future",
-      "month": "Apr 2027",
-      "examDate": "Apr 11, 2027",
-      "regDate": "Closed (Dec 2–22, 2026)",
       "resultDate": "To be announced",
       "intensity_score": 7,
-      "last_verified": "2026-12-30",
       "desc": "Combined Defence Services Exam II 2026. For graduates only. IMA, INA, AFA, OTA.",
       "guidance": "CDS is for graduates. Syllabus covers English, GK, and Elementary Maths (for IMA/INA/AFA — Maths not needed for OTA).",
       "high_weightage_topics": [
@@ -1103,8 +1098,9 @@
       "scholarships": [],
       "official": "https://upsc.gov.in",
       "official_notification_link": "https://upsc.gov.in/pages/active-examinations",
-      "exam_start": "2027-04-11",
-      "exam_end": "2027-04-11"
+      "date_ids": [
+        "cds27_1"
+      ]
     },
     {
       "id": "cds27_2",
@@ -1117,13 +1113,8 @@
       "stream": "any",
       "scope": "National",
       "state_name": "None",
-      "status": "future",
-      "month": "Sep 2027",
-      "examDate": "Sep 19, 2027",
-      "regDate": "May 12 – Jun 1, 2027",
       "resultDate": "To be announced",
       "intensity_score": 7,
-      "last_verified": "2026-12-30",
       "desc": "Combined Defence Services Exam II 2026. For graduates only. IMA, INA, AFA, OTA.",
       "guidance": "CDS is for graduates. Syllabus covers English, GK, and Elementary Maths (for IMA/INA/AFA — Maths not needed for OTA).",
       "high_weightage_topics": [
@@ -1143,10 +1134,9 @@
       "scholarships": [],
       "official": "https://upsc.gov.in",
       "official_notification_link": "https://upsc.gov.in/pages/active-examinations",
-      "exam_start": "2027-09-19",
-      "exam_end": "2027-09-19",
-      "reg_start": "2027-05-12",
-      "reg_end": "2027-06-01"
+      "date_ids": [
+        "cds27_2"
+      ]
     },
     {
       "id": "ibps26po",
@@ -1409,13 +1399,8 @@
       "stream": "any",
       "scope": "National",
       "state_name": "None",
-      "status": "future",
-      "month": "May–Jun 2027",
-      "examDate": "May–Jun 2027 (dates awaited from NTA)",
-      "regDate": "Feb–Mar 2027 (exact dates awaited)",
       "resultDate": "To be announced",
       "intensity_score": 5,
-      "last_verified": "2026-12-30",
       "desc": "Common University Entrance Test — mandatory for admission to DU, JNU, BHU, AMU, and 250+ central universities.",
       "guidance": "CUET is now mandatory for all Central University UG admissions. Tests subject knowledge from Class 12 syllabus, English, and General Test. Domain subjects are directly from your Class 12 board syllabus.",
       "high_weightage_topics": [
@@ -1443,7 +1428,10 @@
         }
       ],
       "official": "https://cuet.samarth.ac.in",
-      "official_notification_link": "https://cuet.samarth.ac.in"
+      "official_notification_link": "https://cuet.samarth.ac.in",
+      "date_ids": [
+        "cuet27"
+      ]
     },
     {
       "id": "nchm26",
@@ -1756,13 +1744,8 @@
       "stream": "any",
       "scope": "National",
       "state_name": "None",
-      "status": "soon",
-      "month": "Jan 2027",
-      "examDate": "Jan 10, 2027",
-      "regDate": "Closed (Oct 16 – Nov 29, 2026)",
       "resultDate": "Mar 2027",
       "intensity_score": 7,
-      "last_verified": "2026-12-30",
       "desc": "NIFT Entrance Exam 2027 — admission to National Institute of Fashion Technology. Creative Ability Test + Situation Test + GAT.",
       "guidance": "NIFT is India's top fashion design institute. The Creative Ability Test tests design thinking, not just drawing skill. Start building a sketchbook portfolio now. Practice situation tests: given a material, create something in 3 hours.",
       "high_weightage_topics": [
@@ -1791,8 +1774,9 @@
       ],
       "official": "https://nift.ac.in",
       "official_notification_link": "https://nift.ac.in/admission",
-      "exam_start": "2027-01-10",
-      "exam_end": "2027-01-10"
+      "date_ids": [
+        "niftee27"
+      ]
     },
     {
       "id": "jee27s1",
@@ -1808,13 +1792,8 @@
       "stream": "science",
       "scope": "National",
       "state_name": "None",
-      "status": "soon",
-      "month": "Jan 2027",
-      "examDate": "Jan 20–24 and 28, 2027",
-      "regDate": "Closed (Oct 24 – Nov 26, 2026)",
       "resultDate": "Feb 2027",
       "intensity_score": 9,
-      "last_verified": "2026-12-30",
       "desc": "JEE Main 2027 Session 1 — for students currently in Class 11 or 12. Gateway to NITs, IIITs, and GFTIs.",
       "guidance": "If you are in Class 11: This is your first JEE attempt. You have 18 months. Build Physics, Chemistry and Maths foundations deeply — not speed, but understanding. NCERT is non-negotiable — read every line.",
       "high_weightage_topics": [
@@ -1843,8 +1822,9 @@
       ],
       "official": "https://jeemain.nta.nic.in",
       "official_notification_link": "https://jeemain.nta.nic.in",
-      "exam_start": "2027-01-20",
-      "exam_end": "2027-01-28"
+      "date_ids": [
+        "jee27s1"
+      ]
     },
     {
       "id": "jee27s2",
@@ -1860,13 +1840,8 @@
       "stream": "science",
       "scope": "National",
       "state_name": "None",
-      "status": "future",
-      "month": "Apr 2027",
-      "examDate": "Apr 2–7, 2027",
-      "regDate": "Jan 5 – Feb 3, 2027",
       "resultDate": "Apr 2027 (expected)",
       "intensity_score": 9,
-      "last_verified": "2026-12-30",
       "desc": "JEE Main 2027 Session 2. Your second chance this year if Session 1 does not go well, or if you missed the Session 1 form.",
       "guidance": "If you are in Class 11: This is your first JEE attempt. You have 18 months. Build Physics, Chemistry and Maths foundations deeply — not speed, but understanding. NCERT is non-negotiable — read every line.",
       "high_weightage_topics": [
@@ -1895,10 +1870,9 @@
       ],
       "official": "https://jeemain.nta.nic.in",
       "official_notification_link": "https://jeemain.nta.nic.in",
-      "exam_start": "2027-04-02",
-      "exam_end": "2027-04-07",
-      "reg_start": "2027-01-05",
-      "reg_end": "2027-02-03"
+      "date_ids": [
+        "jee27s2"
+      ]
     },
     {
       "id": "neet27",
@@ -1914,13 +1888,8 @@
       "stream": "science",
       "scope": "National",
       "state_name": "None",
-      "status": "future",
-      "month": "May 2027",
-      "examDate": "May 2, 2027 (tentative: first Sunday of May, NTA bulletin awaited)",
-      "regDate": "Feb–Mar 2027 (exact dates awaited)",
       "resultDate": "Jun 2027",
       "intensity_score": 10,
-      "last_verified": "2026-12-30",
       "desc": "NEET UG 2027 — for students currently in Class 11 or repeaters from 2026.",
       "guidance": "NEET requires the deepest Biology knowledge of any entrance exam. Start with NCERT Biology — read line by line. Target: complete Class 11 NEET syllabus by December 2026. 1000+ hours of quality study over 18 months.",
       "high_weightage_topics": [
@@ -1949,8 +1918,9 @@
       ],
       "official": "https://neet.nta.nic.in",
       "official_notification_link": "https://neet.nta.nic.in",
-      "exam_start": "2027-05-02",
-      "exam_end": "2027-05-02"
+      "date_ids": [
+        "neet27"
+      ]
     },
     {
       "id": "upsc27",
@@ -1964,13 +1934,8 @@
       "stream": "any",
       "scope": "National",
       "state_name": "None",
-      "status": "future",
-      "month": "May 2027",
-      "examDate": "Prelims May 23, 2027 → Mains from Aug 20, 2027",
-      "regDate": "Jan 13 – Feb 2, 2027",
       "resultDate": "Jun 2027",
       "intensity_score": 10,
-      "last_verified": "2026-12-30",
       "desc": "UPSC Civil Services Exam 2027 — Prelims expected May 2027. ~1000 vacancies for IAS/IPS/IFS and allied services.",
       "guidance": "If you are in graduation now, UPSC 2027 is realistic if you start serious preparation today. Read newspaper daily. Build foundation in Polity (Laxmikanth), History (NCERT), Geography (NCERT) and Economy (Ramesh Singh).",
       "high_weightage_topics": [
@@ -1995,10 +1960,332 @@
       ],
       "official": "https://upsc.gov.in",
       "official_notification_link": "https://upsc.gov.in/pages/active-examinations",
-      "exam_start": "2027-05-23",
-      "exam_end": "2027-05-23",
-      "reg_start": "2027-01-13",
-      "reg_end": "2027-02-02"
+      "date_ids": [
+        "upsc27"
+      ]
+    },
+    {
+      "id": "cgppt27",
+      "name": "CG PPT 2027 (Pre-Polytechnic Test)",
+      "emoji": "🔧",
+      "careers": [
+        "iti",
+        "jee"
+      ],
+      "stream": "any",
+      "scope": "State",
+      "state_name": "Chhattisgarh",
+      "date_ids": [
+        "cgppt27"
+      ],
+      "resultDate": "",
+      "intensity_score": 3,
+      "desc": "Entrance test for diploma courses in Chhattisgarh polytechnics, after Class 10.",
+      "guidance": "It tests Class 10 Maths and Science. Finish your board syllabus well and you have covered most of it. After a diploma you can join the second year of B.Tech through lateral entry.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://cgssb.cgstate.gov.in",
+      "official_notification_link": "https://cgssb.cgstate.gov.in"
+    },
+    {
+      "id": "cgbed27",
+      "name": "CG Pre B.Ed. 2027",
+      "emoji": "📖",
+      "careers": [
+        "teaching"
+      ],
+      "stream": "any",
+      "scope": "State",
+      "state_name": "Chhattisgarh",
+      "date_ids": [
+        "cgbed27"
+      ],
+      "resultDate": "",
+      "intensity_score": 4,
+      "desc": "Entrance test for the two-year B.Ed. course in Chhattisgarh, after graduation.",
+      "guidance": "Practise reasoning, general knowledge, teaching aptitude, Hindi and English. Solve old papers with a clock.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://cgssb.cgstate.gov.in",
+      "official_notification_link": "https://cgssb.cgstate.gov.in"
+    },
+    {
+      "id": "cgdeled27",
+      "name": "CG Pre D.El.Ed. 2027",
+      "emoji": "📖",
+      "careers": [
+        "teaching"
+      ],
+      "stream": "any",
+      "scope": "State",
+      "state_name": "Chhattisgarh",
+      "date_ids": [
+        "cgdeled27"
+      ],
+      "resultDate": "",
+      "intensity_score": 4,
+      "desc": "Entrance test for the two-year D.El.Ed. course, which trains teachers for Classes 1 to 5.",
+      "guidance": "You can apply after Class 12. Practise reasoning, general knowledge, teaching aptitude, Hindi and English.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://cgssb.cgstate.gov.in",
+      "official_notification_link": "https://cgssb.cgstate.gov.in"
+    },
+    {
+      "id": "cgppht27",
+      "name": "CG PPHT 2027 (Pre-Pharmacy Test)",
+      "emoji": "💊",
+      "careers": [
+        "pharma"
+      ],
+      "stream": "science",
+      "scope": "State",
+      "state_name": "Chhattisgarh",
+      "date_ids": [
+        "cgppht27"
+      ],
+      "resultDate": "",
+      "intensity_score": 4,
+      "desc": "Entrance test for B.Pharm and D.Pharm colleges in Chhattisgarh.",
+      "guidance": "Physics and Chemistry, with Maths or Biology. It uses your Class 11 and 12 syllabus, so your board study counts here too.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://cgssb.cgstate.gov.in",
+      "official_notification_link": "https://cgssb.cgstate.gov.in"
+    },
+    {
+      "id": "cgnursing27",
+      "name": "CG Pre B.Sc. Nursing 2027",
+      "emoji": "🏥",
+      "careers": [
+        "nursing"
+      ],
+      "stream": "science",
+      "scope": "State",
+      "state_name": "Chhattisgarh",
+      "date_ids": [
+        "cgnursing27"
+      ],
+      "resultDate": "",
+      "intensity_score": 4,
+      "desc": "Entrance test for B.Sc. Nursing colleges in Chhattisgarh.",
+      "guidance": "Physics, Chemistry, Biology, English and nursing aptitude. Good for students who want a hospital career without waiting for an MBBS seat.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://cgssb.cgstate.gov.in",
+      "official_notification_link": "https://cgssb.cgstate.gov.in"
+    },
+    {
+      "id": "ssc27cgl",
+      "name": "SSC CGL 2027",
+      "emoji": "🏛️",
+      "careers": [
+        "ssc",
+        "ssccom"
+      ],
+      "stream": "any",
+      "scope": "National",
+      "state_name": "None",
+      "date_ids": [
+        "ssc27"
+      ],
+      "date_expect": "cgl",
+      "resultDate": "",
+      "intensity_score": 7,
+      "desc": "Central government jobs for graduates, such as income tax and audit offices.",
+      "guidance": "Maths, reasoning, English and general awareness. Start with one topic a day and one timed test a week.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://ssc.gov.in",
+      "official_notification_link": "https://ssc.gov.in"
+    },
+    {
+      "id": "ssc27chsl",
+      "name": "SSC CHSL 2027",
+      "emoji": "🏛️",
+      "careers": [
+        "ssc",
+        "ssccom"
+      ],
+      "stream": "any",
+      "scope": "National",
+      "state_name": "None",
+      "date_ids": [
+        "ssc27"
+      ],
+      "date_expect": "chsl",
+      "resultDate": "",
+      "intensity_score": 6,
+      "desc": "Central government jobs for Class 12 pass students, such as clerk and data entry posts.",
+      "guidance": "The subjects are close to CGL, so one preparation can serve both exams.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://ssc.gov.in",
+      "official_notification_link": "https://ssc.gov.in"
+    },
+    {
+      "id": "ctet27",
+      "name": "CTET 2027",
+      "emoji": "📖",
+      "careers": [
+        "teaching",
+        "sports"
+      ],
+      "stream": "any",
+      "scope": "National",
+      "state_name": "None",
+      "date_ids": [
+        "ctet27"
+      ],
+      "resultDate": "",
+      "intensity_score": 5,
+      "desc": "Central Teacher Eligibility Test, needed for teaching jobs in central schools.",
+      "guidance": "The certificate is valid for life. Paper 1 is for Classes 1 to 5 and Paper 2 is for Classes 6 to 8.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://ctet.nic.in",
+      "official_notification_link": "https://ctet.nic.in"
+    },
+    {
+      "id": "jeeadv27",
+      "name": "JEE Advanced 2027",
+      "emoji": "🔬",
+      "careers": [
+        "jee"
+      ],
+      "stream": "science",
+      "scope": "National",
+      "state_name": "None",
+      "date_ids": [
+        "jeeadv27"
+      ],
+      "resultDate": "",
+      "intensity_score": 10,
+      "desc": "Entrance exam for the IITs, open to the top 2.5 lakh candidates of JEE Main.",
+      "guidance": "First focus on JEE Main. After that, solve full JEE Advanced papers of past years, which are free on the official website.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://jeeadv.ac.in",
+      "official_notification_link": "https://jeeadv.ac.in"
+    },
+    {
+      "id": "afcat27_1",
+      "name": "AFCAT 1, 2027",
+      "emoji": "✈️",
+      "careers": [
+        "afcat",
+        "cds",
+        "nda"
+      ],
+      "stream": "any",
+      "scope": "National",
+      "state_name": "None",
+      "date_ids": [
+        "afcat27_1"
+      ],
+      "resultDate": "",
+      "intensity_score": 7,
+      "desc": "Officer entry for graduates in the Indian Air Force, for flying and ground duty.",
+      "guidance": "English, general awareness, numerical ability, reasoning and military aptitude. Work on fitness and interview practice at the same time.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://afcat.edcil.co.in",
+      "official_notification_link": "https://afcat.edcil.co.in"
+    },
+    {
+      "id": "sscgd27",
+      "name": "SSC GD Constable 2027",
+      "emoji": "🛡️",
+      "careers": [
+        "ssc_gd",
+        "agniveer",
+        "capf",
+        "ssc"
+      ],
+      "stream": "any",
+      "scope": "National",
+      "state_name": "None",
+      "date_ids": [
+        "sscgd27"
+      ],
+      "resultDate": "",
+      "intensity_score": 5,
+      "desc": "Constable posts in BSF, CISF, CRPF, ITBP, SSB and Assam Rifles, after Class 10.",
+      "guidance": "Prepare for the written test and for running at the same time. Many students pass the written test and miss out on fitness.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://ssc.gov.in",
+      "official_notification_link": "https://ssc.gov.in"
+    },
+    {
+      "id": "agnivayu28",
+      "name": "Air Force Agniveervayu, next intake",
+      "emoji": "✈️",
+      "careers": [
+        "agniveer",
+        "afcat",
+        "nda"
+      ],
+      "stream": "any",
+      "scope": "National",
+      "state_name": "None",
+      "date_ids": [
+        "agnivayu28"
+      ],
+      "resultDate": "",
+      "intensity_score": 5,
+      "desc": "Four-year entry into the Indian Air Force after Class 12 or a diploma.",
+      "guidance": "Read the age limit and marks needed in the official notice before you apply. Plan early for what you will do after the four years.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://iafrecruitment.edcil.co.in",
+      "official_notification_link": "https://iafrecruitment.edcil.co.in"
+    },
+    {
+      "id": "rrbntpc_ug27",
+      "name": "RRB NTPC (Undergraduate), CBT 1",
+      "emoji": "🚆",
+      "careers": [
+        "rrb"
+      ],
+      "stream": "any",
+      "scope": "National",
+      "state_name": "None",
+      "date_ids": [
+        "rrbntpc_ug"
+      ],
+      "resultDate": "",
+      "intensity_score": 6,
+      "desc": "Railway jobs such as clerk and ticket clerk for Class 12 pass students.",
+      "guidance": "Maths, reasoning and general awareness. Carry a valid photo ID and reach the centre early.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://www.rrbapply.gov.in",
+      "official_notification_link": "https://www.rrbapply.gov.in"
+    },
+    {
+      "id": "clat28",
+      "name": "CLAT 2028",
+      "emoji": "⚖️",
+      "careers": [
+        "clat",
+        "law",
+        "upsc"
+      ],
+      "stream": "any",
+      "scope": "National",
+      "state_name": "None",
+      "date_ids": [
+        "clat28"
+      ],
+      "resultDate": "",
+      "intensity_score": 8,
+      "desc": "Entrance exam for the National Law Universities, for students joining in 2028.",
+      "guidance": "Read one good newspaper every day. The test is mostly about reading a passage and answering from it.",
+      "high_weightage_topics": [],
+      "scholarships": [],
+      "official": "https://consortiumofnlus.ac.in",
+      "official_notification_link": "https://consortiumofnlus.ac.in"
     },
     {
       "id": "clat27",
@@ -2096,13 +2383,8 @@
       "stream": "science",
       "scope": "National",
       "state_name": "None",
-      "status": "soon",
-      "month": "Feb 2027",
-      "examDate": "Feb 6, 7, 13, 14, 20 and 21, 2027",
-      "regDate": "Closed (Sep–Oct 2026)",
       "resultDate": "Mar 2027",
       "intensity_score": 8,
-      "last_verified": "2026-12-30",
       "desc": "GATE 2027 — for PSU jobs (NTPC, BHEL, SAIL, SECL) and IIT/NIT MTech admissions.",
       "guidance": "GATE is extremely important for CG engineering students. NTPC Korba, SECL, SAIL Bhilai all recruit through GATE scores. A rank under 1000 opens multiple PSU doors at ₹8–12 LPA. Start preparation in 3rd year of engineering — 12 months minimum.",
       "high_weightage_topics": [
@@ -2131,8 +2413,9 @@
       ],
       "official": "https://gate2027.iitm.ac.in/",
       "official_notification_link": "https://gate2027.iitm.ac.in/important_dates",
-      "exam_start": "2027-02-06",
-      "exam_end": "2027-02-21"
+      "date_ids": [
+        "gate27"
+      ]
     },
     {
       "id": "nda27",
@@ -2144,13 +2427,8 @@
       "stream": "science",
       "scope": "National",
       "state_name": "None",
-      "status": "future",
-      "month": "Apr 2027",
-      "examDate": "Apr 11, 2027",
-      "regDate": "Closed (Dec 2–22, 2026)",
       "resultDate": "Jun 2027",
       "intensity_score": 8,
-      "last_verified": "2026-12-30",
       "desc": "NDA & NA (I) 2027 — for Class 12 students of the 2027 batch targeting Army, Navy or Air Force.",
       "guidance": "Physical fitness preparation should start immediately regardless of when you plan to appear. Minimum: 1600m run in under 5:30, pull-ups, sit-ups. SSB Interview is a 5-day psychological and physical selection — start developing leadership, communication and confidence now.",
       "high_weightage_topics": [
@@ -2175,8 +2453,9 @@
       ],
       "official": "https://upsc.gov.in",
       "official_notification_link": "https://upsc.gov.in/pages/active-examinations",
-      "exam_start": "2027-04-11",
-      "exam_end": "2027-04-11"
+      "date_ids": [
+        "nda27_1"
+      ]
     },
     {
       "id": "nda27_2",
@@ -2188,13 +2467,8 @@
       "stream": "science",
       "scope": "National",
       "state_name": "None",
-      "status": "future",
-      "month": "Sep 2027",
-      "examDate": "Sep 19, 2027",
-      "regDate": "May 12 – Jun 1, 2027",
       "resultDate": "To be announced",
       "intensity_score": 8,
-      "last_verified": "2026-12-30",
       "desc": "NDA & NA (I) 2027 — for Class 12 students of the 2027 batch targeting Army, Navy or Air Force.",
       "guidance": "Physical fitness preparation should start immediately regardless of when you plan to appear. Minimum: 1600m run in under 5:30, pull-ups, sit-ups. SSB Interview is a 5-day psychological and physical selection — start developing leadership, communication and confidence now.",
       "high_weightage_topics": [
@@ -2219,10 +2493,9 @@
       ],
       "official": "https://upsc.gov.in",
       "official_notification_link": "https://upsc.gov.in/pages/active-examinations",
-      "exam_start": "2027-09-19",
-      "exam_end": "2027-09-19",
-      "reg_start": "2027-05-12",
-      "reg_end": "2027-06-01"
+      "date_ids": [
+        "nda27_2"
+      ]
     },
     {
       "id": "ibps27po",
@@ -2318,13 +2591,8 @@
       "stream": "science",
       "scope": "State",
       "state_name": "Chhattisgarh",
-      "status": "future",
-      "month": "Jun 2027",
-      "examDate": "Jun 20, 2027 (tentative)",
-      "regDate": "Form dates awaited from CGSSB (CG Vyapam)",
       "resultDate": "To be announced",
       "intensity_score": 4,
-      "last_verified": "2026-12-30",
       "desc": "CG Pre-Agriculture Test — admission to BSc Agriculture, Horticulture, and Forestry colleges in Chhattisgarh. Conducted by CGVYAPAM.",
       "guidance": "Agriculture is deeply underserved in CG. A BSc Agriculture graduate in CG has excellent opportunities with SECL (land reclamation), state agri department, and Agri-tech startups. Very low competition compared to engineering or medical.",
       "high_weightage_topics": [
@@ -2349,8 +2617,9 @@
       ],
       "official": "https://cgssb.cgstate.gov.in",
       "official_notification_link": "https://cgssb.cgstate.gov.in",
-      "exam_start": "2027-06-20",
-      "exam_end": "2027-06-20"
+      "date_ids": [
+        "cgpat27"
+      ]
     },
     {
       "id": "cgpsc26",
@@ -2364,13 +2633,8 @@
       "stream": "any",
       "scope": "State",
       "state_name": "Chhattisgarh",
-      "status": "future",
-      "month": "Apr 2027",
-      "examDate": "Prelims Apr 25, 2027 → Mains Aug 3–6, 2027 (tentative)",
-      "regDate": "Jan 4 – Feb 2, 2027",
       "resultDate": "To be announced",
       "intensity_score": 8,
-      "last_verified": "2026-12-30",
       "desc": "CGPSC State Service Exam 2026: 143 posts across 15 services, including Deputy Collector and DSP. Prelims, then Mains, then interview.",
       "guidance": "Most important exam for CG students. CGPSC syllabus includes CG history, culture, economy, geography, and tribal affairs. Students from Korba, Bilaspur and Raigarh have a natural advantage.",
       "high_weightage_topics": [
@@ -2395,10 +2659,9 @@
       ],
       "official": "https://psc.cg.gov.in",
       "official_notification_link": "https://psc.cg.gov.in",
-      "exam_start": "2027-04-25",
-      "exam_end": "2027-04-25",
-      "reg_start": "2027-01-04",
-      "reg_end": "2027-02-02"
+      "date_ids": [
+        "cgpsc26"
+      ]
     },
     {
       "id": "cgvyapam_teacher",
@@ -2448,13 +2711,8 @@
       "stream": "any",
       "scope": "State",
       "state_name": "Chhattisgarh",
-      "status": "future",
-      "month": "Sep 2027",
-      "examDate": "Sep 26, 2027 (tentative)",
-      "regDate": "Form dates awaited from CGSSB (CG Vyapam)",
       "resultDate": "To be announced",
       "intensity_score": 4,
-      "last_verified": "2026-12-30",
       "desc": "Chhattisgarh TET — mandatory eligibility for government school teaching in CG. Paper 1 (Class 1–5), Paper 2 (Class 6–8).",
       "guidance": "CGTET is the mandatory first step for any government school teacher position in CG. Valid for life once cleared. Conducted by CGVYAPAM. Combined preparation with CTET is efficient.",
       "high_weightage_topics": [
@@ -2474,8 +2732,9 @@
       "scholarships": [],
       "official": "https://cgssb.cgstate.gov.in",
       "official_notification_link": "https://cgssb.cgstate.gov.in",
-      "exam_start": "2027-09-26",
-      "exam_end": "2027-09-26"
+      "date_ids": [
+        "cgtet27"
+      ]
     },
     {
       "id": "cgpet",
@@ -2489,13 +2748,8 @@
       "stream": "science",
       "scope": "State",
       "state_name": "Chhattisgarh",
-      "status": "future",
-      "month": "May 2027",
-      "examDate": "May 13, 2027 (tentative)",
-      "regDate": "Form dates awaited from CGSSB (CG Vyapam)",
       "resultDate": "To be announced",
       "intensity_score": 5,
-      "last_verified": "2026-12-30",
       "desc": "CG Pre Engineering Test — for admission to private engineering colleges in Chhattisgarh. Conducted by CGVYAPAM.",
       "guidance": "CG PET is your gateway to engineering colleges in CG like CSVTU affiliates. Much more accessible than JEE. Students who do not qualify JEE but want engineering should definitely appear for CG PET.",
       "high_weightage_topics": [
@@ -2520,8 +2774,9 @@
       ],
       "official": "https://cgssb.cgstate.gov.in",
       "official_notification_link": "https://cgssb.cgstate.gov.in",
-      "exam_start": "2027-05-13",
-      "exam_end": "2027-05-13"
+      "date_ids": [
+        "cgpet27"
+      ]
     },
     {
       "id": "mh_mhcet",
@@ -6041,13 +6296,8 @@
       "stream": "any",
       "scope": "National",
       "state_name": "None",
-      "status": "future",
-      "month": "Jul 2027",
-      "examDate": "Jul 4, 2027",
-      "regDate": "Feb 17 – Mar 9, 2027",
       "resultDate": "To be announced",
       "intensity_score": 8,
-      "last_verified": "2026-12-30",
       "desc": "UPSC CAPF Assistant Commandant exam for BSF, CRPF, CISF, ITBP and SSB officer-level entries.",
       "guidance": "Treat this as UPSC-style GS + aptitude + physical standards pathway. Written qualification is only step one; PET/PST, medicals and interview decide final selection.",
       "high_weightage_topics": [
@@ -6067,10 +6317,9 @@
       "scholarships": [],
       "official": "https://upsc.gov.in",
       "official_notification_link": "https://upsc.gov.in/pages/active-examinations",
-      "exam_start": "2027-07-04",
-      "exam_end": "2027-07-04",
-      "reg_start": "2027-02-17",
-      "reg_end": "2027-03-09"
+      "date_ids": [
+        "capf27"
+      ]
     },
     {
       "id": "ssc_cpo_2026",
