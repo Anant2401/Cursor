@@ -487,7 +487,7 @@
 
   <!-- TIMELINE -->
   <div class="card-section">
-    <h3>Your Exam Calendar — May 2026 to December 2027</h3>
+    <h3>Your Exam Calendar</h3>
     <div class="section-sub">Every exam relevant to your path, with registration deadlines and preparation guidance. Always verify exact dates on the official exam website before registering.</div>
     <div id="timeline-countdown" class="timeline-countdown" style="display:none" aria-live="polite"></div>
     <div class="legend-row">
@@ -515,9 +515,10 @@
     <div id="roadmap-journey-next" class="tool-journey-slot no-print"></div>
   </div>
 
+  <div id="pr-report" class="no-print"></div>
+
   <div class="res-actions res-actions-row no-print">
-    <button type="button" class="btn-pdf" onclick="window.print()">Save Roadmap as PDF</button>
-    <button type="button" class="btn-restart" onclick="restart()">← Build a Different Roadmap</button>
+        <button type="button" class="btn-restart" onclick="restart()">← Build a Different Roadmap</button>
   </div>
 
   <div class="card contact-help-card no-print">
@@ -528,7 +529,7 @@
 
   <div class="disclaimer-box">
     <h4>Important — please read</h4>
-    <p>Exam dates shown are based on official announcements and historical patterns as of May 2026. Dates for 2027 exams are <strong>expected/tentative</strong> based on past trends — always confirm on official exam websites before registering. Pehchaan Careers does not guarantee the accuracy of future exam schedules. This roadmap is a starting point for planning — not a substitute for official notifications from UPSC, NTA, IBPS, SSC, or other exam bodies.</p>
+    <p>Exam dates come from official notices and trusted news. Dates marked <strong>tentative</strong> or <strong>our estimate</strong> can change, so always confirm on official exam websites before registering. Pehchaan Careers does not guarantee the accuracy of future exam schedules. This roadmap is a starting point for planning — not a substitute for official notifications from UPSC, NTA, IBPS, SSC, or other exam bodies.</p>
   </div>
 
   <div class="brand-footer">
@@ -541,6 +542,9 @@
 
 </div><!-- /container -->
 
+<script src="../assets/pehchaan_inspire.js" data-inspire="exam"></script>
+<script src="../assets/pehchaan_report_text.js"></script>
+<script src="../assets/pehchaan_report.js"></script>
 <script src="../assets/pehchaan_exam_status.js"></script>
 <script src="../assets/pehchaan_exam_dates.js"></script>
 <script src="../assets/pehchaan_journey.js"></script>
@@ -759,7 +763,7 @@ function applyHeroStatsFromData() {
   if (elU) {
     var d = PehchaanExamDB.meta && PehchaanExamDB.meta.last_updated_global;
     var ds = PehchaanExamStatus.iso(d);
-    elU.textContent = ds ? new Date(ds).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'UTC' }) : '2026–27';
+    elU.textContent = ds ? new Date(ds).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'UTC' }) : 'Each exam';
   }
 }
 
@@ -1163,6 +1167,7 @@ function buildRoadmap() {
 
   // Build resources
   buildResources(selCareers);
+  mountReport(relevantExams);
 
   // Show results
   scrSel.classList.add('hidden');
@@ -1570,18 +1575,38 @@ function buildTimeline(exams) {
 
 var CAREER_GUIDANCE_RELATED = {
   neetbds: 'neet', ayush: 'neet', nursing: 'neet', pharma: 'neet',
-  arch: 'jee', gate: 'gate', biotech: 'jee', bsc: 'jee', ds: 'jee', enviro: 'jee',
+  arch: 'default', gate: 'gate', biotech: 'cuet', bsc: 'cuet', ds: 'jee', enviro: 'cuet',
   rbi: 'ibps', insurance: 'ibps',
-  ssccom: 'ssc', rrb: 'ssc', cgvyapam: 'ssc',
-  cds: 'nda', pilot: 'nda',
-  cat: 'ca', bba: 'ca', supchain: 'ca', cs: 'ca', actuarial: 'ca',
-  law: 'clat', polsci: 'upsc', social: 'upsc', mph: 'upsc',
-  ugcnet: 'upsc', teaching: 'upsc', psych: 'upsc',
-  cuet: 'jee', nift: 'jee',
+  ssccom: 'ssc', rrb: 'ssc', cgvyapam: 'ssc', ssc_cpo: 'ssc', ssc_gd: 'agniveer', central_secretariat: 'ssc',
+  pilot: 'default',
+  cat: 'default', bba: 'default', supchain: 'default', cs: 'default', actuarial: 'default',
+  law: 'default', polsci: 'upsc', social: 'default', mph: 'default',
+  ugcnet: 'default', psych: 'default', nift: 'default',
   hotel: 'default', digimkt: 'default', design: 'default',
   content: 'default', iti: 'default', agritech: 'default', sports: 'default',
   fitness: 'default', event: 'default', game: 'default', journal: 'default'
 };
+
+/* One or two page report for printing and sharing. Uses the shared date list. */
+function mountReport(exams) {
+  var cls = selClass, ids = selCareers.slice(), want = {};
+  exams.forEach(function (e) { (e.date_ids || []).forEach(function (i) { want[i] = 1; }); });
+  /* The report leaves out exams of another stage: graduate exams for school students, and the other way round. */
+  function fits(id) {
+    var grad = /^(gate|cds|afcat|capf|upsc|cgpsc|cgbed)/.test(id), school = /^(jee|neet|nda|cuet|niftee|cgpet|cgppht|cgdeled|cgnursing|cgpat|clat|agni)/.test(id), ten = /^cgppt/.test(id);
+    return cls === 'grad2' ? !school && !ten : cls === 'grad1' ? !ten : cls === '12' ? !grad && !ten : !grad;
+  }
+  PehchaanReport.mount(document.getElementById('pr-report'), { tag: 'exam', build: function (lang) {
+    var X = PehchaanReportText, hi = lang === 'hi', n = hi ? 1 : 0, key = resolveGuidanceCareerKey(ids[0]);
+    var names = ids.map(function (i) { var c = findCareerById(i) || {}; return hi ? X.exam_careers[i] : String(c.label || i).replace(/ - Legacy.*$/, ''); }), C = X['class'][cls];
+    return PehchaanReport.dates().catch(function () { return []; }).then(function (items) {
+      return { tool: hi ? 'परीक्षा रोडमैप' : 'Exam Roadmap', title: hi ? 'परीक्षा की योजना' : 'exam plan', file: 'Exam-Plan', sub: C ? C[n] : '',
+        head: names.join('  ·  '), note: hi ? 'पहले अपनी मुख्य परीक्षा पर ध्यान दें। एक दूसरा रास्ता भी साथ रखें।' : 'Give most of your time to your main exam. Keep one second path ready too.',
+        parts: [PehchaanReport.datePart(items.filter(function (x) { return want[x.id] && fits(x.id); }), lang)].concat(cls === '10' || cls === '11' ? [{ h: hi ? 'आपके लिए' : 'For you', text: hi ? 'ऊपर इस साल की तारीखें हैं। जब आपकी बारी आएगी, परीक्षा अक्सर इन्हीं महीनों के आसपास होगी।' : 'These are this year’s dates. When it is your turn, the exam is usually around the same months.' }] : [], [ { h: hi ? 'हर हफ़्ते की आदत' : 'A good week', text: hi ? 'पाँच दिन नई पढ़ाई, एक दिन दोहराना, आधा दिन टेस्ट और आधा दिन आराम। टेस्ट की हर गलती एक कॉपी में लिखें।' : 'Five days for new study, one day to revise, half a day for a test and half a day of rest. Write every test mistake in one notebook.' }]),
+        steps: (X.roadmap[key] || X.roadmap['default']).map(function (s) { return s[n]; }) };
+    });
+  } });
+}
 
 function resolveGuidanceCareerKey(primaryCareer) {
   if (primaryCareer == null || primaryCareer === '') return 'default';
@@ -1600,6 +1625,7 @@ function buildGuidance(careers) {
 
   var store = readChecklistStore();
   (g.phases || []).forEach(function(ph, pi) {
+    if (ph.classes && ph.classes.indexOf(selClass) < 0) return;
     html += '<div class="guidance-phase">';
     html += '<span class="phase-badge">' + escapeHtml(ph.phase) + '</span>';
     html += '<div class="step-list">';

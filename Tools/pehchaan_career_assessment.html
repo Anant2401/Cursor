@@ -521,6 +521,8 @@
       <div id="assessment-journey-next" class="tool-journey-slot no-print"></div>
     </div>
 
+    <div id="pr-report"></div>
+
     <div class="res-actions">
       <button class="btn-restart" id="btn-restart">↺ Take the Test Again</button>
     </div>
@@ -546,6 +548,9 @@
 
 </div>
 
+<script src="../assets/pehchaan_inspire.js" data-inspire="start"></script>
+<script src="../assets/pehchaan_report_text.js"></script>
+<script src="../assets/pehchaan_report.js"></script>
 <script src="../assets/pehchaan_journey.js"></script>
 <script src="../assets/pehchaan_tool_links.js"></script>
 <script src="../assets/pehchaan_career_chips.js"></script>
@@ -1050,6 +1055,17 @@ function buildResults() {
   stepsHtml+='</div></div>';
 
   document.getElementById('steps-all').innerHTML=stepsHtml;
+
+  PehchaanReport.mount(document.getElementById('pr-report'), { tag: 'start', name: studentFirstName, build: function (lang) {
+    var X = PehchaanReportText, hi = lang === 'hi', n = hi ? 1 : 0, P = X.profile[topId];
+    var c = function (x) { return hi ? X.careers[x] || x : x; }, subj = strongSubjects.map(function (s) { return hi ? X.subjects[s] || s : s; });
+    return { tool: hi ? 'करियर टेस्ट' : 'Career Assessment', title: hi ? 'करियर रिपोर्ट' : 'career report', file: 'Career-Report',
+      sub: hi ? 'आपकी पसंद पर आधारित। यह कोई परीक्षा नहीं है और इसमें कोई फ़ेल नहीं होता।' : 'Based on what you like. This is not an exam, and nobody fails it.',
+      head: hi ? 'आपकी सबसे बड़ी रुचि: ' + P.n[1] : 'Your strongest interest: ' + P.n[0], note: P.d[n] + (subj.length ? (hi ? ' इसमें आपके मज़बूत विषय भी गिने गए हैं।' : ' Your strong subjects are counted here too.') : ''),
+      parts: [{ h: hi ? 'आपकी रुचियाँ' : 'Your interests', bars: sorted.slice().sort(function (a, b) { return base[b.id] - base[a.id]; }).map(function (i) { return [X.profile[i.id].n[n], Math.min(100, Math.round(base[i.id] / 35 * 100))]; }) },
+        { h: hi ? 'इन करियर को पहले देखें' : 'Careers to look at first', text: tier1.slice(0, 8).map(c).join('  ·  ') }].concat(subj.length ? [{ h: hi ? 'आपके मज़बूत विषय' : 'Your strong subjects', text: subj.join('  ·  ') }] : []),
+      steps: P.s.map(function (s) { return s[n]; }) };
+  } });
 
   var profileCode = top3.join('-');
   if (window.PehchaanJourney) {

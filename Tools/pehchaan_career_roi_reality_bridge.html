@@ -985,7 +985,8 @@ function calculate(){
 
   // EMI CALCULATOR — show if any education path has high cost
   var emiHtml = '';
-  var totalFee = (selPath.tuition_total || 0) + (selPath.hostel_total || 0) + (selPath.other_fees_total || 0);
+  /* Same hostel choice as the cost above, so the loan is never bigger than the cost. */
+  var totalFee = (tuition || 0) + (hostelStudy || 0) + (otherFees || 0);
   if (totalFee >= 200000) {
     var loanAmt = totalFee;
     var annualRate = 10.5;
@@ -1004,7 +1005,7 @@ function calculate(){
     emiHtml = '<div style="background:#E6F1FB;border:1px solid #B5D4F4;border-radius:12px;padding:14px 16px;margin-top:10px;">';
     emiHtml += '<div style="font-size:12px;font-weight:700;color:#185FA5;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px;">🏦 Education Loan EMI Estimate</div>';
     emiHtml += '<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:10px;">';
-    emiHtml += '<div style="background:#fff;border-radius:8px;padding:10px;text-align:center;"><div style="font-size:12px;color:var(--gray);">Loan amount</div><div style="font-size:15px;font-weight:700;color:#185FA5;">₹' + fmt(loanAmt) + '</div></div>';
+    emiHtml += '<div style="background:#fff;border-radius:8px;padding:10px;text-align:center;"><div style="font-size:12px;color:var(--gray);">If you borrow all college fees</div><div style="font-size:15px;font-weight:700;color:#185FA5;">₹' + fmt(loanAmt) + '</div></div>';
     emiHtml += '<div style="background:#fff;border-radius:8px;padding:10px;text-align:center;"><div style="font-size:12px;color:var(--gray);">Monthly EMI</div><div style="font-size:15px;font-weight:700;color:' + emiColor + ';">₹' + fmt(emi) + '</div></div>';
     emiHtml += '<div style="background:#fff;border-radius:8px;padding:10px;text-align:center;"><div style="font-size:12px;color:var(--gray);">EMI vs salary</div><div style="font-size:15px;font-weight:700;color:' + emiColor + ';">' + emiRatio + '%</div></div>';
     emiHtml += '</div>';
@@ -1231,6 +1232,7 @@ function fmtL(n){
 function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 </script>
 <script src="../assets/pehchaan_translate.js"></script>
+<script src="../assets/pehchaan_inspire.js" data-inspire="money"></script>
 <script src="../assets/pehchaan_whatsapp.js"></script>
 </body>
 </html>

@@ -62,6 +62,9 @@ body{font-family:'Poppins',sans-serif;background:radial-gradient(1200px 520px at
 <div id="plan" aria-live="polite"></div>
 <div class="card journey-followup-card"><h2>Not sure about your goal?</h2><p>Take the assessment first, then come back. Your answers here stay saved on this phone.</p><div class="journey-links"><a href="pehchaan_career_assessment.html">Career Assessment →</a><a class="sec" href="pehchaan_stream_advisor.html">Stream Advisor →</a></div></div>
 <div class="card contact-help-card"><div class="card-title">Still have questions?</div><p class="meta contact-help-meta">Did not find what you were looking for? Go to the Contact Us card on the home page and send your query.</p><a class="btn-pe-primary contact-help-cta" href="../index.html#contact">Still have questions? Reach out to us</a></div><div class="disclaimer"><h4>Important — please read</h4><p>This plan is a starting point for a talk with your family and teachers. Dates and rules change, so confirm them on the official website before you apply.</p></div><footer class="brand-footer"><p class="brand-tagline">Aapki pehchaan, aapki raah.</p><p>This tool is brought to you by <strong>Pehchaan Careers</strong><br>hello.pehchaan@gmail.com &nbsp;·&nbsp; buddy@pehchaancareers.in &nbsp;·&nbsp; pehchaancareers.in</p><p class="brand-consultation" style="font-size:12px;color:#64748B;line-height:1.75;margin-top:12px;max-width:42rem;margin-left:auto;margin-right:auto;">This information is for discussion purposes only. Final decisions must be taken independently after consulting parents, guardians, teachers, and professional career counselors.</p></footer></div>
+<script src="../assets/pehchaan_inspire.js" data-inspire="start"></script>
+<script src="../assets/pehchaan_report_text.js"></script>
+<script src="../assets/pehchaan_report.js"></script>
 <script>
 var S = PehchaanExamStatus, MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 function esc(v){ return String(v == null ? "" : v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
@@ -120,6 +123,13 @@ function text(){
   L = L.concat(["", "*This week*"], steps().map(function(x){ return "• " + x; }), ["", "Made on https://pehchaancareers.in/Tools/pehchaan_my_plan.html"]);
   return L.join("\n");
 }
+function report(lang){
+  var X = PehchaanReportText.plan, hi = lang === "hi", g = G[ST.goal], p = hi ? X.p[ST.goal][ST.stage] : g.p[ST.stage], s = hi ? X.now[ST.stage].slice() : steps();
+  if (hi && ST.money === "help") s.unshift(X.help);
+  var ids = g.ex[ST.stage] || [];
+  return { tool: hi ? "मेरी योजना" : "My Plan", title: hi ? "करियर योजना" : "career plan", file: "My-Plan", sub: hi ? X.stage[ST.stage] : STAGE[ST.stage], head: (hi ? "लक्ष्य: " + X.goals[ST.goal] : "Goal: " + g.n),
+    parts: [{ h: hi ? "मुख्य रास्ता" : "Main path", text: p[0] }, { h: hi ? "दूसरा रास्ता, उतना ही ज़रूरी" : "Backup, just as important", text: p[1] }, PehchaanReport.datePart(DL.filter(function(d){ return ids.indexOf(d.id) >= 0; }), lang)], steps: s };
+}
 function bar(){
   var n = ["stage","goal","money"].filter(function(k){ return ST[k]; }).length;
   el("q-bar").firstChild.style.width = Math.round(100 * n / 3) + "%"; el("q-bar").setAttribute("aria-valuenow", n);
@@ -131,11 +141,13 @@ function render(){
   h += '<div class="pb"><h2>Main path</h2><p>' + p[0] + '</p></div><div class="pb"><h2>Backup, just as important</h2><p>' + p[1] + '</p></div>';
   h += '<div class="pb"><h2>Dates to remember</h2>' + (d.length ? d.map(function(x){ return '<div class="drow"><b>' + esc(x.n) + '</b><span>' + esc(x.w) + '</span></div>'; }).join("") : '<p>No fixed form dates for this goal right now.</p>') + '</div>';
   h += '<div class="pb"><h2>Do this week</h2><ul class="tick">' + s.map(function(x){ return '<li><label><input type="checkbox" data-s="' + esc(x) + '"' + (ST.done[x] ? " checked" : "") + '><span>' + x + '</span></label></li>'; }).join("") + '</ul></div>';
-  h += '<div class="acts" style="margin-top:18px"><a class="pri" id="b-wa" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=' + encodeURIComponent(text()) + '">Send on WhatsApp</a><button type="button" onclick="window.print()">Print or save PDF</button><button type="button" id="b-clear">Clear my answers</button></div></div>';
+  h += '<div class="acts" style="margin-top:18px"><a class="pri" id="b-wa" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=' + encodeURIComponent(text()) + '">Send on WhatsApp</a><button type="button" id="b-clear">Clear my answers</button></div></div>';
+  h += '<div id="pr-report" class="no-print"></div>';
   var t = g.t.slice(); if (ST.money === "help" && t.indexOf("sch") < 0) t.unshift("sch");
   h += '<div class="card no-print"><h2>Go deeper</h2><div class="acts">' + t.map(function(k){ return '<a href="' + TL[k][1] + '">' + TL[k][0] + ' →</a>'; }).join("") + '</div></div>';
   el("plan").innerHTML = h;
   el("plan").querySelectorAll("[data-s]").forEach(function(c){ c.addEventListener("change", function(){ ST.done[c.dataset.s] = c.checked; save(); }); });
+  PehchaanReport.mount(el("pr-report"), { tag: ST.money === "help" ? "money" : "start", name: ST.name || "", build: report });
   el("b-clear").addEventListener("click", function(){ ST = { done: {} }; try { localStorage.removeItem(KEY); } catch (e) {} ["name","stage","goal","money"].forEach(function(k){ el("p-" + k).value = ""; }); render(); window.scrollTo(0, 0); });
 }
 ["name","stage","goal","money"].forEach(function(k){ el("p-" + k).addEventListener(k === "name" ? "input" : "change", function(){ ST[k] = el("p-" + k).value.trim(); save(); render(); }); });

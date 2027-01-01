@@ -1536,14 +1536,14 @@
       "scope": "National",
       "state_name": "None",
       "status": "upcoming",
-      "month": "May & Nov each year",
-      "examDate": "May 2026 / Nov 2026 / May 2027",
-      "regDate": "Register anytime on ICAI portal",
+      "month": "Jan, May & Sep",
+      "examDate": "Foundation, Intermediate and Final: January, May and September every year",
+      "regDate": "At least 4 months before the exam, on icai.org",
       "resultDate": "2 months after exam",
       "intensity_score": 9,
-      "last_verified": "2026-05-03",
-      "desc": "ICAI CA exams — Foundation (after Class 12), Intermediate (2 groups), Final. Held twice yearly in May and November.",
-      "guidance": "CA Foundation November 2026: Register by April 2026. 4 subjects: Accounting, Business Laws, Maths/Statistics, Economics. Start articleship after clearing Intermediate.",
+      "last_verified": "2027-01-01",
+      "desc": "ICAI CA exams: Foundation (after Class 12), Intermediate (2 groups) and Final (2 groups).",
+      "guidance": "Register for Foundation on icai.org at least 4 months before your exam. There are 4 papers: Accounting, Business Laws, Maths and Statistics, and Economics. Practical training of 2 years starts after you pass both Intermediate groups.",
       "high_weightage_topics": [
         {
           "topic": "Accounting Principles (Foundation)",
@@ -6925,33 +6925,34 @@
   ],
   "career_guidance": {
     "jee": {
-      "now": "Every single day from Class 11 Day 1: Physics, Chemistry and Maths. Not coaching — understanding. Read NCERT completely first, then go deeper.",
+      "now": "Physics, Chemistry and Maths every day. Aim to understand, not to memorise. Finish NCERT first, then go deeper.",
       "phases": [
         {
-          "phase": "Class 11 (Now → Jun 2026)",
+          "phase": "Class 11",
           "steps": [
-            "Complete NCERT for Physics, Chemistry and Maths — every line, every example",
-            "Build conceptual clarity in Mechanics (Physics), Atomic Structure (Chemistry), Algebra and Calculus (Maths)",
-            "Solve NCERT examples and exercises daily — do not skip to advanced books yet",
-            "Take one monthly test of Class 11 syllabus to track progress"
+            "Complete NCERT Physics, Chemistry and Maths, with every example",
+            "Build strong basics in mechanics, atomic structure, algebra and calculus",
+            "Take one test a month to see your progress"
+          ],
+          "classes": [
+            "10",
+            "11"
           ]
         },
         {
-          "phase": "Class 12 (Jul 2026 → Nov 2026)",
+          "phase": "Class 12",
           "steps": [
-            "Complete Class 12 syllabus alongside boards preparation — JEE and boards share 70% syllabus",
-            "Start solving previous 5 years of JEE Main papers (chapter-wise)",
-            "Target: 180+ in JEE Main mock tests consistently by November 2026",
-            "Register for JEE Main 2027 Session 1 (registration opens Oct 2026)"
+            "Study for boards and JEE together, as much of the syllabus is common",
+            "Solve the last 5 years of JEE Main papers, chapter by chapter",
+            "JEE Main forms for Session 1 usually open in October or November. Fill the CG PET form too"
           ]
         },
         {
-          "phase": "Board + JEE Season (Dec 2026 → Apr 2027)",
+          "phase": "Exam season",
           "steps": [
-            "Balance board preparation with JEE — boards require 75% attendance",
-            "Attempt JEE Main Session 1 (January 2027) — treat it as a practice attempt",
-            "After boards (March), focus entirely on JEE Main Session 2 and JEE Advanced",
-            "For JEE Advanced: only top ~2.5 lakh JEE Main qualifiers are eligible"
+            "Use Session 1 as your first try. You can improve in Session 2",
+            "After the board exams, give your full time to Session 2",
+            "JEE Advanced is only for the top 2.5 lakh in JEE Main"
           ]
         }
       ],
@@ -6975,33 +6976,34 @@
       ]
     },
     "neet": {
-      "now": "Biology NCERT is your holy book. Read it completely before touching any other book. Every diagram, every table, every example.",
+      "now": "NCERT Biology comes first. Read it fully before you open any other book.",
       "phases": [
         {
-          "phase": "Class 11 (Now → Jun 2026)",
+          "phase": "Class 11",
           "steps": [
-            "Read NCERT Biology Class 11 completely — 3 times is not too many",
-            "Build strong base in Physics (Mechanics, Thermodynamics) and Chemistry (Organic, Inorganic)",
-            "Make your own short notes for every Biology chapter",
-            "Attempt AIIMS-style MCQs after each chapter"
+            "Read NCERT Biology of Class 11 fully, and revise it",
+            "Build a base in mechanics, and in physical and organic chemistry",
+            "Make short notes for every Biology chapter"
+          ],
+          "classes": [
+            "10",
+            "11"
           ]
         },
         {
-          "phase": "Class 12 (Jul 2026 → Feb 2027)",
+          "phase": "Class 12",
           "steps": [
-            "Complete NCERT Biology Class 12 — Genetics, Biotechnology, and Ecology are high weightage",
-            "Revise Class 11 Biology alongside Class 12 — NEET tests both equally",
-            "Start full mock tests monthly from October 2026",
-            "Register for NEET 2027 in February 2027"
+            "Complete NCERT Biology of Class 12 and revise Class 11 with it. NEET asks both",
+            "Take one full mock test a month",
+            "NEET forms usually open in February or March. Fill the state nursing and pharmacy forms too"
           ]
         },
         {
-          "phase": "NEET Season (Mar–May 2027)",
+          "phase": "Last 2 months before NEET",
           "steps": [
-            "Last 60 days: Revise only NCERT — no new books",
-            "Solve the last 10 years of NEET papers in exam conditions",
-            "Aim for 600+ out of 720 for a government MBBS seat",
-            "Physics and Chemistry are score differentiators — do not neglect them"
+            "Revise only NCERT and your own notes. Do not start new books",
+            "Solve past NEET papers with a clock",
+            "Give time to Physics and Chemistry too. They decide many ranks"
           ]
         }
       ],
@@ -7028,31 +7030,27 @@
       "now": "Start reading The Hindu or Indian Express daily — even 30 minutes. This is the single best thing you can do today.",
       "phases": [
         {
-          "phase": "Foundation Building (Now → Dec 2026)",
+          "phase": "First 6 months",
           "steps": [
-            "Read Laxmikanth's Indian Polity — the most important UPSC book",
-            "Read NCERT History 6th–12th (Old NCERTs preferred)",
-            "Read NCERT Geography 6th–12th",
-            "Build current affairs habit: newspaper daily, monthly magazine (Vision IAS or Insights)",
-            "Do NOT join coaching yet — build your own foundation first"
+            "Read one book on Indian polity and the NCERT History and Geography of Classes 6 to 12",
+            "Read a newspaper daily and make short monthly notes",
+            "Build your own base before you pay for coaching"
           ]
         },
         {
-          "phase": "Serious Preparation (Jan 2027 → Mar 2027)",
+          "phase": "Next 6 months",
           "steps": [
-            "Complete Economy (Ramesh Singh or NCERT 11-12)",
-            "Complete Environment and Ecology (Shankar IAS or NCERT)",
-            "Start answer writing practice — one answer daily, 250 words",
-            "Choose your Optional Subject (select what you know deeply or enjoy most)"
+            "Cover economy, environment and science basics",
+            "Write one answer a day",
+            "Choose your optional subject by interest and by how well you know it"
           ]
         },
         {
-          "phase": "UPSC 2027 (Apr–May 2027)",
+          "phase": "Last 3 months before Prelims",
           "steps": [
-            "Register for UPSC CSE 2027 in January–February 2027",
-            "Revise all GS through concise notes",
-            "Solve last 10 years of Prelims MCQs — CSAT (Paper 2) must score 33% minimum",
-            "Prelims is a elimination test — 100+ marks in GS Paper 1 is the typical cutoff"
+            "UPSC forms usually open in January or February",
+            "Solve the last 10 years of Prelims papers",
+            "Practise CSAT. You need 33% to qualify"
           ]
         }
       ],
@@ -7079,21 +7077,19 @@
       "now": "Download the official CGPSC syllabus from psc.cg.gov.in today. Know exactly what is tested.",
       "phases": [
         {
-          "phase": "Foundation (Now → Sep 2026)",
+          "phase": "First 6 months",
           "steps": [
-            "Study CG-specific topics: CG history (from the region's own perspective), geography, economy, tribal areas, culture",
-            "Parallel: study general GS (same as UPSC — Polity, History, Geography, Economy)",
-            "Read CG-specific newspapers: Patrika, Nava Bharat, Dainik Bhaskar (CG edition)",
-            "Make notes on CG steel, coal, minerals, tribes, and Bastar-Sarguja geography"
+            "Study Chhattisgarh history, geography, economy, tribes and culture",
+            "Study general polity, history, geography and economy beside it",
+            "Read one state newspaper daily"
           ]
         },
         {
-          "phase": "Mains Preparation (Oct 2026 → Mar 2027)",
+          "phase": "Next 6 months",
           "steps": [
-            "CGPSC Mains tests writing ability — practice answer writing daily",
-            "Optional subject: History, Geography, or Public Administration are popular choices",
-            "Study CG government schemes, CGVYAPAM structure, and local governance",
-            "Solve CGPSC previous years papers — patterns repeat significantly"
+            "Write answers daily, as Mains is a written exam",
+            "Study state schemes and local government",
+            "Solve past CGPSC papers"
           ]
         }
       ],
@@ -7120,29 +7116,27 @@
       "now": "Open Oliveboard or Testbook today and take one free IBPS PO mock test — even if you score poorly, you will know exactly what to prepare.",
       "phases": [
         {
-          "phase": "Foundation (Now → Jun 2026)",
+          "phase": "First 3 months",
           "steps": [
-            "Learn all QA topics: number series, simplification, percentage, ratio, DI, time-work",
-            "Reasoning: puzzles, seating arrangement, syllogisms, blood relations, direction sense",
-            "English: reading comprehension, fill in the blanks, error spotting",
-            "Financial Awareness: know basic banking terms, RBI policies, recent economic news"
+            "Maths: number series, percentage, ratio, data interpretation, time and work",
+            "Reasoning: puzzles, seating, syllogism, blood relations",
+            "English: reading, fill in the blanks, finding errors"
           ]
         },
         {
-          "phase": "Practice Phase (Jul–Sep 2026)",
+          "phase": "Next 3 months",
           "steps": [
-            "2 mock tests per week — analyse every wrong answer the same day",
-            "Speed is as important as accuracy — IBPS PO gives 20 minutes per section",
-            "Maintain a formula notebook for Quant — revise daily",
-            "Start section-wise timed practice: 20 questions in 12 minutes target"
+            "Take two mock tests a week and study every wrong answer",
+            "Practise each section with its own time limit",
+            "Keep one notebook of formulas"
           ]
         },
         {
-          "phase": "Final Preparation (Oct–Nov 2026)",
+          "phase": "Last month before the exam",
           "steps": [
-            "Full-length mocks daily in the last 3 weeks",
-            "Banking awareness: last 6 months of banking news is key",
-            "Interview preparation if cleared Prelims: know your hometown's bank branches, RBI Governor, recent monetary policy"
+            "Take full mock tests often",
+            "Revise the last 6 months of banking news",
+            "Check ibps.in and sbi.co.in for your admit card"
           ]
         }
       ],
@@ -7166,24 +7160,23 @@
       ]
     },
     "ssc": {
-      "now": "SSC has not yet published its 2027–28 calendar (checked 30 Dec 2026). Watch ssc.gov.in for the CGL 2027 notification and start preparing now.",
+      "now": "SSC has not published its next calendar yet. Start preparing now and check ssc.gov.in every month.",
       "phases": [
         {
-          "phase": "Tier 1 Preparation (Now → Jun 2026)",
+          "phase": "Tier 1",
           "steps": [
-            "QA: focus on Number System, Percentage, Time-Speed-Distance, Algebra, Geometry",
-            "Reasoning: Mirror images, Venn diagrams, series, analogies, puzzles",
-            "English: Idioms, One-word substitution, Active-Passive, Spelling",
-            "GK: Static GK (History, Geography, Polity) + Current Affairs (last 6 months)"
+            "Maths: number system, percentage, speed and distance, algebra, geometry",
+            "Reasoning: series, analogy, Venn diagrams, puzzles",
+            "English: idioms, one-word substitution, active and passive, spelling",
+            "General knowledge: history, geography, polity and the last 6 months of news"
           ]
         },
         {
-          "phase": "Tier 2 Preparation (After Tier 1 result)",
+          "phase": "Tier 2",
           "steps": [
-            "Tier 2 tests QA and English in depth — 200 questions per paper",
-            "For Statistical Investigator or Compiler post: Statistics paper is mandatory",
-            "For Assistant Audit Officer: Finance and Accounts paper",
-            "Writing skills matter in Tier 2 for descriptive paper"
+            "Study maths and English in more depth",
+            "Practise the computer and typing part",
+            "Some posts have an extra paper. Check the official notice"
           ]
         }
       ],
@@ -7210,28 +7203,27 @@
       "now": "Register on icai.org for CA Foundation today if you have passed Class 12. Foundation registration is open year-round.",
       "phases": [
         {
-          "phase": "CA Foundation (Nov 2026 exam)",
+          "phase": "CA Foundation",
           "steps": [
-            "Register by April 2026 for November 2026 Foundation exam",
-            "4 subjects: Accounting Principles, Business Laws, Maths/Statistics, Economics",
-            "Study minimum 6 hours daily — Foundation is manageable with discipline",
-            "Solve ICAI Study Material (free download on icai.org) — official material is the best prep"
+            "You can appear in January, May or September. Register on icai.org at least 4 months before",
+            "There are 4 papers: accounting, business laws, maths and statistics, and economics",
+            "Use the free ICAI study material first"
           ]
         },
         {
-          "phase": "CA Intermediate (after Foundation)",
+          "phase": "CA Intermediate",
           "steps": [
-            "Intermediate has 2 groups (6 papers total) — can clear both together or separately",
-            "Articleship (3 years of practical training) begins after clearing both groups of Intermediate or one group",
-            "Articleship firms in Bilaspur, Raipur, and Korba are available — local articleship is perfectly valid"
+            "There are 2 groups with 3 papers each",
+            "After you pass both groups, you start 2 years of practical training",
+            "You can train with a CA firm in Raipur, Bilaspur or Korba"
           ]
         },
         {
-          "phase": "CA Final (3–4 years from now)",
+          "phase": "CA Final",
           "steps": [
-            "Final has 2 groups, 6 papers — both must be cleared to qualify as CA",
-            "Average total time to qualify: 4.5–5 years from Class 12",
-            "Once qualified, SECL, NTPC, SAIL Bhilai and every major CG company need CAs"
+            "There are 2 groups with 3 papers each, and both must be passed",
+            "Plan for about 4 to 5 years in all. Many students need more than one try",
+            "Ask CAs in your city about work near home"
           ]
         }
       ],
@@ -7258,30 +7250,27 @@
       "now": "Read a quality English newspaper for 30 minutes today. And every day after. There is no shortcut to CLAT — reading is the preparation.",
       "phases": [
         {
-          "phase": "Building Reading Foundation (Now → Aug 2026)",
+          "phase": "First 6 months",
           "steps": [
-            "Read The Hindu or Indian Express — focus on editorial section for complex comprehension practice",
-            "Solve 2 comprehension passages daily — CLAT is 80% reading comprehension",
-            "Current Affairs: maintain a monthly diary of important events, appointments, and verdicts",
-            "Legal Reasoning: study basic legal principles from CLAT prep books — no law degree needed"
+            "Read a good English newspaper daily, with its opinion page",
+            "Solve two reading passages a day",
+            "Keep a monthly diary of important events and court decisions"
           ]
         },
         {
-          "phase": "Intense Preparation (Sep–Oct 2026)",
+          "phase": "Next 3 months",
           "steps": [
-            "Solve all CLAT previous years papers (2008–2025) — patterns are consistent",
-            "Time management: 120 questions in 120 minutes — 1 minute per question maximum",
-            "Logical Reasoning: practice analogies, critical reasoning, and argument evaluation",
-            "Quantitative Techniques: basic arithmetic and data interpretation — not complex Maths"
+            "Solve past CLAT papers. There are 120 questions in 120 minutes",
+            "Practise logical reasoning and basic maths",
+            "CLAT forms usually open in August"
           ]
         },
         {
-          "phase": "CLAT 2027 (Dec 2026)",
+          "phase": "Last month before CLAT",
           "steps": [
-            "Register in August 2026",
-            "Select exam centre carefully: Raipur and Bilaspur are CG CLAT centres",
-            "Review last 3 months of current affairs intensively in October–November",
-            "Mock tests in exam conditions — full 2 hours without stopping"
+            "Take full 2-hour mock tests",
+            "Revise the last months of current affairs",
+            "Check your exam city early"
           ]
         }
       ],
@@ -7305,33 +7294,36 @@
       ]
     },
     "gate": {
-      "now": "Download the GATE 2027 syllabus for your engineering branch from gate2027.iitm.ac.in — know exactly what 100+ topics you need to master.",
+      "now": "Download the syllabus for your branch from the official GATE website and mark what you already know.",
       "phases": [
         {
-          "phase": "3rd Year Engineering (Now → May 2026)",
+          "phase": "Third year",
           "steps": [
-            "GATE tests core engineering subjects thoroughly — take every college exam seriously",
-            "Build strong concepts in your core branch subjects — do not just pass, understand deeply",
-            "Mathematics section (Maths for GATE) covers Calculus, Linear Algebra, Probability — revise from 3rd year",
-            "Start collecting previous GATE papers for your branch — last 15 years are available free online"
+            "Take your college subjects seriously. GATE tests the same basics",
+            "Revise engineering maths: calculus, linear algebra, probability",
+            "Collect past papers of your branch. They are free online"
+          ],
+          "classes": [
+            "11",
+            "12",
+            "10",
+            "grad1"
           ]
         },
         {
-          "phase": "Dedicated GATE Preparation (Jun–Dec 2026)",
+          "phase": "Six months before GATE",
           "steps": [
-            "Study each GATE topic in depth — average GATE topper studies 6–8 hours daily for 6 months",
-            "Engineering Mathematics is 15 marks in GATE — high-ROI section, revise completely",
-            "Aptitude section is 15 marks and straightforward — do not lose these marks",
-            "Take full GATE mock tests from October 2026 onwards"
+            "Study topic by topic and solve past questions after each one",
+            "Do not skip aptitude. It carries 15 marks",
+            "Forms usually open in August or September"
           ]
         },
         {
-          "phase": "GATE 2027 (Jan–Feb 2027)",
+          "phase": "Last 2 months",
           "steps": [
-            "Register in August 2026 (expected)",
-            "Target GATE rank under 1000 for PSU consideration (NTPC, SECL, BHEL, SAIL)",
-            "Rank under 200 opens IIT/NIT MTech with stipend",
-            "GATE score is valid for 3 years — one attempt is often enough if preparation is solid"
+            "Take full mock tests",
+            "Revise formulas and your mistakes",
+            "The score is valid for 3 years"
           ]
         }
       ],
@@ -7358,25 +7350,25 @@
       "now": "Start by identifying the specific exams relevant to your chosen path. Every career has 1–2 entry exams — focus your energy there first.",
       "phases": [
         {
-          "phase": "Foundation Phase (Next 6 months)",
+          "phase": "First 6 months",
           "steps": [
-            "Identify the 2–3 most important exams for your career path from the roadmap above",
+            "Identify the 2 to 3 most important exams for your career path from the roadmap above",
             "Gather official syllabuses from each exam's website",
             "Set a daily study schedule — even 2 focused hours beats 5 distracted hours",
             "Find one mentor, teacher, or senior who has already done what you are trying to do"
           ]
         },
         {
-          "phase": "Preparation Phase (6–12 months)",
+          "phase": "6 to 12 months",
           "steps": [
             "Take mock tests monthly — track your improvement with numbers",
-            "Join free online communities: Telegram groups for your specific exam have daily practice questions and updates",
+            "Study with one or two friends who want the same exam. Be careful of Telegram groups that sell papers, they are scams",
             "Learn from toppers' interviews — most share their strategies for free on YouTube",
             "Focus on your weak subjects — spend 60% of time on areas where you are losing marks"
           ]
         },
         {
-          "phase": "Exam Phase",
+          "phase": "Exam time",
           "steps": [
             "Register early — never wait until the last day (server crashes, payment failures)",
             "Prepare your documents: 10th marksheet, 12th marksheet, photo IDs, passport photo — have these ready",
@@ -7391,8 +7383,8 @@
           "desc": "Search your specific exam name + preparation"
         },
         {
-          "name": "Telegram Groups",
-          "desc": "Join exam-specific groups for daily updates"
+          "name": "Official website",
+          "desc": "Notices, syllabus and past papers of your exam"
         },
         {
           "name": "Unacademy (free tier)",
@@ -7408,7 +7400,7 @@
       "now": "Start with UPSC CAPF syllabus and build a GS + fitness dual-plan from day one.",
       "phases": [
         {
-          "phase": "Foundation (Now → 3 months)",
+          "phase": "First 3 months",
           "steps": [
             "Cover Polity, Modern History, Geography basics and daily current affairs.",
             "Start daily running + strength routine mapped to CAPF PET standards.",
@@ -7416,7 +7408,7 @@
           ]
         },
         {
-          "phase": "Exam conversion (4–6 months)",
+          "phase": "4 to 6 months",
           "steps": [
             "Add descriptive writing practice for Paper-II.",
             "Track internal security, border management, and CAPF role awareness.",
@@ -7558,6 +7550,159 @@
         {
           "name": "ICG official portal",
           "desc": "Use official cycle notices and branch eligibility only."
+        }
+      ]
+    },
+    "teaching": {
+      "now": "Decide which classes you want to teach. That decides your course.",
+      "phases": [
+        {
+          "phase": "Choose your course",
+          "steps": [
+            "Classes 1 to 5: D.El.Ed. after Class 12",
+            "Classes 6 and above: a degree in your subject, then B.Ed.",
+            "In Chhattisgarh, entry is through the CG Pre D.El.Ed. and CG Pre B.Ed. tests"
+          ]
+        },
+        {
+          "phase": "During the course",
+          "steps": [
+            "Take your practice teaching seriously. Schools ask about it",
+            "Help younger students in your area. It builds real experience"
+          ]
+        },
+        {
+          "phase": "After the course",
+          "steps": [
+            "Pass CG TET for state schools, or CTET for central schools",
+            "Watch for teacher recruitment notices, and apply to private schools too"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "name": "CG Vyapam",
+          "desc": "CG Pre B.Ed., Pre D.El.Ed. and CG TET: vyapam.cgstate.gov.in"
+        },
+        {
+          "name": "CTET",
+          "desc": "Syllabus and past papers: ctet.nic.in"
+        },
+        {
+          "name": "NCERT books",
+          "desc": "Free at ncert.nic.in. They are the base for TET"
+        }
+      ]
+    },
+    "nda": {
+      "now": "Check the age limit and the medical rules in the UPSC notice first. Start running this week.",
+      "phases": [
+        {
+          "phase": "Before the form",
+          "steps": [
+            "NDA is held twice a year. Keep Maths in Class 11 for the Air Force and Navy",
+            "Run and exercise daily. Fitness takes months to build",
+            "Join NCC if your school or college has it"
+          ]
+        },
+        {
+          "phase": "Written exam",
+          "steps": [
+            "There are 2 papers: Mathematics and General Ability (English, science, history, geography, current affairs)",
+            "Solve past NDA papers with a clock"
+          ]
+        },
+        {
+          "phase": "SSB interview",
+          "steps": [
+            "SSB looks at how you think, speak and work with others",
+            "Practise speaking on everyday topics in English and Hindi",
+            "Keep your college admission going as a second path"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "name": "UPSC",
+          "desc": "Notice, syllabus and past papers: upsc.gov.in"
+        },
+        {
+          "name": "NCERT books",
+          "desc": "Maths and science of Classes 9 to 12: ncert.nic.in"
+        }
+      ]
+    },
+    "cds": {
+      "now": "Check the age limit and the medical rules in the UPSC notice first. Start running this week.",
+      "phases": [
+        {
+          "phase": "Before the form",
+          "steps": [
+            "CDS is held twice a year for graduates and final-year students",
+            "Run and exercise daily. Fitness takes months to build",
+            "Join NCC if your school or college has it"
+          ]
+        },
+        {
+          "phase": "Written exam",
+          "steps": [
+            "The papers are English, General Knowledge and Maths. There is no Maths paper for OTA",
+            "Solve past CDS papers with a clock"
+          ]
+        },
+        {
+          "phase": "SSB interview",
+          "steps": [
+            "SSB looks at how you think, speak and work with others",
+            "Practise speaking on everyday topics in English and Hindi",
+            "Apply for CAPF, AFCAT or jobs too, so you have a second path"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "name": "UPSC",
+          "desc": "Notice, syllabus and past papers: upsc.gov.in"
+        },
+        {
+          "name": "NCERT books",
+          "desc": "Maths and science of Classes 9 to 12: ncert.nic.in"
+        }
+      ]
+    },
+    "cuet": {
+      "now": "Make a list of the courses and universities you want, and note which subjects each one asks for.",
+      "phases": [
+        {
+          "phase": "Before the form",
+          "steps": [
+            "Choose CUET subjects from the course page of each university",
+            "Study your Class 12 NCERT books. They are the base of the subject papers"
+          ]
+        },
+        {
+          "phase": "Exam season",
+          "steps": [
+            "Finish your board exams first, then solve past CUET papers",
+            "Practise the General Test only if your course asks for it"
+          ]
+        },
+        {
+          "phase": "After the result",
+          "steps": [
+            "Apply on each university's own website. CUET marks alone do not give you a seat",
+            "Keep one state college admission as a second path"
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "name": "CUET",
+          "desc": "Syllabus and notice: cuet.nta.nic.in"
+        },
+        {
+          "name": "NCERT books",
+          "desc": "Free at ncert.nic.in"
         }
       ]
     }
