@@ -1,0 +1,8 @@
+{"scenes":[
+{"type":"hook","icon":"bars","bg":"#085041","kicker":"CG Board, Class 10 and 12","title":"About 10 weeks to your exam","text":"Save this simple plan.","sec":4.5},
+{"type":"path","label":"Weeks 1 to 4","labels":["What to do","After each chapter"],"icon":"book","bg":"#0b3c5d","title":"Finish the syllabus","when":"High-marks chapters first","leads":"Answer 5 questions without the book","sec":6},
+{"type":"path","label":"Weeks 5 to 7","labels":["What to do","Alongside"],"icon":"tool","bg":"#7a2e3b","title":"Solve old papers","when":"Full time, with a clock","leads":"Write your mistakes in one notebook","sec":6},
+{"type":"path","label":"Weeks 8 to 10","labels":["What to do","What to avoid"],"icon":"gear","bg":"#43306e","title":"Revise only","when":"Read your mistakes notebook daily","leads":"Do not start a new book now","sec":6},
+{"type":"hook","icon":"ask","bg":"#5a3a0a","kicker":"How to remember more","title":"Rereading is not enough","text":"Close the book. Write what you remember. Then check. Do it again after 2 days.","sec":7},
+{"type":"hook","icon":"heart","bg":"#1f4e4e","kicker":"This matters too","title":"Do not cut your sleep","text":"8 to 10 hours a day is advised for ages 13 to 18.","sec":5.5},
+{"type":"end","icon":"path","bg":"#085041","kicker":"Want a plan for your exam?","title":"Make your study calendar","text":"Free, in Hindi and English.","sec":5}]}

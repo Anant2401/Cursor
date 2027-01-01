@@ -3,6 +3,10 @@
     "last_checked": "2026-12-30",
     "note": "confidence: official = read on the authority's own website; reported = the authority's notice as reported by several news or exam sites; tentative = the authority itself calls the date tentative; awaited = not announced yet. Dates are ISO (YYYY-MM-DD). Finished items hide themselves."
   },
+  "boards": [
+    {"id": "cgb10", "name": "CG Board Class 10, 2027", "name_hi": "CG बोर्ड 10वीं, 2027", "exam_start": "2027-03-13", "exam_end": "2027-04-05", "confidence": "reported", "url": "https://cgbse.nic.in"},
+    {"id": "cgb12", "name": "CG Board Class 12, 2027", "name_hi": "CG बोर्ड 12वीं, 2027", "exam_start": "2027-03-12", "exam_end": "2027-04-08", "confidence": "reported", "url": "https://cgbse.nic.in"}
+  ],
   "items": [
     { "id": "cgpsc26", "name": "CGPSC State Service Exam 2026", "group": "govt", "who": "Graduates, any stream", "cg": true, "apply_start": "2027-01-04", "apply_end": "2027-02-02", "exam_start": "2027-04-25", "exam_end": "2027-04-25", "confidence": "reported", "url": "https://psc.cg.gov.in", "note": "143 posts. Mains tentatively 3–6 August 2027." },
     { "id": "upsc27", "name": "UPSC Civil Services Prelims 2027", "group": "govt", "who": "Graduates, any stream", "apply_start": "2027-01-13", "apply_end": "2027-02-02", "exam_start": "2027-05-23", "exam_end": "2027-05-23", "confidence": "official", "url": "https://upsc.gov.in/examination-calendar/", "note": "The start of applications and the exam date are on the UPSC website. The last date is from the UPSC calendar as reported." },

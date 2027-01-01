@@ -1,0 +1,9 @@
+{"scenes":[
+{"type":"hook","icon":"path","bg":"#085041","kicker":"For Class 10 students","title":"What to do after Class 10?","text":"Science is not the only path. Here are 5.","sec":4.5},
+{"type":"path","label":"Path 1","labels":["Choose it if","Where it leads"],"icon":"gear","bg":"#0b3c5d","title":"Science with Maths","when":"You enjoy solving problems","leads":"Engineering, defence, computers","sec":5.5},
+{"type":"path","label":"Path 2","labels":["Choose it if","Where it leads"],"icon":"heart","bg":"#7a2e3b","title":"Science with Biology","when":"You like helping people","leads":"Medicine, nursing, agriculture","sec":5.5},
+{"type":"path","label":"Path 3","labels":["Choose it if","Where it leads"],"icon":"bars","bg":"#5a3a0a","title":"Commerce","when":"You like money and business","leads":"CA, banking, accounts, business","sec":5.5},
+{"type":"path","label":"Path 4","labels":["Choose it if","Where it leads"],"icon":"book","bg":"#43306e","title":"Arts","when":"You like reading, people or design","leads":"Law, teaching, civil services","sec":5.5},
+{"type":"path","label":"Path 5","labels":["Choose it if","Where it leads"],"icon":"tool","bg":"#1f4e4e","title":"Polytechnic or ITI","when":"You like working with your hands","leads":"A job, or B.Tech after a diploma","sec":6},
+{"type":"hook","icon":"ask","bg":"#085041","kicker":"Ask yourself first","title":"Which two subjects do I enjoy?","text":"And in which two do I score best?","sec":5.5},
+{"type":"end","icon":"path","bg":"#085041","kicker":"Still not sure?","title":"Find out in 15 questions","text":"Free. No login.","sec":5.5}]}

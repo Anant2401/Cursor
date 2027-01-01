@@ -119,6 +119,7 @@ function main() {
     "Tools/pehchaan_college_finder.html",
     "Tools/pehchaan_deadline_calendar.html",
     "Tools/pehchaan_my_plan.html",
+    "Tools/pehchaan_study_calendar.html",
     "Tools/pehchaan_scholarship_finder.html",
     "Tools/parents-guide/index.html"
   ];
