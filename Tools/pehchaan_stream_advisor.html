@@ -479,6 +479,8 @@
     <div class="stream-j-next" id="stream-journey-next"></div>
   </div>
 
+  <div id="pr-report"></div>
+
   <!-- CTAs -->
   <div class="res-actions">
     <button class="btn-restart" id="btn-restart">↺ Take the Test Again</button>
@@ -505,6 +507,9 @@
 
 </div><!-- /container -->
 
+<script src="../assets/pehchaan_inspire.js" data-inspire="start"></script>
+<script src="../assets/pehchaan_report_text.js"></script>
+<script src="../assets/pehchaan_report.js"></script>
 <script>
 /* =====================================================
    PEHCHAAN CAREERS — STREAM ADVISOR
@@ -746,6 +751,16 @@ function buildResults() {
     });
   }, 150);
 
+  PehchaanReport.mount(document.getElementById('pr-report'), { tag: 'start', build: function (lang) {
+    var X = PehchaanReportText.stream, hi = lang === 'hi', n = hi ? 1 : 0, r = X[topStream];
+    var order = ['S','C','A'].sort(function (a, b) { return totals[b] - totals[a]; }), gap = Math.round((totals[order[0]] - totals[order[1]]) / totalPts * 100);
+    return { tool: hi ? 'स्ट्रीम सलाह' : 'Stream Advisor', title: hi ? 'स्ट्रीम रिपोर्ट' : 'stream report', file: 'Stream', sub: hi ? '10वीं के बाद कौन सी स्ट्रीम' : 'Which stream after Class 10',
+      head: hi ? 'आपके जवाब सबसे ज़्यादा ' + r.n[1] + ' से मिलते हैं' : 'Your answers match ' + r.n[0] + ' the most',
+      note: r.d[n] + ' ' + (gap < 8 ? (hi ? X[order[1]].n[1] + ' भी बहुत करीब है, इसलिए दोनों को देखें।' : X[order[1]].n[0] + ' is very close too, so look at both.') : ''),
+      parts: [{ h: hi ? 'आपके जवाब' : 'Your answers', bars: order.map(function (k) { return [X[k].n[n], Math.round(totals[k] / totalPts * 100)]; }) }, { h: hi ? 'विषय और वे कहाँ काम आते हैं' : 'Subjects and where they lead', rows: r.sub.map(function (s) { return [s[n], s[n + 2]]; }) }],
+      steps: r.s.map(function (s) { return s[n]; }) };
+  } });
+
   /* Claude AI narrative */
   fetchAINarrative('', sd.name, totals, topStream);
 
@@ -763,7 +778,7 @@ function buildResults() {
         { from: 'stream', stream: streamParam },
         { roleSelected: true }
       );
-      PehchaanToolRecommendations.mountToolRecommendations(sn, rec, esc);
+      PehchaanToolRecommendations.mountToolRecommendations(sn, rec);
     } else if (window.PehchaanToolLinks && PehchaanToolLinks.buildStreamAdvisorNextInner) {
       sn.innerHTML = PehchaanToolLinks.buildStreamAdvisorNextInner(streamParam);
     } else if (window.PehchaanJourney && PehchaanJourney.buildToolUrl) {
