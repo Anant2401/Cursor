@@ -1,0 +1,122 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "heart",
+   "kicker": "AI and Me · 4",
+   "title": "It sounds like Mother. But is it her?",
+   "text": "Real or fake?",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 4
+  },
+  {
+   "type": "chat",
+   "title": "A voice message from an unknown number",
+   "msgs": [
+    [
+     "sys",
+     "Unknown number"
+    ],
+    [
+     "ai",
+     "I am in trouble. Send 10,000 rupees quickly. Do not tell anyone."
+    ]
+   ],
+   "src": "We made this example",
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 6.5
+  },
+  {
+   "type": "pick",
+   "kicker": "What will you do?",
+   "title": "Choose",
+   "items": [
+    "Send the money",
+    "End it and call her usual number",
+    "Keep talking on that number"
+   ],
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 5
+  },
+  {
+   "type": "count",
+   "n": 3,
+   "kicker": "Think",
+   "icon": "ask",
+   "bg": "#26215c",
+   "sec": 1
+  },
+  {
+   "type": "count",
+   "n": 2,
+   "kicker": "Think",
+   "icon": "ask",
+   "bg": "#26215c",
+   "sec": 1
+  },
+  {
+   "type": "count",
+   "n": 1,
+   "kicker": "Think",
+   "icon": "ask",
+   "bg": "#26215c",
+   "sec": 1
+  },
+  {
+   "type": "pick",
+   "kicker": "Right answer",
+   "title": "Call the number you already know",
+   "items": [
+    "Send the money",
+    "End it and call her usual number",
+    "Keep talking on that number"
+   ],
+   "right": 1,
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 5.5
+  },
+  {
+   "type": "hook",
+   "icon": "people",
+   "kicker": "This is really happening",
+   "title": "1 in 5",
+   "text": "Indians in a survey said they had faced a voice-clone scam. Source: McAfee, 2026",
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 6.5
+  },
+  {
+   "type": "steps",
+   "kicker": "Do this at home today",
+   "title": "Three habits",
+   "items": [
+    "Choose a secret family word",
+    "If it is urgent and scary, stop and check",
+    "Money gone? Call 1930 at once"
+   ],
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 8
+  },
+  {
+   "type": "steps",
+   "kicker": "Never give these to AI",
+   "title": "Keep these four to yourself",
+   "items": [
+    "OTP, password, bank details",
+    "Photos of Aadhaar and mark sheets",
+    "Private photos",
+    "Full name, school and address together"
+   ],
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 8
+  },
+  {
+   "type": "end",
+   "icon": "path",
+   "kicker": "Today’s challenge",
+   "title": "A secret family word",
+   "text": "Choose one word at home tonight. Do not write it in the comments!",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 6
+  }
+ ]
+}
