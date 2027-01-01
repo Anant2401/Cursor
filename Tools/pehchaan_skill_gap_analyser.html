@@ -384,6 +384,7 @@ select:focus,input:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(29,1
 <script src="../assets/pehchaan_journey.js"></script>
 <script src="../assets/db-adapters.js"></script>
 <script src="../assets/pehchaan_career_registry_prefill.js"></script>
+<script src="../assets/pehchaan_salary.js"></script>
 <script src="../assets/pehchaan_tool_links.js"></script>
 <script src="../assets/pehchaan_tool_recommendations.js"></script>
 <script>
@@ -398,6 +399,8 @@ var selCareerCanonical = '';
 var selMetro = '';
 var selectedCategory = '';
 var ROLE_SKILLS_FROM_SALARY = {};
+var SALARY_TEXT_BY_JOB = {};
+var LABEL_BY_JOB = {};
 var CATEGORY_ICONS = { management: '📊', science: '🔬', hospitality: '🤝', government: '🏛️', others: '🧭' };
 var JOB_CATEGORIES = {
   management: 'Management & Business',
@@ -410,23 +413,19 @@ var JOB_CATEGORIES = {
 var CLEAN_ROLE_OVERRIDES = {
   software_engineer: {
     label: 'Software Developer / Programmer',
-    demand: 'Very High',
-    avg_salary_fresher: '₹4–10 LPA'
+    demand: 'Very High'
   },
   electrical_engineer_power: {
     label: 'Electrical Engineer (Power Systems)',
-    demand: 'High',
-    avg_salary_fresher: '₹3.2–8 LPA'
+    demand: 'High'
   },
   electrician_electrical_tech: {
     label: 'Electrician / Electrical Technician',
-    demand: 'High',
-    avg_salary_fresher: '₹2.2–5 LPA'
+    demand: 'High'
   },
   iti_electrician: {
     label: 'ITI Electrician',
-    demand: 'High',
-    avg_salary_fresher: '₹2–4.8 LPA'
+    demand: 'High'
   }
 };
 var GENERIC_SKILLS_BY_CATEGORY = {
@@ -513,12 +512,17 @@ function roleCategory(job) {
 
 function buildRoleSkillsFromSalary() {
   ROLE_SKILLS_FROM_SALARY = {};
+  SALARY_TEXT_BY_JOB = {};
   if (!SALARY_DB || !Array.isArray(SALARY_DB.careers) || !CAREER_REGISTRY || !Array.isArray(CAREER_REGISTRY.careers)) return;
   var salaryById = {};
   SALARY_DB.careers.forEach(function (c) { salaryById[String(c.id)] = c; });
   CAREER_REGISTRY.careers.forEach(function (row) {
-    if (!row || !row.skill_gap_job_id || row.salary_explorer_id == null) return;
+    if (!row || row.salary_explorer_id == null) return;
     var sc = salaryById[String(row.salary_explorer_id)];
+    var pay = PehchaanSalary.startText(sc);
+    if (pay) { SALARY_TEXT_BY_JOB[row.canonical_id] = pay; if (row.skill_gap_job_id && !SALARY_TEXT_BY_JOB[row.skill_gap_job_id]) SALARY_TEXT_BY_JOB[row.skill_gap_job_id] = pay; }
+    if (row.label) LABEL_BY_JOB[row.canonical_id] = row.label;
+    if (!row.skill_gap_job_id) return;
     if (!sc || !Array.isArray(sc.skills) || !sc.skills.length) return;
     ROLE_SKILLS_FROM_SALARY[row.skill_gap_job_id] = sc.skills.map(function (name, idx) {
       return {
@@ -539,9 +543,9 @@ function normalizedJob(job) {
   var j = JSON.parse(JSON.stringify(job || {}));
   var override = CLEAN_ROLE_OVERRIDES[j.id] || null;
   j.categoryKey = roleCategory(j);
-  j.label = properCaseText((override && override.label) || (j.label && j.label !== j.id ? j.label : titleCaseFromId(j.id)));
+  j.label = LABEL_BY_JOB[j.id] || properCaseText((override && override.label) || (j.label && j.label !== j.id ? j.label : titleCaseFromId(j.id)));
   j.demand = (override && override.demand) || (j.demand || 'High');
-  j.avg_salary_fresher = (override && override.avg_salary_fresher) || (j.avg_salary_fresher || 'See Salary Explorer');
+  j.avg_salary_fresher = SALARY_TEXT_BY_JOB[j.id] || (j.avg_salary_fresher || 'See Salary Explorer');
   var replacementSkills = null;
   var sanitizeSkillName = function (raw) {
     var t = String(raw || '').trim();
