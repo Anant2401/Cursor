@@ -548,6 +548,7 @@
 
 <script src="../assets/pehchaan_journey.js"></script>
 <script src="../assets/pehchaan_tool_links.js"></script>
+<script src="../assets/pehchaan_career_chips.js"></script>
 <script src="../assets/pehchaan_tool_recommendations.js"></script>
 <script>
 var studentFirstName = '';
@@ -1019,6 +1020,7 @@ function buildResults() {
     tiersHtml+='<div class="career-tier" style="margin-top:16px"><div class="tier-label"><div class="tier-dot" style="background:#7F77DD"></div><div class="tier-title" style="color:#4B46A0">Worth Exploring — Your Choice</div></div><div class="tier-desc">These fields do not align as strongly with your current interests — but careers are ultimately your choice. If any of these deeply call to you, explore them with an open mind.</div><div class="career-tags">'+tier3.map(function(c){return '<span class="tag tier3">'+c+'</span>';}).join('')+'</div></div>';
   }
   document.getElementById('career-tiers').innerHTML=tiersHtml;
+  PehchaanCareerChips.link(document.getElementById('career-tiers'), '.tag', 'assessment');
 
   // Marks section
   document.getElementById('marks-honest-text').innerHTML = MARKS_HONEST[topId];

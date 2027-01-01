@@ -61,5 +61,14 @@ for (const i of dl.items) if (i.group === "scholarship") {
   for (const k of SAME[i.id]) if ((sch.get(k) || {}).apply_end !== i.apply_end) errs.push(`deadlines ${i.id}: last date differs from scholarship "${k}"`);
 }
 
+/* Career names in Career Assessment and Stream Advisor */
+const names = read("DB/pehchaan_career_names.json").names;
+for (const [n, id] of Object.entries(names)) if (id && !(regBy.get(id) && sal.has(regBy.get(id).salary_explorer_id))) errs.push(`career names "${n}": "${id}" has no salary in the career list`);
+const html = fs.readFileSync(path.join(__dirname, "..", "Tools/pehchaan_career_assessment.html"), "utf8"), block = /var CAREERS = (\{[\s\S]*?\n\});/.exec(html);
+const shown = block ? Object.values(new Function("return " + block[1])()).flat() : [];
+if (!shown.length) errs.push("career assessment: career list not found");
+for (const v of Object.values(read("DB/pehchaan_stream_advisor_data.json").streamData)) shown.push(...v.careers);
+for (const n of shown) if (!(n in names)) errs.push(`career names: add "${n}" to DB/pehchaan_career_names.json`);
+
 if (errs.length) { console.error("validate-shared-data: FAILED\n - " + errs.join("\n - ")); process.exit(1); }
-console.log(`validate-shared-data: OK (${used.size} exam dates shared)`);
+console.log(`validate-shared-data: OK (${used.size} exam dates, ${sal.size} salaries, ${sch.size} schemes, ${shown.length} career names agree)`);
