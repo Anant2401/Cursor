@@ -58,7 +58,7 @@
   {"t":["exam"],"en":"“Our duty is only to make the effort.” Mahatma Gandhi","hi":"“हमारा काम सिर्फ़ कोशिश करना है।” महात्मा गांधी"},
   {"t":["second"],"en":"A strong person who waits is like a ram stepping back before its charge. Thirukkural 486","hi":"ताकतवर का रुकना वैसा है जैसे मेढ़ा टक्कर से पहले पीछे हटता है। तिरुक्कुरल 486"},
   {"t":["second","girls"],"en":"Mary Kom lost the final at her first World Championships. She came back and won the title six times.","hi":"मैरी कॉम अपनी पहली विश्व चैंपियनशिप का फ़ाइनल हार गईं। फिर वापसी की और छह बार खिताब जीता।"},
-  {"t":["start"],"en":"“We must learn that the same thing can be viewed from a hundred different standpoints, and vet be the same thing.” Swami Vivekananda","hi":"“हमें सीखना है कि एक ही चीज़ को सौ अलग नज़रियों से देखा जा सकता है और वह फिर भी वही चीज़ रहती है।” स्वामी विवेकानंद"},
+  {"t":["start"],"en":"“We must learn that the same thing can be viewed from a hundred different standpoints, and yet be the same thing.” Swami Vivekananda","hi":"“हमें सीखना है कि एक ही चीज़ को सौ अलग नज़रियों से देखा जा सकता है और वह फिर भी वही चीज़ रहती है।” स्वामी विवेकानंद"},
   {"t":["start"],"en":"“The path of truth is only for the brave.” Mahatma Gandhi","hi":"“सत्य का रास्ता सिर्फ़ बहादुरों के लिए है।” महात्मा गांधी"},
   {"t":["girls","second"],"en":"Wilma Rudolph wore a leg brace as a child. At 20 she won three Olympic gold medals in running.","hi":"विल्मा रूडोल्फ़ बचपन में पैर में सहारा लगाकर चलती थीं। 20 साल की उम्र में उन्होंने दौड़ में तीन ओलंपिक स्वर्ण जीते।"},
   {"t":["exam"],"en":"When a rare chance comes, use it at once for the work that is hard to do. Thirukkural 489","hi":"दुर्लभ मौका मिले तो उसी समय वह काम करो जो आम तौर पर मुश्किल है। तिरुक्कुरल 489"},

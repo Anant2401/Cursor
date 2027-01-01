@@ -359,6 +359,7 @@ select:focus,input:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(29,1
     <p style="font-size:12px;color:var(--teal-dark);line-height:1.8;">Every “next skill” above has a way to start — many picks are free. What moves the needle is steady practice and small wins each week, not which city you are from or who you know on day one.</p>
   </div>
 
+  <div id="pr-report"></div>
   <button class="btn-reset" onclick="resetTool()">← Analyse a Different Job</button>
 
   <div class="card contact-help-card">
@@ -381,6 +382,9 @@ select:focus,input:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(29,1
 </div>
 
 </div>
+<script src="../assets/pehchaan_inspire.js" data-inspire="start"></script>
+<script src="../assets/pehchaan_report_text.js"></script>
+<script src="../assets/pehchaan_report.js"></script>
 <script src="../assets/pehchaan_journey.js"></script>
 <script src="../assets/db-adapters.js"></script>
 <script src="../assets/pehchaan_career_registry_prefill.js"></script>
@@ -958,6 +962,14 @@ function analyse(){
   } else if (journeyEl) journeyEl.innerHTML = recHtml || '';
   document.getElementById('interview-prep').innerHTML = '<div style="background:var(--blue-light);border-left:4px solid var(--blue);border-radius:0 10px 10px 0;padding:12px 14px;font-size:12px;color:#0C447C;line-height:1.75;"><strong>Interview preparation:</strong> ' + esc(interviewText) + '</div>';
 
+  PehchaanReport.mount(document.getElementById('pr-report'), { tag: 'start', build: function (lang) {
+    var X = PehchaanReportText.gap, hi = lang === 'hi', n = hi ? 1 : 0, g = gaps.slice().sort(function (a, b) { return (a.priority || 9) - (b.priority || 9); });
+    return { tool: hi ? 'हुनर की जाँच' : 'Skill Gap', title: hi ? 'हुनर की योजना' : 'skill plan', file: 'Skill-Plan', sub: hi ? 'कौन सा हुनर है, और आगे क्या सीखना है' : 'What you have, and what to learn next', head: j.label,
+      note: hi ? j.skills.length + ' में से ' + have.length + ' हुनर आपके पास हैं। अब ' + g.length + ' सीखने हैं।' : 'You have ' + have.length + ' of ' + j.skills.length + ' skills. ' + g.length + ' to learn next.',
+      parts: (have.length ? [{ h: hi ? 'आपके पास ये हुनर हैं' : 'You already have', text: have.map(function (k) { return k.skill; }).join('  ·  ') }] : []).concat(g.length ? [{ h: hi ? 'इस क्रम में सीखें' : 'Learn in this order', table: [hi ? ['हुनर', 'करीब समय', 'पूरा हुआ (तारीख)'] : ['Skill', 'About', 'Done on'], g.slice(0, 10).map(function (k, i) { return [(i + 1) + '. ' + k.skill, (k.time_to_learn_weeks || 4) + (hi ? ' हफ़्ते' : ' weeks'), '']; }), [.54, .2, .26]] }] : []),
+      steps: g.length ? X.s.map(function (q) { return q[n]; }) : [X.s[2][n]] };
+  } });
+
   document.getElementById('screen-input').classList.add('hidden');
   document.getElementById('screen-results').classList.remove('hidden');
   window.scrollTo(0,0);
@@ -981,7 +993,6 @@ function resetTool(){
 function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 </script>
 <script src="../assets/pehchaan_translate.js"></script>
-<script src="../assets/pehchaan_inspire.js" data-inspire="start"></script>
 <script src="../assets/pehchaan_whatsapp.js"></script>
 </body>
 </html>
