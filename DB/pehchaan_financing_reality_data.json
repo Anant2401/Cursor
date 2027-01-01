@@ -14,22 +14,33 @@
     "nsp_central_state",
     "pm_vidya_lakshmi"
   ],
-  "aid_type_order": ["scholarship", "loan_subsidy", "loan"],
+  "aid_type_order": [
+    "scholarship",
+    "loan_subsidy",
+    "loan"
+  ],
   "intro": "Education loans and EMIs are where many families feel stuck. This page gives simple ballpark EMI math and honest pointers — then sends you to ROI and Salary Explorer for the full career picture.",
   "scholarship_pointers": [
-    "National Scholarship Portal (NSP) — central and state schemes in one place; check income and category criteria every year.",
-    "College-specific merit / sports scholarships — read the institute's official admission brochure PDF, not WhatsApp forwards.",
-    "If you are preparing for competitive exams, some coaching institutes publish fee waivers for top diagnostic scores — verify on their official site only.",
-    "National Scholarship Portal (Central and State Schemes)",
-    "Education Loan Programs (Public Sector Banks)"
+    "Scholarships do not have to be repaid, so check them before any loan. Most forms open between June and August.",
+    "Ask the college about its own merit or sports scholarship, and read the official admission brochure.",
+    "Some schemes do not allow a second scholarship. Read that rule before you apply for two."
   ],
   "loan_notes": [
     "Prefer education loans marketed for students (moratorium during study) over personal loans unless a CA has compared total cost.",
     "A longer tenure lowers EMI but increases total interest — use the slider below to see the trade-off.",
-    "Co-applicant (parent) income and CIBIL score heavily affect approval in India — discuss early with your family.",
-    "Aid profile: National Scholarship Portal (Central and State Schemes) (Often Delayed)",
-    "Aid profile: Education Loan Programs (Public Sector Banks) (Consistent)"
+    "Co-applicant (parent) income and CIBIL score heavily affect approval in India — discuss early with your family."
   ],
   "default_rate_annual_pct": 10.5,
-  "default_tenure_years": 10
+  "default_tenure_years": 10,
+  "scholarship_ids": [
+    "cg_postmatric",
+    "pmusp",
+    "pragati",
+    "cg_bpl"
+  ],
+  "loan_ids": [
+    "cg_loan",
+    "pm_vidyalaxmi",
+    "csis"
+  ]
 }

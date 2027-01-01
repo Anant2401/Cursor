@@ -150,6 +150,18 @@ fetch(getJsonUrl())
     (d.loan_notes || []).forEach(function (x) {
       ll.innerHTML += "<li>" + x + "</li>";
     });
+    fetch("../DB/pehchaan_scholarships.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (x) {
+      [["scholarship_ids", sl], ["loan_ids", ll]].forEach(function (k) {
+        (d[k[0]] || []).forEach(function (id) {
+          var a = x.schemes.filter(function (q) { return q.id === id; })[0];
+          if (!a) return;
+          var li = document.createElement("li"), l = document.createElement("a");
+          l.href = a.url; l.target = "_blank"; l.rel = "noopener noreferrer"; l.textContent = a.name; l.style.color = "#085041";
+          li.appendChild(l); li.appendChild(document.createTextNode(": " + a.amount + ".")); k[1].appendChild(li);
+        });
+      });
+      var f = document.createElement("li"); f.innerHTML = '<a href="pehchaan_scholarship_finder.html" style="color:#085041;font-weight:600">See which scholarships fit you →</a>'; sl.appendChild(f);
+    }).catch(function () {});
     runCalc();
     fillJourneyLinks();
   })
