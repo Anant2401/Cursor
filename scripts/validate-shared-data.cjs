@@ -22,5 +22,32 @@ for (const e of ex.exams) {
 for (const i of dl.items) if (i.group !== "scholarship" && !used.has(i.id)) errs.push(`deadlines ${i.id}: not shown in the exam roadmap (add date_ids to an exam there)`);
 for (const [k, v] of Object.entries(sy.exams)) for (const a of v.attempts) if (!known.has(a)) errs.push(`study calendar ${k}: attempt "${a}" is not in pehchaan_deadlines.json`);
 
+/* Salaries: only Salary Explorer holds career salaries */
+const pay = require("../assets/pehchaan_salary.js");
+const sal = new Map(read("DB/pehchaan_salary_explorer_data.json").careers.map((c) => [c.id, c])), reg = read("DB/pehchaan_career_registry.json").careers, regBy = new Map(reg.map((r) => [r.canonical_id, r]));
+for (const c of sal.values()) if (!pay.bands(c)) errs.push(`salary explorer ${c.id}: salary range cannot be read`);
+for (const c of read("DB/pehchaan_career_roi_reality_bridge_data.json").careers) {
+  if (!sal.has(c.salary_explorer_id)) errs.push(`career roi ${c.id}: salary_explorer_id is missing`);
+  if (Object.keys(c.salary || {}).some((k) => k !== "note")) errs.push(`career roi ${c.id}: remove its salary numbers, they come from Salary Explorer`);
+  if (!reg.some((r) => r.roi_career_id === c.id)) errs.push(`career roi ${c.id}: not linked in the career registry`);
+}
+for (const c of read("DB/canonical/careers.json").careers) {
+  const r = regBy.get(c.career_id), e = r && sal.get(r.salary_explorer_id);
+  if (e && (c.salary_structure.fresher_avg !== e.entryLPA || c.salary_structure.tier_1_city !== e.midLPA)) errs.push(`canonical careers ${c.career_id}: salary differs from Salary Explorer`);
+}
+const walk = (o, f) => { if (o && typeof o === "object") { f(o); Object.values(o).forEach((v) => walk(v, f)); } };
+walk(read("DB/pehchaan_plan_b_strategy_builder_data.json"), (o) => {
+  if (!o.salary_explorer_id) return;
+  const e = sal.get(o.salary_explorer_id);
+  if (!e || !String(o.salary_range).includes("₹" + e.entryLPA + " LPA") || !String(o.salary_range).includes("₹" + e.midLPA + " LPA")) errs.push(`plan b "${o.title}": salary differs from Salary Explorer`);
+});
+/* Entry-level company jobs have their own city-wise pay, but must overlap the career's starting range */
+for (const r of read("DB/pehchaan_private_sector_roles.json").roles) {
+  const g = regBy.get(r.career_canonical_id), e = g && sal.get(g.salary_explorer_id);
+  if (!e) continue;
+  const a = pay.range(e.entryLPA), n = r.metro_map.flatMap((m) => pay.range(m.salary_fresher) || []);
+  if (Math.max(...n) > a[1] * 1.5) errs.push(`private job ${r.private_role_id}: fresher pay is far above Salary Explorer`);
+}
+
 if (errs.length) { console.error("validate-shared-data: FAILED\n - " + errs.join("\n - ")); process.exit(1); }
 console.log(`validate-shared-data: OK (${used.size} exam dates shared)`);

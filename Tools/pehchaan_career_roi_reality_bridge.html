@@ -175,6 +175,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;heigh
 .journey-next-card a.journey-link{display:inline-block;padding:10px 14px;margin:4px 6px 0 0;border-radius:10px;background:var(--teal-dark);color:var(--amber);font-size:13px;font-weight:700;text-decoration:none;font-family:'Poppins',sans-serif;}
 .journey-next-card a.journey-link.secondary{background:#fff;color:var(--teal-dark);border:1.5px solid var(--teal);}
 </style>
+<script src="../assets/pehchaan_salary.js"></script>
 <script src="../assets/pehchaan_journey.js"></script>
 <script src="../assets/db-adapters.js"></script>
 </head>
@@ -462,11 +463,22 @@ function getRoiDataCandidates(){
 // ────────────────────────────────────────────
 // LOAD JSON
 // ────────────────────────────────────────────
-((window.PehchaanDbAdapters && typeof PehchaanDbAdapters.loadFirstAvailable === 'function')
-  ? PehchaanDbAdapters.loadFirstAvailable(getRoiDataCandidates())
-  : fetch(getRoiDataCandidates()[1]).then(function(r){ return r.json(); }))
-  .then(function(d){
-    DB = d;
+Promise.all([
+  (window.PehchaanDbAdapters && typeof PehchaanDbAdapters.loadFirstAvailable === 'function')
+    ? PehchaanDbAdapters.loadFirstAvailable(getRoiDataCandidates())
+    : fetch(getRoiDataCandidates()[1]).then(function(r){ return r.json(); }),
+  fetch('../DB/pehchaan_salary_explorer_data.json', { cache: 'no-store' }).then(function(r){ return r.json(); })
+])
+  .then(function(res){
+    DB = res[0];
+    // Salaries come from Salary Explorer, so both tools always show the same numbers.
+    var pay = {};
+    res[1].careers.forEach(function(c){ pay[c.id] = c; });
+    DB.careers = DB.careers.filter(function(c){
+      var b = PehchaanSalary.bands(pay[c.salary_explorer_id]);
+      if (b) Object.assign(c.salary, b);
+      return !!b;
+    });
     fetch('../DB/canonical/financial_aid.json')
       .then(function(r){ return r.json(); })
       .then(function(faData){ FA = faData; })

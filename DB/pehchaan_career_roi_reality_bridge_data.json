@@ -140,19 +140,7 @@
         }
       ],
       "salary": {
-        "year_1_low": 350000,
-        "year_1_mid": 600000,
-        "year_1_high": 1200000,
-        "year_3_low": 700000,
-        "year_3_mid": 1200000,
-        "year_3_high": 2500000,
-        "year_5_low": 1200000,
-        "year_5_mid": 2200000,
-        "year_5_high": 6000000,
-        "year_10_low": 2500000,
-        "year_10_mid": 5000000,
-        "year_10_high": 20000000,
-        "note": "Fresher: ₹3.5-12 LPA. 5 yrs: ₹12-60 LPA. Source: Glassdoor/AmbitionBox India 2026"
+        "note": "A strong portfolio or a top college can take the first offer well above this range. Many students from average colleges start near the low end."
       },
       "break_even_note": "With online coaching + good state engineering college: Total investment ~₹8-10L. Break-even vs zero investment in ~18-24 months of working. With IIT + Kota coaching: Total ~₹18-22L. Break-even ~3-4 years.",
       "honest_reality": "College tier matters enormously. An IITian averages ₹15-20 LPA placement. A Tier-3 private college graduate may struggle at ₹3-4 LPA. Skills and portfolio matter more at mid-career — but the first job is heavily college-dependent.",
@@ -196,7 +184,8 @@
         "BSc Computer Science + certifications — same outcome, more affordable",
         "Self-taught + GitHub portfolio — startups and product companies hire on skill alone",
         "ITI → Polytechnic Diploma → Lateral BTech (3 years instead of 4, less fee)"
-      ]
+      ],
+      "salary_explorer_id": 1
     },
     {
       "id": "mbbs_doctor",
@@ -274,18 +263,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 600000,
-        "year_1_mid": 900000,
-        "year_1_high": 1500000,
-        "year_3_low": 900000,
-        "year_3_mid": 1500000,
-        "year_3_high": 3000000,
-        "year_5_low": 1500000,
-        "year_5_mid": 3000000,
-        "year_5_high": 8000000,
-        "year_10_low": 3000000,
-        "year_10_mid": 8000000,
-        "year_10_high": 30000000,
         "note": "Govt hospital MBBS: ₹6-15 LPA. Specialist: ₹20-50 LPA. Super-specialist: ₹50-200 LPA."
       },
       "break_even_note": "Government MBBS: ROI is extraordinary — even with ₹5-7L total cost and 7 years to first salary, the lifetime earning potential is unmatched. Private MBBS with ₹60-100L loan: break-even is 8-12 years post-graduation. Think carefully about private MBBS loan amounts.",
@@ -329,7 +306,8 @@
         "Class 12 PCB → NEET → BAMS (Ayurveda) — lower cutoff, government job prospects, ₹3–5L total fees at CG govt college",
         "Class 12 PCB → NEET → BSc Nursing → GNM → ANM — multiple entry points at different score levels",
         "Class 12 PCB → BPharm → Pharmaceutical industry or clinical research"
-      ]
+      ],
+      "salary_explorer_id": 3
     },
     {
       "id": "ca",
@@ -380,19 +358,7 @@
         }
       ],
       "salary": {
-        "year_1_low": 600000,
-        "year_1_mid": 1000000,
-        "year_1_high": 1500000,
-        "year_3_low": 1000000,
-        "year_3_mid": 1800000,
-        "year_3_high": 3500000,
-        "year_5_low": 1500000,
-        "year_5_mid": 3000000,
-        "year_5_high": 8000000,
-        "year_10_low": 3000000,
-        "year_10_mid": 7000000,
-        "year_10_high": 25000000,
-        "note": "CA freshers: ₹6-15 LPA. 5 yrs: ₹15-30 LPA. Big4 partner level: ₹50-100 LPA."
+        "note": "Partners and senior finance heads earn far more, after many years. Articleship pays only a small stipend."
       },
       "break_even_note": "CA is one of the highest ROI professional qualifications in India. Total investment including coaching: ₹1.5-2.5 lakh (vs ₹50-80L for private MBBS or ₹15-20L for IIT path). Break-even is essentially from Day 1 of qualification.",
       "honest_reality": "Pass rate is brutal — CA Final first attempt is 10-15%. Average 4.5-5 years to qualify. During articleship (3 years), you earn ₹2,000-15,000/month stipend. The financial investment is low but the time investment is significant.",
@@ -435,7 +401,8 @@
         "BCom + CA simultaneously — most efficient path, BCom provides backup degree",
         "BBA + CA — strong combination for industry finance roles",
         "CMA India (Cost Accountant) — shorter qualification, strong in manufacturing sector which is dominant in CG"
-      ]
+      ],
+      "salary_explorer_id": 2
     },
     {
       "id": "bank_po",
@@ -486,18 +453,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 480000,
-        "year_1_mid": 620000,
-        "year_1_high": 780000,
-        "year_3_low": 600000,
-        "year_3_mid": 800000,
-        "year_3_high": 1000000,
-        "year_5_low": 800000,
-        "year_5_mid": 1100000,
-        "year_5_high": 1500000,
-        "year_10_low": 1200000,
-        "year_10_mid": 1800000,
-        "year_10_high": 3000000,
         "note": "IBPS PO in-hand: ₹52,000-58,000/month. SBI PO: ₹58,000-65,000/month. Source: rank1st.in 2026"
       },
       "break_even_note": "Banking is the highest ROI exam path for graduates. Total investment: ₹5,000-25,000. First salary: ₹50,000-65,000/month. Break-even: literally within the first month of joining.",
@@ -542,7 +497,8 @@
         "Any graduation stream qualifies — Arts, Science, Commerce all eligible",
         "Start with RRB Clerk or IBPS Clerk — lower competition, same bank environment, promotion path to PO",
         "State cooperative bank → Nationalized bank transfer — regional-level entry with lower competition"
-      ]
+      ],
+      "salary_explorer_id": 8
     },
     {
       "id": "ssc_cgl",
@@ -585,18 +541,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 400000,
-        "year_1_mid": 530000,
-        "year_1_high": 670000,
-        "year_3_low": 500000,
-        "year_3_mid": 650000,
-        "year_3_high": 850000,
-        "year_5_low": 650000,
-        "year_5_mid": 850000,
-        "year_5_high": 1200000,
-        "year_10_low": 900000,
-        "year_10_mid": 1300000,
-        "year_10_high": 2000000,
         "note": "SSC CGL in-hand: ₹40,000-81,000/month depending on post. Source: mahendras.org 2026"
       },
       "break_even_note": "Like Banking — the ROI on SSC CGL preparation is extraordinary. Total investment: ₹6,000-15,000. First in-hand salary: ₹40,000-68,000/month.",
@@ -641,7 +585,8 @@
         "Any graduation stream qualifies — zero stream restriction",
         "SSC CHSL after 12th — start earlier, similar skills, promotable to CGL-level posts",
         "State PSC Prelims — same general studies base, CG-specific posts with home-state posting"
-      ]
+      ],
+      "salary_explorer_id": 9
     },
     {
       "id": "upsc_ias",
@@ -700,18 +645,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 750000,
-        "year_1_mid": 900000,
-        "year_1_high": 1200000,
-        "year_3_low": 900000,
-        "year_3_mid": 1100000,
-        "year_3_high": 1500000,
-        "year_5_low": 1200000,
-        "year_5_mid": 1600000,
-        "year_5_high": 2200000,
-        "year_10_low": 1800000,
-        "year_10_mid": 2500000,
-        "year_10_high": 4000000,
         "note": "IAS salary ₹75,000-2.5L/month cash. TRUE value: government housing (~₹50,000 equivalent/month), vehicle, staff, pension. Total compensation worth ₹60,000-1.5L/month extra perks."
       },
       "break_even_note": "From hometown with self-study: Investment ₹15,000-30,000 + 3-4 years opportunity cost. ROI is extraordinary if selected — the perks and career impact go far beyond salary. But probability is 0.1%. CGPSC is 10x more accessible with similar preparation.",
@@ -756,7 +689,8 @@
         "Any graduation stream qualifies — BA, BCom, BSc, BTech all eligible",
         "CGPSC State Services — same prep, CG-specific, 200–400 selections per year, home state posting",
         "Other state PSC exams — MPPSC, RPSC accept same general studies preparation"
-      ]
+      ],
+      "salary_explorer_id": 4
     },
     {
       "id": "data_analyst",
@@ -808,19 +742,7 @@
         }
       ],
       "salary": {
-        "year_1_low": 350000,
-        "year_1_mid": 660000,
-        "year_1_high": 1100000,
-        "year_3_low": 700000,
-        "year_3_mid": 1200000,
-        "year_3_high": 2200000,
-        "year_5_low": 1400000,
-        "year_5_mid": 2200000,
-        "year_5_high": 4500000,
-        "year_10_low": 2500000,
-        "year_10_mid": 5000000,
-        "year_10_high": 15000000,
-        "note": "Fresher Data Analyst: ₹3.5-6 LPA (Glassdoor 2026 avg: ₹6.6 LPA). Senior: ₹14-22 LPA. MNC senior: ₹25-35 LPA."
+        "note": "Analyst jobs start lower than data scientist jobs. Real projects matter more than certificates."
       },
       "break_even_note": "With free self-study: Investment = zero. First salary ₹3.5-6 LPA. Break-even = Day 1 of first job. With paid course ₹60,000: Recover in first 2-3 months of working.",
       "honest_reality": "India has a shortage of 11 lakh data professionals (NASSCOM 2025). Salaries growing 12-15% annually. BUT: entry-level market is competitive — a portfolio of 3-5 real projects on GitHub is worth more than any certification alone.",
@@ -864,7 +786,8 @@
         "BSc Statistics + Python — statistics background is a natural advantage",
         "BCA + SQL + Python — practical computing background, fast skill acquisition",
         "Any graduate + free Google Data Analytics Certificate (Coursera) — portfolio-driven entry"
-      ]
+      ],
+      "salary_explorer_id": 5
     },
     {
       "id": "digital_marketing",
@@ -907,19 +830,7 @@
         }
       ],
       "salary": {
-        "year_1_low": 200000,
-        "year_1_mid": 350000,
-        "year_1_high": 600000,
-        "year_3_low": 400000,
-        "year_3_mid": 700000,
-        "year_3_high": 1500000,
-        "year_5_low": 700000,
-        "year_5_mid": 1400000,
-        "year_5_high": 3000000,
-        "year_10_low": 1000000,
-        "year_10_mid": 2500000,
-        "year_10_high": 8000000,
-        "note": "Fresher: ₹2-6 LPA. Performance marketers 2-4 yrs: ₹5-18 LPA. Source: amquesteducation.com 2026"
+        "note": "Agency jobs start low. Freelance clients can add to this once you have results to show."
       },
       "break_even_note": "With free Google/Meta certifications: Investment = zero. Any income from first freelance client is pure ROI. With ₹60,000 paid course: Recover within 3-6 months of working.",
       "honest_reality": "The best digital marketers in India earn ₹25-40 LPA at senior level. BUT entry level is competitive and salaries start low (₹2-3 LPA at agencies). The real income accelerator is freelancing — 5 local clients at ₹10,000/month = ₹50,000/month from anywhere.",
@@ -963,7 +874,8 @@
         "Start with free Google Skillshop + Meta Blueprint certifications — zero cost entry",
         "Build Instagram/YouTube channel as live portfolio — shows results, not just knowledge",
         "Freelance 2–3 local clients first — real campaign data is better than any course certificate"
-      ]
+      ],
+      "salary_explorer_id": 12
     },
     {
       "id": "iti_electrician",
@@ -1007,18 +919,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 150000,
-        "year_1_mid": 250000,
-        "year_1_high": 400000,
-        "year_3_low": 300000,
-        "year_3_mid": 480000,
-        "year_3_high": 700000,
-        "year_5_low": 480000,
-        "year_5_mid": 650000,
-        "year_5_high": 1200000,
-        "year_10_low": 700000,
-        "year_10_mid": 1100000,
-        "year_10_high": 2500000,
         "note": "NTPC Korba ITI Electrician: ₹35,000-55,000/month total compensation at mid-career. Private contractor: ₹20,000-40,000/month."
       },
       "break_even_note": "Total investment: ₹10,000-1,25,000. First income from NTPC apprenticeship: ₹8,000-12,000/month stipend. Permanent NTPC employment: ₹25,000-40,000/month CTC. Break-even in 3-6 months of working. This is the highest ROI path in CG for non-exam students.",
@@ -1062,7 +962,8 @@
         "Class 10 pass → Government ITI (no competitive exam pressure) → NCVT certification → NTPC apprenticeship",
         "Class 10 → Polytechnic Diploma (3 years) → Junior Engineer designation → Higher salary band",
         "NTPC apprenticeship (1 year stipend ₹8,000–12,000/month) → Permanent employment consideration"
-      ]
+      ],
+      "salary_explorer_id": 20
     },
     {
       "id": "bsc_nursing",
@@ -1106,18 +1007,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 200000,
-        "year_1_mid": 350000,
-        "year_1_high": 600000,
-        "year_3_low": 350000,
-        "year_3_mid": 550000,
-        "year_3_high": 1000000,
-        "year_5_low": 500000,
-        "year_5_mid": 900000,
-        "year_5_high": 2500000,
-        "year_10_low": 700000,
-        "year_10_mid": 1400000,
-        "year_10_high": 5000000,
         "note": "Govt hospital nurse mid-career: ₹30,000-55,000/month. Private: ₹12,000-25,000/month start. International (UAE/UK/Canada): ₹1.5-5 LPA equivalent monthly."
       },
       "break_even_note": "Government BSc Nursing: total ₹3-4L investment. First government hospital job: ₹25,000-35,000/month. Break-even in under 1 year of working. Extraordinary ROI.",
@@ -1161,7 +1050,8 @@
         "Class 12 PCB → GNM Diploma (3 years, no NEET at some institutions) → Government hospital posting",
         "Class 12 PCB → ANM (2 years) → Rural health posting → Upgrade to GNM via bridge course",
         "BSc Nursing → International nursing registration (NMC UK, NCLEX USA, DHA UAE) → Global career"
-      ]
+      ],
+      "salary_explorer_id": 10
     },
     {
       "id": "cgpsc_state_services",
@@ -1252,18 +1142,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 700000,
-        "year_1_mid": 900000,
-        "year_1_high": 1200000,
-        "year_3_low": 900000,
-        "year_3_mid": 1200000,
-        "year_3_high": 1500000,
-        "year_5_low": 1200000,
-        "year_5_mid": 1600000,
-        "year_5_high": 2200000,
-        "year_10_low": 1800000,
-        "year_10_mid": 2500000,
-        "year_10_high": 4000000,
         "note": "Cash salary ₹7–10 LPA fresher. TRUE value: government housing (₹15,000–30,000/month equivalent), vehicle with driver, staff. Total compensation package ₹12–20 LPA equivalent. Source: CG Pay Commission 2026."
       },
       "break_even_note": "Self-study path: Total investment ₹15,000. First salary ₹58,000–75,000/month cash. Break-even in under 1 month of working — the highest ROI exam in Chhattisgarh. Even with Delhi coaching (₹3L total), break-even is under 3 months.",
@@ -1308,7 +1186,8 @@
         "Any graduation stream qualifies — BA, BCom, BSc, BTech all eligible",
         "CGVYAPAM subordinate posts (Patwari, Sub-Inspector) → departmental promotion to gazetted officer level",
         "SSC CGL or Banking exam first for income → continue CGPSC prep simultaneously"
-      ]
+      ],
+      "salary_explorer_id": 36
     },
     {
       "id": "ayush_doctor",
@@ -1372,18 +1251,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 400000,
-        "year_1_mid": 600000,
-        "year_1_high": 900000,
-        "year_3_low": 600000,
-        "year_3_mid": 900000,
-        "year_3_high": 1500000,
-        "year_5_low": 900000,
-        "year_5_mid": 1400000,
-        "year_5_high": 3000000,
-        "year_10_low": 1400000,
-        "year_10_mid": 2500000,
-        "year_10_high": 6000000,
         "note": "Govt AYUSH posting CG: ₹40,000–60,000/month with accommodation. Private clinic after 5 years: ₹80,000–2,00,000/month. Source: AYUSH Ministry 2025 + CG Health Department data."
       },
       "break_even_note": "Government BAMS in CG: Total investment ₹4.4L over 5.5 years. First government posting salary ₹40,000–60,000/month. Break-even in under 1 year of working. This is among the best ROI paths in healthcare — far superior to private MBBS at ₹50–100L cost.",
@@ -1428,7 +1295,8 @@
         "Class 12 PCB → NEET (target 400+) → Government BAMS CG — most direct path",
         "BAMS → MD Ayurveda (PG) → Specialist practice or research",
         "BAMS → CGPSC Medical Officer exam → Permanent government healthcare posting in CG"
-      ]
+      ],
+      "salary_explorer_id": 30
     },
     {
       "id": "civil_mechanical_engineer",
@@ -1514,18 +1382,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 200000,
-        "year_1_mid": 450000,
-        "year_1_high": 1000000,
-        "year_3_low": 400000,
-        "year_3_mid": 800000,
-        "year_3_high": 1600000,
-        "year_5_low": 800000,
-        "year_5_mid": 1400000,
-        "year_5_high": 3000000,
-        "year_10_low": 1500000,
-        "year_10_mid": 2800000,
-        "year_10_high": 6000000,
         "note": "Private company fresher: ₹2–4 LPA. GATE-selected PSU (NTPC/SECL/BHEL) fresher: ₹8–12 LPA with perks. The GATE path is 3–4x better starting salary in CG. Source: NTPC/SECL recruitment 2025."
       },
       "break_even_note": "Private college + GATE coaching: Total ₹10–12L. Private company job at ₹3 LPA: break-even ~4–5 years. GATE-selected PSU job at ₹9 LPA: break-even ~1.5 years. The single most important decision for a Civil/Mechanical engineer in CG is whether to target GATE seriously. It changes lifetime earnings by ₹2–4 crore.",
@@ -1570,7 +1426,8 @@
         "ITI Electrician/Fitter → Polytechnic Diploma → Lateral entry BTech (3 years, 1 year saved)",
         "Polytechnic Diploma (3 years, lower cost) → Junior Engineer role → BTech upgrade via AMIE",
         "BTech → SSC JE — government Junior Engineer posts, lower competition than GATE-PSU path"
-      ]
+      ],
+      "salary_explorer_id": 11
     },
     {
       "id": "teacher",
@@ -1648,18 +1505,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 250000,
-        "year_1_mid": 360000,
-        "year_1_high": 500000,
-        "year_3_low": 350000,
-        "year_3_mid": 480000,
-        "year_3_high": 650000,
-        "year_5_low": 480000,
-        "year_5_mid": 620000,
-        "year_5_high": 850000,
-        "year_10_low": 650000,
-        "year_10_mid": 900000,
-        "year_10_high": 1400000,
         "note": "CG govt school teacher after 7th Pay Commission + DA: ₹30,000–45,000/month in-hand fresher. Reaches ₹55,000–70,000/month at 10 years. Pension value adds significantly to lifetime income. Source: CG Education Department pay slabs 2026."
       },
       "break_even_note": "Government B.Ed path: Total investment under ₹1L including TET prep. First government school salary ₹30,000–40,000/month. Break-even in under 3 months of working. With pension and 7th Pay Commission increments, lifetime compensation is among the best for a career requiring only 3 years of post-school investment.",
@@ -1705,7 +1550,8 @@
         "Class 12 → 4-year integrated B.Ed → TET eligible at 21–22 years old",
         "D.El.Ed (Diploma in Elementary Education) → Primary school teacher (Class 1–8)",
         "Graduation + UGC NET → College lecturer (higher salary, more independence)"
-      ]
+      ],
+      "salary_explorer_id": 7
     },
     {
       "id": "pharmacist",
@@ -1784,18 +1630,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 180000,
-        "year_1_mid": 300000,
-        "year_1_high": 500000,
-        "year_3_low": 300000,
-        "year_3_mid": 500000,
-        "year_3_high": 900000,
-        "year_5_low": 480000,
-        "year_5_mid": 800000,
-        "year_5_high": 2000000,
-        "year_10_low": 700000,
-        "year_10_mid": 1500000,
-        "year_10_high": 5000000,
         "note": "Retail pharmacist/medical store employee: ₹15,000–25,000/month. Hospital pharmacy: ₹20,000–35,000/month. Own medical store after D.Pharm: ₹35,000–80,000/month profit (owner income). Pharma sales rep: ₹25,000–50,000/month + incentives. Source: PCI data + CG market 2026."
       },
       "break_even_note": "D.Pharm from government college: Total investment ₹60,000. First job salary ₹15,000–25,000/month. Break-even in 3–4 months. Own medical store path: initial inventory investment ₹2–5L, monthly profit ₹35,000–80,000 — break-even in under 1 year. Among the fastest ROI paths in the database.",
@@ -1841,7 +1675,8 @@
         "Class 12 → B.Pharm (4 years) → Pharma industry / hospital / Drug Inspector",
         "D.Pharm → B.Pharm via lateral entry (2 years upgrade) → Wider career options",
         "B.Pharm → GPAT → M.Pharm → Research or college teaching"
-      ]
+      ],
+      "salary_explorer_id": 15
     },
     {
       "id": "lawyer",
@@ -1941,18 +1776,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 150000,
-        "year_1_mid": 350000,
-        "year_1_high": 800000,
-        "year_3_low": 300000,
-        "year_3_mid": 700000,
-        "year_3_high": 2000000,
-        "year_5_low": 500000,
-        "year_5_mid": 1500000,
-        "year_5_high": 5000000,
-        "year_10_low": 1000000,
-        "year_10_mid": 4000000,
-        "year_10_high": 20000000,
         "note": "Law has the widest salary range of any career in this database. Litigation income: ₹10,000–40,000/month for first 3–5 years. HNLU graduate in corporate law at a Mumbai firm: ₹8–25 LPA from day one. Self-employed senior advocate in Raipur: ₹5–30 LPA. Source: Bar Council of India + AmbitionBox 2026."
       },
       "break_even_note": "State law college 3yr LLB: Total investment under ₹1.25L. First income ₹10,000–15,000/month in litigation — break-even in under 1 year. HNLU + corporate law: Total ₹7L investment, first salary ₹8–12 LPA — break-even in under 1 year. WARNING: General litigation in small cities takes 3–5 years to build income to ₹30,000+/month. Plan your finances for this reality.",
@@ -1998,7 +1821,8 @@
         "Any graduation → 3yr LLB at state college → litigation or in-house roles — lowest cost path",
         "LLB → LLM (specialisation in corporate law, IP, taxation) → ₹10–20 LPA in niche practice",
         "LLB + CS (Company Secretary) — extremely strong combination for corporate governance and board compliance roles"
-      ]
+      ],
+      "salary_explorer_id": 6
     },
     {
       "id": "bba_mba_management",
@@ -2099,19 +1923,7 @@
         }
       ],
       "salary": {
-        "year_1_low": 300000,
-        "year_1_mid": 500000,
-        "year_1_high": 2500000,
-        "year_3_low": 500000,
-        "year_3_mid": 900000,
-        "year_3_high": 5000000,
-        "year_5_low": 800000,
-        "year_5_mid": 1500000,
-        "year_5_high": 10000000,
-        "year_10_low": 1500000,
-        "year_10_mid": 3500000,
-        "year_10_high": 20000000,
-        "note": "Two completely different markets: BBA only/state MBA = ₹3–7 LPA fresher. IIM MBA = ₹20–30 LPA Day 1. The year_1_high reflects IIM placements — not the typical outcome. Mid figures represent the BBA + decent MBA path. Source: IIM placement reports + AmbitionBox 2026."
+        "note": "This is the range for BBA or an average MBA. An IIM degree can start at ₹20–30 lakh a year, but very few students get in. Do not plan a loan on that number."
       },
       "break_even_note": "BBA only (govt college): Total ₹3.6L, first salary ₹25,000–35,000/month — break-even under 1 year. BBA + state MBA: Total ₹10.4L, first salary ₹35,000–55,000/month — break-even 2–3 years. BBA + IIM MBA: Total ₹34L, first salary ₹1.5–2.5L/month — break-even under 2 years. The IIM path has extraordinary ROI IF you clear CAT at 99 percentile.",
       "honest_reality": "MBA college quality determines almost everything in this career. An IIM degree is a genuine life-changer — average placement ₹20–30 LPA, median ₹15 LPA. An MBA from an unknown college charging ₹5–10L may produce a ₹3.5 LPA job you could have got with BBA alone. The most important financial decision in this career: if you cannot get into a top-20 MBA college, seriously evaluate whether the MBA fee is justified versus working with your BBA and building experience.",
@@ -2156,7 +1968,8 @@
         "BBA → NTPC/SECL Management Trainee → IGNOU MBA distance while working",
         "Any graduation → PGDM at AICTE-approved institute (equivalent to MBA, 2yr)",
         "Work 2–3 years → CAT with work experience → Executive MBA (stronger profile, better outcome)"
-      ]
+      ],
+      "salary_explorer_id": 18
     },
     {
       "id": "agricultural_officer",
@@ -2230,18 +2043,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 480000,
-        "year_1_mid": 600000,
-        "year_1_high": 900000,
-        "year_3_low": 600000,
-        "year_3_mid": 800000,
-        "year_3_high": 1200000,
-        "year_5_low": 750000,
-        "year_5_mid": 1000000,
-        "year_5_high": 1600000,
-        "year_10_low": 1000000,
-        "year_10_mid": 1500000,
-        "year_10_high": 2500000,
         "note": "CGPSC Agriculture Officer: ₹40,000–60,000/month + allowances. IBPS AFO (Bank Agriculture Field Officer): ₹45,000–65,000/month. State agriculture department field postings often include accommodation. Source: CG Agriculture Department pay slabs + IBPS 2026."
       },
       "break_even_note": "Govt BSc Agriculture + CGPSC prep: Total investment ₹2.2L. First government salary ₹40,000–60,000/month. Break-even under 6 months. Among the strongest ROI ratios of any government career path — very low investment, very stable outcome.",
@@ -2287,7 +2088,8 @@
         "BSc Agriculture → MBA Agribusiness (MANAGE Hyderabad, XIMB, IRMA) → ₹8–15 LPA private sector",
         "BSc Agriculture → IBPS AFO → Bank Agriculture Field Officer (stable banking career)",
         "BSc Agriculture → NABARD Grade A exam → Development banking and rural finance"
-      ]
+      ],
+      "salary_explorer_id": 49
     },
     {
       "id": "company_secretary",
@@ -2376,18 +2178,6 @@
         }
       ],
       "salary": {
-        "year_1_low": 300000,
-        "year_1_mid": 600000,
-        "year_1_high": 1200000,
-        "year_3_low": 600000,
-        "year_3_mid": 1000000,
-        "year_3_high": 2000000,
-        "year_5_low": 900000,
-        "year_5_mid": 1600000,
-        "year_5_high": 4000000,
-        "year_10_low": 1500000,
-        "year_10_mid": 3500000,
-        "year_10_high": 10000000,
         "note": "Trainee stipend during 21 months: ₹5,000–15,000/month. Post-membership first role: ₹4–8 LPA in CG/Tier-2 companies, ₹8–15 LPA in listed companies. Senior CS at listed PSU (NTPC, SECL level): ₹15–30 LPA. Mumbai Big-4 compliance: ₹20–50 LPA. Source: ICSI salary survey 2026."
       },
       "break_even_note": "BCom + CS path: Total investment ₹1.75L. First post-qualification salary ₹4–6 LPA. Break-even under 4 months. Second-highest ROI ratio in the entire Commerce stream after CA — and with significantly lower exam difficulty than CA Finals. The 21-month training stipend (₹5,000–15,000/month) partially offsets the waiting period.",
@@ -2433,7 +2223,8 @@
         "BCom → CS simultaneously — content overlap reduces total study time",
         "LLB → CS — strongest combination for listed company board-level roles",
         "CA Foundation → CS Foundation exemption — CA and CS content overlaps significantly"
-      ]
+      ],
+      "salary_explorer_id": 43
     }
   ]
 }
