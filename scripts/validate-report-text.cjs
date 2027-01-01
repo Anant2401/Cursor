@@ -2,7 +2,10 @@
 const fs = require("fs"), path = require("path"), R = path.join(__dirname, ".."), bad = [], DEV = /[\u0900-\u097F]/;
 const I = require("../assets/pehchaan_inspire.js"), T = require("../assets/pehchaan_report_text.js");
 const read = (p) => fs.readFileSync(path.join(R, p), "utf8");
-I.lines.forEach((x, i) => { if (!x.en || !DEV.test(x.hi || "") || !x.src || !(x.t || []).length) bad.push("inspiring line " + i + " needs en, hi, src and t"); });
+const lib = JSON.parse(read("DB/pehchaan_quotes.json")), lives = JSON.parse(read("DB/pehchaan_life_stories.json")).items, ids = new Set(), ens = new Set();
+lib.items.forEach((x) => { if (!x.en || !DEV.test(x.hi || "") || !x.src || !(x.t || []).length) bad.push("quote " + x.id + " needs en, hi, src and t"); if (x.by && !lib.meta.by[x.by]) bad.push("unknown person in " + x.id); if (ids.has(x.id) || ens.has(x.en)) bad.push("quote twice: " + x.id); ids.add(x.id); ens.add(x.en); });
+lives.forEach((x) => { if (x.clues.length !== 6 || ![...x.clues, x.name, x.end].every((c) => c[0] && DEV.test(c[1])) || !x.src.length) bad.push("life story " + x.id + " needs 6 clues, both languages and src"); });
+if (JSON.stringify(I.lives.map((x) => x.clues)) !== JSON.stringify(lives.map((x) => x.clues))) bad.push("run node scripts/build-quotes.cjs");
 ["exam", "second", "start", "money", "girls"].forEach((t) => { if (I.lines.filter((x) => x.t.includes(t)).length < 4) bad.push("too few lines for " + t); });
 fs.readdirSync(path.join(R, "Tools")).filter((f) => f.endsWith(".html")).forEach((f) => { if (!read("Tools/" + f).includes("pehchaan_inspire.js")) bad.push(f + " has no inspiring line"); });
 const exam = JSON.parse(read("DB/pehchaan_exam_data.json"));
@@ -13,4 +16,4 @@ if (names.length < 20) bad.push("could not read the careers of the assessment");
 names.forEach((n) => { if (!T.careers[n]) bad.push("no Hindi name for career " + n); });
 const plan = read("Tools/pehchaan_my_plan.html"); Object.keys(T.plan.goals).forEach((g) => { if (!new RegExp("\\b" + g + ":").test(plan)) bad.push("goal " + g + " not in My Plan"); ["10", "12", "col", "grad"].forEach((s) => { if (!(T.plan.p[g] && T.plan.p[g][s] && T.plan.p[g][s].length === 2)) bad.push("no Hindi plan for " + g + " " + s); }); });
 if (bad.length) { console.error("validate-report-text: " + bad.join("\n  ")); process.exit(1); }
-console.log("validate-report-text: OK (" + I.lines.length + " inspiring lines, " + names.length + " assessment careers)");
+console.log("validate-report-text: OK (" + lib.items.length + " inspiring lines, " + lives.length + " life stories, " + names.length + " assessment careers)");
