@@ -1,0 +1,23 @@
+name: Weekly search check
+
+# Free. Opens every page in the sitemap and checks titles, descriptions, links and language pairs.
+on:
+  schedule:
+    - cron: "10 4 * * 3"   # Wednesdays 09:40 IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Check all pages
+        run: node scripts/validate-search.cjs --live --old 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"; exit ${PIPESTATUS[0]}
