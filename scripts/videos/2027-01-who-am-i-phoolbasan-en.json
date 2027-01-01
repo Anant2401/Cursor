@@ -1,0 +1,114 @@
+{
+ "source": [
+  "https://www.shethepeople.tv/news/chattisgarh-phoolbasan-yadav-kbc-12-karamveer",
+  "https://www.indiawaterportal.org/amp/story/drinking-water/where-mind-without-fear",
+  "https://www.jamnalalbajajawards.org/Media/pdf/JBA_2008_Bio_Phoolbasan_Yadav(3).pdf"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "ask",
+   "kicker": "True story, in our words",
+   "title": "Who am I?",
+   "text": "Six clues. She is from Chhattisgarh. Can you guess before the end?",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 4
+  },
+  {
+   "type": "clue",
+   "n": 1,
+   "icon": "cup",
+   "kicker": "Clue 1 of 6",
+   "text": "I was born in a small village in Chhattisgarh. My parents sold tea.",
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 4.5
+  },
+  {
+   "type": "clue",
+   "n": 2,
+   "icon": "book",
+   "kicker": "Clue 2 of 6",
+   "text": "I could study only up to Class 7.",
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 4.5
+  },
+  {
+   "type": "clue",
+   "n": 3,
+   "icon": "ring",
+   "kicker": "Clue 3 of 6",
+   "text": "I was married when I was ten years old.",
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 4.5
+  },
+  {
+   "type": "clue",
+   "n": 4,
+   "icon": "bowl",
+   "kicker": "Clue 4 of 6",
+   "text": "Later, there were days when I had to ask others for rice and salt for my four children.",
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 5.5
+  },
+  {
+   "type": "clue",
+   "n": 5,
+   "icon": "coin",
+   "kicker": "Clue 5 of 6",
+   "text": "In 2001 I started a group with eleven women of my village. Each of us saved two rupees a week.",
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 5.5
+  },
+  {
+   "type": "clue",
+   "n": 6,
+   "icon": "people",
+   "kicker": "Clue 6 of 6",
+   "text": "The work grew from village to village. More than two lakh women joined.",
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 5.5
+  },
+  {
+   "type": "count",
+   "n": 3,
+   "icon": "ask",
+   "kicker": "Who is she?",
+   "bg": "#26215c",
+   "sec": 1.2
+  },
+  {
+   "type": "count",
+   "n": 2,
+   "icon": "ask",
+   "kicker": "Who is she?",
+   "bg": "#26215c",
+   "sec": 1.2
+  },
+  {
+   "type": "count",
+   "n": 1,
+   "icon": "ask",
+   "kicker": "Who is she?",
+   "bg": "#26215c",
+   "sec": 1.2
+  },
+  {
+   "type": "hook",
+   "icon": "medal",
+   "kicker": "It was",
+   "title": "Phoolbasan Bai Yadav",
+   "text": "Rajnandgaon, Chhattisgarh. She received the Padma Shri in 2012. It began with two rupees a week.",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 7
+  },
+  {
+   "type": "end",
+   "icon": "path",
+   "kicker": "For you",
+   "title": "Start small",
+   "text": "What small thing can you start this week? Tell us in the comments.",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 5.5
+  }
+ ]
+}
