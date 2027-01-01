@@ -67,7 +67,9 @@ with sync_playwright() as p, tempfile.TemporaryDirectory() as d:
     if check: check.mkdir(parents=True, exist_ok=True)
     for n, s in enumerate(spec):
         pg.set_content(page(s)); pg.evaluate("document.fonts.ready.then(()=>1)")
-        box = pg.evaluate("(()=>{const w=document.querySelector('.w').getBoundingClientRect();return w.bottom})()")
+        # Long text: make it slightly smaller until it stays clear of the app buttons.
+        box = pg.evaluate("""()=>{const b=()=>document.querySelector('.w').getBoundingClientRect().bottom,h=document.querySelector('h1'),c=document.querySelectorAll('.c span');
+          for(let k=0;k<8&&b()>1560;k++){h.style.fontSize=(110-k*4)+'px';c.forEach(x=>x.style.fontSize=(56-k)+'px')}return b()}""")
         if box > 1560: sys.exit(f"Scene {n+1}: too much text, it goes under the app buttons. Shorten it.")
         if check: pg.screenshot(path=check / f"{n+1}.png"); continue
         out = d / f"{n}.mp4"; names.append(f"file '{out}'")
