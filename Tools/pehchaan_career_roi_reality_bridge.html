@@ -337,7 +337,6 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;heigh
       </div>
     </a>
   </div>
-  <button type="button" class="btn-print no-print" onclick="window.print()">Print or save as PDF →</button>
 
   <div class="tool-result-card" style="margin-bottom:14px;">
     <div class="tool-result-accent" aria-hidden="true"></div>
@@ -404,6 +403,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;heigh
     <div id="cg-content"></div>
   </div>
 
+  <div id="pr-report"></div>
   <button class="btn-reset" onclick="reset()">← Calculate for Another Career</button>
 
   <div class="card contact-help-card no-print">
@@ -427,6 +427,9 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;heigh
 
 </div><!-- /wrap -->
 
+<script src="../assets/pehchaan_inspire.js" data-inspire="money"></script>
+<script src="../assets/pehchaan_report_text.js"></script>
+<script src="../assets/pehchaan_report.js"></script>
 <script src="../assets/pehchaan_career_registry_prefill.js"></script>
 <script src="../assets/pehchaan_tool_links.js"></script>
 <script src="../assets/pehchaan_tool_recommendations.js"></script>
@@ -976,6 +979,21 @@ function calculate(){
     '<p class="cost-edit-hint no-print">Edit any amount above — total, timeline, payback text, and ROI below follow your numbers. Verify fee sheets before big decisions.</p>';
   document.getElementById('cost-breakdown').innerHTML = cbHtml;
 
+  PehchaanReport.mount(document.getElementById('pr-report'), { tag: 'money', build: function (lang) {
+    var X = PehchaanReportText.roi, hi = lang === 'hi', n = hi ? 1 : 0, R = function (v) { return '₹' + fmt(v); };
+    /* Amounts come from the boxes, so the report shows what the student typed. */
+    var amts = [].map.call(document.querySelectorAll('.cost-amt-input'), function (i) { return Math.max(0, parseFloat(i.value) || 0); }), sum = amts.reduce(function (a, v) { return a + v; }, 0);
+    var y = interpSalaryBands(s, parseInt((document.getElementById('salary-scenario-slider') || {}).value || 50, 10)), m = y.y1 > 0 ? Math.round(sum / (y.y1 / 12)) : 0;
+    var cost = rows.map(function (r, i) { var h = X.rows.filter(function (q) { return r.label.indexOf(q[0]) === 0; })[0]; return [hi && h ? h[2] : r.label, R(amts[i])]; }).filter(function (r) { return r[1] !== '₹0'; });
+    return { tool: hi ? 'करियर का खर्च और कमाई' : 'Career ROI', title: hi ? 'खर्च और कमाई' : 'cost and payback plan', file: 'Cost-and-Payback', sub: selPath.label + '  ·  ' + (X.city[selCity] ? X.city[selCity][n] : city.label),
+      head: hi ? X.careers[c.id] || c.label : c.label,
+      note: m ? (hi ? 'कुल खर्च करीब ' + R(sum) + '। यह शुरुआती वेतन के करीब ' + m + ' महीने के बराबर है।' : 'Total cost is about ' + R(sum) + '. That equals about ' + m + ' months of the starting salary.') : '',
+      parts: [{ h: hi ? 'खर्च' : 'What it costs', rows: cost.concat([[hi ? 'कुल' : 'Total', R(sum)]]) },
+        { h: hi ? 'कमाई का अंदाज़ा (सालाना)' : 'What people may earn (a year)', rows: [[hi ? 'पहला साल' : 'Year 1', R(y.y1)], [hi ? 'तीसरा साल' : 'Year 3', R(y.y3)], [hi ? 'पाँचवाँ साल' : 'Year 5', R(y.y5)]] },
+        { text: hi ? 'कमाई हमारा अनुमान है, वादा नहीं। शहर, कॉलेज और काम के हिसाब से बहुत फ़र्क हो सकता है।' : 'The earnings are our estimate, not a promise. They change a lot with city, college and work.', h: hi ? 'ध्यान दें' : 'Please note' }],
+      steps: X.s.map(function (q) { return q[n]; }) };
+  } });
+
   renderSalaryScenarioBlock(s);
   var salSl = document.getElementById('salary-scenario-slider');
   if (salSl) salSl.value = 50;
@@ -1232,7 +1250,6 @@ function fmtL(n){
 function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 </script>
 <script src="../assets/pehchaan_translate.js"></script>
-<script src="../assets/pehchaan_inspire.js" data-inspire="money"></script>
 <script src="../assets/pehchaan_whatsapp.js"></script>
 </body>
 </html>

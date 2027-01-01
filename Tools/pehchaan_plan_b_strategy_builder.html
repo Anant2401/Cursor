@@ -499,6 +499,7 @@ body::before{content:'Pehchaan Careers';position:fixed;top:50%;left:50%;transfor
   <div id="metro-corporate-block"></div>
   <div class="card tool-results-bundle" id="planb-results-tools-card" style="display:none"><div id="planb-next-tools" class="tool-journey-slot"></div></div>
 
+  <div id="pr-report"></div>
   <button class="btn-reset" onclick="resetTool()">← Back to Exam Selection</button>
 
   <div style="background:var(--teal-light);border-radius:14px;padding:16px;margin-bottom:14px;">
@@ -523,6 +524,9 @@ body::before{content:'Pehchaan Careers';position:fixed;top:50%;left:50%;transfor
 <div id="planb-toast" class="planb-toast hidden" role="status" aria-live="polite" aria-atomic="true"></div>
 
 </div>
+<script src="../assets/pehchaan_inspire.js" data-inspire="second"></script>
+<script src="../assets/pehchaan_report_text.js"></script>
+<script src="../assets/pehchaan_report.js"></script>
 <script src="../assets/pehchaan_journey.js"></script>
 <script src="../assets/db-adapters.js"></script>
 <script src="../assets/pehchaan_career_registry_prefill.js"></script>
@@ -1809,6 +1813,17 @@ function showPlanB(){
     if (bundle) bundle.style.display = nextHost.innerHTML.trim() ? '' : 'none';
   }
 
+  PehchaanReport.mount(document.getElementById('pr-report'), { tag: 'second', build: function (lang) {
+    var X = PehchaanReportText.planb, hi = lang === 'hi', n = hi ? 1 : 0, E = X.exams[m.id] || [m.exam_label, m.exam_label];
+    var jobs = (m.plan_b_jobs || []).slice(0, 5).map(function (j) { var p = /₹[\d.,]+\s*[–-]\s*[\d.,]+\s*(?:LPA|\/month)/.exec(j.salary_range || ''), q = /(\d+)\s*(?:[–-]\s*(\d+))?\s*(month|week|year)/i.exec(j.time_to_first_job || ''), u = q && { month: 'महीने', week: 'हफ़्ते', year: 'साल' }[q[3].toLowerCase()];
+      return [j.title, p ? p[0].replace(/\s*LPA/, hi ? ' लाख सालाना' : ' lakh a year').replace('/month', hi ? ' महीना' : ' a month') : '–', q ? q[1] + (q[2] ? '–' + q[2] : '') + ' ' + (hi ? u : q[3].toLowerCase() + 's') : '–']; });
+    return { tool: hi ? 'प्लान B' : 'Plan B', title: hi ? 'मेरा प्लान B' : 'Plan B', file: 'Plan-B', sub: (hi ? 'मुख्य तैयारी: ' : 'Main plan: ') + E[n],
+      head: hi ? 'आपकी तैयारी बेकार नहीं जाती' : 'Your preparation is not wasted', note: hi ? 'प्लान B हार नहीं है। यह दूसरा दरवाज़ा है, जो पढ़ाई के साथ खुला रहता है।' : 'Plan B is not giving up. It is a second door that stays open while you study.',
+      parts: [{ h: hi ? 'आपके पास पहले से क्या है' : 'What you already have', text: m.hidden_skills.map(function (k) { return hi ? X.skills[k.skill] || k.skill : k.skill; }).join('  ·  ') },
+        { h: hi ? 'काम, जो आप देख सकते हैं' : 'Work you can look at', table: [hi ? ['काम', 'शुरुआती कमाई (अनुमान)', 'पहली नौकरी में समय'] : ['Work', 'Pay at the start (estimate)', 'Time to first job'], jobs, [.48, .28, .24]] }],
+      steps: X.s.map(function (q) { return q[n]; }) };
+  } });
+
   ['screen-pivot', 'screen-college', 'screen-course', 'screen-results-college', 'screen-results-course'].forEach(function(sid){
     var el = document.getElementById(sid);
     if (el) el.classList.add('hidden');
@@ -1842,7 +1857,6 @@ function resetTool(){
 function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 </script>
 <script src="../assets/pehchaan_translate.js"></script>
-<script src="../assets/pehchaan_inspire.js" data-inspire="second"></script>
 <script src="../assets/pehchaan_whatsapp.js"></script>
 </body>
 </html>

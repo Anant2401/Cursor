@@ -256,6 +256,7 @@ a.btn-pe-primary{display:block;text-align:center;text-decoration:none;box-sizing
       <button type="button" id="btn-clear-filters" class="filter-btn">Clear</button>
     </div>
     <div id="results-list"></div>
+    <div id="pr-report"></div>
   </div>
 
   <div class="card contact-help-card" id="contact-help-card">
@@ -276,6 +277,9 @@ a.btn-pe-primary{display:block;text-align:center;text-decoration:none;box-sizing
   </div>
 </div>
 
+<script src="../assets/pehchaan_inspire.js" data-inspire="start"></script>
+<script src="../assets/pehchaan_report_text.js"></script>
+<script src="../assets/pehchaan_report.js"></script>
 <script src="../assets/pehchaan_exam_status.js"></script>
 <script src="../assets/pehchaan_journey.js"></script>
 <script src="../assets/db-adapters.js"></script>
@@ -295,6 +299,7 @@ var CURRENT_STREAM_SELECTED = '';
 var GENERIC_COURSE_PATTERNS = [/^course$/i, /^generic/i, /^general/i, /^other/i, /_generic$/i, /\bgeneric\b/i];
 var LAST_RENDER_REASON = '';
 var LAST_RENDER_PROGRAMS = [];
+var LAST_CARDS = [];
 
 function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 function byId(arr, id){ return (arr || []).find(function(x){ return x.id === id; }); }
@@ -520,6 +525,29 @@ function cardsFromPrograms(programs){
   return out;
 }
 
+function examLabel(v){
+    var id = String(v || '').toLowerCase();
+    var map = {
+      jee: 'JEE',
+      jee_main: 'JEE Main',
+      jeeadv26: 'JEE Advanced',
+      neet: 'NEET',
+      neet_ug: 'NEET UG',
+      neet26: 'NEET UG',
+      clat: 'CLAT',
+      clat_ug: 'CLAT UG',
+      clat26: 'CLAT UG',
+      neetbds: 'NEET UG',
+      cuet_ug: 'CUET UG',
+      cuet: 'CUET UG',
+      cg_pet: 'CG PET',
+      cg_pat: 'CG PAT',
+      nift: 'NIFT',
+      arch: 'NATA / Architecture entrance'
+    };
+    return map[id] || String(v || '').replace(/[_-]+/g, ' ').toUpperCase();
+  }
+
 function renderResults(reason, programs){
   var list = document.getElementById('results-list');
   LAST_RENDER_REASON = reason || '';
@@ -545,6 +573,7 @@ function renderResults(reason, programs){
       return true;
     });
   }
+  LAST_CARDS = cards;
   if (!cards.length) {
     list.innerHTML = '<div class="result"><div><strong>No colleges match the current filter combination.</strong></div><div class="meta">Try clearing one filter, change where you want to study, or use official counselling portals to widen your shortlist.</div></div>';
     return;
@@ -556,27 +585,6 @@ function renderResults(reason, programs){
   var html = '';
   function titleCaseId(v){
     return String(v || '').replace(/[_-]+/g, ' ').replace(/\b\w/g, function(ch){ return ch.toUpperCase(); });
-  }
-  function examLabel(v){
-    var id = String(v || '').toLowerCase();
-    var map = {
-      jee: 'JEE',
-      jee_main: 'JEE Main',
-      jeeadv26: 'JEE Advanced',
-      neet: 'NEET',
-      neet_ug: 'NEET UG',
-      neet26: 'NEET UG',
-      clat: 'CLAT',
-      clat_ug: 'CLAT UG',
-      clat26: 'CLAT UG',
-      cuet_ug: 'CUET UG',
-      cuet: 'CUET UG',
-      cg_pet: 'CG PET',
-      cg_pat: 'CG PAT',
-      nift: 'NIFT',
-      arch: 'NATA / Architecture entrance'
-    };
-    return map[id] || titleCaseId(v);
   }
   function pathwayLabel(v){
     var id = String(v || '').toLowerCase();
@@ -824,6 +832,13 @@ function runFinder(){
     else if (reason === 'neighbour') { chip.className = 'chip chip-neighbour'; chip.textContent = 'Neighbour-state preview'; }
     else { chip.className = 'chip chip-national'; chip.textContent = 'National-level fallback'; }
     renderResults(reason, rows);
+    PehchaanReport.mount(document.getElementById('pr-report'), { tag: 'start', build: function (lang) {
+      var X = PehchaanReportText.college, hi = lang === 'hi', n = hi ? 1 : 0, all = LAST_CARDS, list = all.slice(0, 12), where = lens === 'national_level' ? (hi ? 'पूरा भारत' : 'All India') : hi ? X.states[state] || sLabel : sLabel;
+      return { tool: hi ? 'कॉलेज खोज' : 'College Finder', title: hi ? 'कॉलेज सूची' : 'college list', file: 'Colleges', sub: (hi ? X.streams[stream] || stLabel : stLabel) + '  ·  ' + where + (reason === 'neighbour' ? (hi ? ' (पास के राज्यों से)' : ' (from nearby states)') : reason === 'national' && lens !== 'national_level' ? (hi ? ' (राष्ट्रीय सूची से)' : ' (from the national list)') : ''),
+        head: hi ? all.length + ' कॉलेज मिले' + (all.length > 12 ? ', पहले 12 यहाँ हैं' : '') : all.length + ' colleges found' + (all.length > 12 ? ', the first 12 are here' : ''), note: hi ? 'सूची A से Z के क्रम में है, रैंक में नहीं। फ़ीस खुद पूछकर लिखें।' : 'The list is in A to Z order, not a ranking. Ask for the fees and write them in.',
+        parts: [{ h: hi ? 'कॉलेज' : 'Colleges', table: [hi ? ['कॉलेज', 'दाखिला', 'फ़ीस (खुद लिखें)'] : ['College', 'Entrance', 'Fees (write here)'], list.map(function (r) { return [cleanCollegeName(r.college.name) + (r.college.city && r.college.name.indexOf(r.college.city) < 0 ? ', ' + r.college.city : ''), ((r.admissionRouteExams || []).length ? r.admissionRouteExams.map(examLabel) : r.exams || []).filter(function (x, i, q) { return q.indexOf(x) === i; }).slice(0, 3).join(', ') || (hi ? 'कॉलेज से पूछें' : 'Ask the college'), '']; }), [.5, .28, .22]] }, { h: hi ? 'कॉलेज से ये पूछें' : 'Ask every college', text: X.ask[n] }],
+        steps: X.s.map(function (q) { return q[n]; }) };
+    } });
     var nextCtx = { from: 'college_finder', stream: stream, state: state };
     var topCard = cardsFromPrograms(rows)[0] || null;
     if (topCard) {
@@ -943,7 +958,6 @@ Promise.all([
 });
 </script>
 <script src="../assets/pehchaan_translate.js"></script>
-<script src="../assets/pehchaan_inspire.js" data-inspire="start"></script>
 <script src="../assets/pehchaan_whatsapp.js"></script>
 </body>
 </html>

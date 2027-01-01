@@ -15,5 +15,10 @@ const ca = read("Tools/pehchaan_career_assessment.html"), at = ca.indexOf("var C
 if (names.length < 20) bad.push("could not read the careers of the assessment");
 names.forEach((n) => { if (!T.careers[n]) bad.push("no Hindi name for career " + n); });
 const plan = read("Tools/pehchaan_my_plan.html"); Object.keys(T.plan.goals).forEach((g) => { if (!new RegExp("\\b" + g + ":").test(plan)) bad.push("goal " + g + " not in My Plan"); ["10", "12", "col", "grad"].forEach((s) => { if (!(T.plan.p[g] && T.plan.p[g][s] && T.plan.p[g][s].length === 2)) bad.push("no Hindi plan for " + g + " " + s); }); });
+const has = (o, k, w) => { if (!o[k]) bad.push("no Hindi for " + w + " " + k); };
+JSON.parse(read("DB/pehchaan_career_roi_reality_bridge_data.json")).careers.forEach((c) => has(T.roi.careers, c.id, "ROI career"));
+JSON.parse(read("DB/pehchaan_plan_b_strategy_builder_data.json")).exams.forEach((e) => { has(T.planb.exams, e.id, "Plan B exam"); e.hidden_skills.forEach((k) => has(T.planb.skills, k.skill, "Plan B skill")); });
+JSON.parse(read("DB/pehchaan_scholarships.json")).schemes.forEach((s) => has(T.sch.amount, s.id, "scholarship"));
+const tx = JSON.parse(read("DB/pehchaan_college_registry.json")).taxonomies; tx.streams.forEach((s) => has(T.college.streams, s.id, "stream")); tx.states.forEach((s) => has(T.college.states, s.id, "state"));
 if (bad.length) { console.error("validate-report-text: " + bad.join("\n  ")); process.exit(1); }
 console.log("validate-report-text: OK (" + lib.items.length + " inspiring lines, " + lives.length + " life stories, " + names.length + " assessment careers)");
