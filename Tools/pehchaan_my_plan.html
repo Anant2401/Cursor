@@ -109,7 +109,7 @@ function dates(){
     else if (a !== null && a > t) w = "Form opens " + fmtD(d.apply_start);
     else if (z !== null) w = "Apply by " + fmtD(d.apply_end);
     else if (d.exam_start) w = "Exam " + fmtD(d.exam_start) + (d.confidence === "tentative" ? " (tentative)" : "");
-    else w = "Dates not announced";
+    else w = d.expect ? "Expected around " + new Date(S.iso(d.expect[0].date)).toLocaleDateString("en-IN", { month: "long", year: "numeric", timeZone: "UTC" }) + " (our estimate)" : "Dates not announced";
     return { n: d.name, w: w, u: d.url };
   });
 }
