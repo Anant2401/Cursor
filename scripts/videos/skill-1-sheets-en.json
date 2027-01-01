@@ -1,0 +1,137 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "cup",
+   "kicker": "7 Days, 1 Skill · 1",
+   "title": "₹20 a day on tea. How much in a year?",
+   "text": "Guess first",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 4
+  },
+  {
+   "type": "pick",
+   "kicker": "Your guess?",
+   "title": "In one year",
+   "items": [
+    "₹2,400",
+    "₹4,800",
+    "₹7,300"
+   ],
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 3.5
+  },
+  {
+   "type": "count",
+   "n": 3,
+   "kicker": "Think",
+   "icon": "ask",
+   "bg": "#26215c",
+   "sec": 1
+  },
+  {
+   "type": "count",
+   "n": 2,
+   "kicker": "Think",
+   "icon": "ask",
+   "bg": "#26215c",
+   "sec": 1
+  },
+  {
+   "type": "count",
+   "n": 1,
+   "kicker": "Think",
+   "icon": "ask",
+   "bg": "#26215c",
+   "sec": 1
+  },
+  {
+   "type": "pick",
+   "kicker": "20 × 365",
+   "title": "Small amounts add up",
+   "items": [
+    "₹2,400",
+    "₹4,800",
+    "₹7,300"
+   ],
+   "right": 2,
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 4.5
+  },
+  {
+   "type": "chat",
+   "kicker": "The sheet does this",
+   "title": "One line adds it all",
+   "msgs": [
+    [
+     "me",
+     "[[=SUM(D2:D11)]]"
+    ],
+    [
+     "sys",
+     "Adds boxes D2 to D11 in Google Sheets"
+    ]
+   ],
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 6
+  },
+  {
+   "type": "split",
+   "kicker": "Why learn this",
+   "title": "Typing data is not enough",
+   "cols": [
+    [
+     "Only types",
+     [
+      "Fills the boxes",
+      "This work may shrink"
+     ]
+    ],
+    [
+     "Understands",
+     [
+      "Finds the pattern",
+      "Explains it"
+     ]
+    ]
+   ],
+   "src": "Employers in India expect fewer data entry jobs by 2032. Source: World Economic Forum, December 2026",
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 7.5
+  },
+  {
+   "type": "steps",
+   "kicker": "Days 1 to 4",
+   "title": "20 minutes a day",
+   "items": [
+    "Make a sheet on your phone",
+    "Fill 10 rows",
+    "Find the total",
+    "Find the average and the biggest"
+   ],
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 7
+  },
+  {
+   "type": "steps",
+   "kicker": "Days 5 to 7",
+   "title": "Now show it",
+   "items": [
+    "Total for each type",
+    "Make a chart",
+    "Explain it to one person"
+   ],
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 6
+  },
+  {
+   "type": "end",
+   "icon": "bars",
+   "kicker": "Start today",
+   "title": "Your first sheet",
+   "text": "Practise free on our page, then print your proof sheet.",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 6
+  }
+ ]
+}
