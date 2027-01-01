@@ -542,6 +542,7 @@
 </div><!-- /container -->
 
 <script src="../assets/pehchaan_exam_status.js"></script>
+<script src="../assets/pehchaan_exam_dates.js"></script>
 <script src="../assets/pehchaan_journey.js"></script>
 <script src="../assets/db-adapters.js"></script>
 <script src="../assets/pehchaan_career_registry_prefill.js"></script>
@@ -748,7 +749,7 @@ function getDefaultGuidance() {
 }
 
 function applyHeroStatsFromData() {
-  var nEx = PehchaanExamDB.exams.length;
+  var nEx = PehchaanExamDB.exams.filter(function (e) { return e && e.examDate; }).length;
   var nCar = PehchaanExamDB.careers.length;
   var elE = document.getElementById('hero-stat-exams');
   var elC = document.getElementById('hero-stat-careers');
@@ -869,8 +870,13 @@ async function loadPehchaanExamData() {
           ' Open the tool at /Tools/pehchaan_exam_roadmap.html (capital T) and ensure DB/pehchaan_exam_data.json is deployed.'
       );
     }
+    var dates = null;
+    try { dates = await (await fetch('../DB/pehchaan_deadlines.json', { cache: 'no-store' })).json(); } catch (errDates) {}
+    PehchaanExamDates.apply(data.exams, dates);
+    if (dates && dates.meta && dates.meta.last_checked) data.last_updated_global = dates.meta.last_checked;
     (data.exams || []).forEach(function (ex) {
-      if (ex && ex.examDate) ex.status = PehchaanExamStatus.derive(ex);
+      if (ex && ex.date_awaited) ex.status = 'check';
+      else if (ex && ex.examDate) ex.status = PehchaanExamStatus.derive(ex);
     });
     assignParsedPayload(data);
     applyHeroStatsFromData();
@@ -1261,6 +1267,8 @@ function buildIntensityMeterHtml(score) {
 }
 
 function parseExamRoughDate(exam) {
+  if (exam.date_estimate || exam.date_awaited) return null;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(exam.exam_start || '')) return new Date(exam.exam_start + 'T00:00:00');
   var parts = [exam.examDate, exam.month];
   for (var p = 0; p < parts.length; p++) {
     var t = (parts[p] || '').trim();
@@ -1501,6 +1509,7 @@ function buildTimeline(exams) {
       html += '<div class="exam-meta-row"><span class="verified-badge' + (/months/.test(verifiedLabel) ? ' is-old' : '') + '">' + (/months/.test(verifiedLabel) ? '' : checkSvg) + escapeHtml(verifiedLabel) + '</span></div>';
     }
     html += '<div class="exam-date">📅 <strong>Exam:</strong> ' + escapeHtml(e.examDate) + ' &nbsp;·&nbsp; 📝 <strong>Registration:</strong> ' + escapeHtml(e.regDate) + '</div>';
+    if (e.date_note) html += '<div class="exam-date">ℹ️ ' + escapeHtml(e.date_note) + '</div>';
     if (e.resultDate) html += '<div class="exam-date">📊 <strong>Result:</strong> ' + escapeHtml(e.resultDate) + '</div>';
     html += '<div class="exam-desc">' + escapeHtml(e.desc) + '</div>';
     html += buildIntensityMeterHtml(intensity);
