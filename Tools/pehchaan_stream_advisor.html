@@ -304,6 +304,7 @@
 </style>
 <script src="../assets/pehchaan_journey.js"></script>
 <script src="../assets/pehchaan_tool_links.js"></script>
+<script src="../assets/pehchaan_career_chips.js"></script>
 <script src="../assets/pehchaan_tool_recommendations.js"></script>
 </head>
 <body class="pc-tool-ui">
@@ -727,6 +728,7 @@ function buildResults() {
     careerHtml += '<span class="tag' + (i<4 ? ' top' : '') + '">' + c + '</span>';
   });
   document.getElementById('career-tags').innerHTML = careerHtml;
+  PehchaanCareerChips.link(document.getElementById('career-tags'), '.tag', 'stream');
 
   /* Next steps */
   var stepsHtml = '';
