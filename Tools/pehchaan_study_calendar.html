@@ -89,7 +89,7 @@ var S = PehchaanExamStatus, DAY = S.DAY, WK = 7 * DAY;
 var T = {
 en: { tag:"Study Calendar Maker", h1:"Your study plan, with weekly milestones", lead:"Choose your exam and tick what you have already studied. The tool counts the time left and gives you a target for every week, with time to spare before the exam.", s1:"Minutes", s2:"Logins", s3:"Cost",
  q1:"1. Your exam", exam:"Which exam are you preparing for?", sel:"Select…", other:"Another exam or school test", gb:"CG Board", gc:"Chhattisgarh entrance exams", gn:"National entrance exams", gg:"Government and defence exams", gt:"Teaching exams",
- q2:"2. When will you take it?", left:function(n){return n+(n===1?" day left":" days left")}, est:"Estimate", estn:"The date is not announced. We used the same time as this year’s exam.", own:"I have a different date", ownn:"Type the date yourself", nod:"Date not announced yet", nodn:"Type the date you want to be ready by", fo:"Form open until {d}", fs:"Form opens {d}", fc:"Form closed. Choose this only if you have applied.", date:"Exam date",
+ q2:"2. When will you take it?", left:function(n){return n+(n===1?" day left":" days left")}, est:"Estimate", estn:"The date is not announced. We used the same time as this year’s exam.", este:"The date is not announced, so this is our estimate.", own:"I have a different date", ownn:"Type the date yourself", nod:"Date not announced yet", nodn:"Type the date you want to be ready by", fo:"Form open until {d}", fs:"Form opens {d}", fc:"Form closed. Choose this only if you have applied.", date:"Exam date",
  conf:{official:"Date from the official website",reported:"Date from the official notice, as reported",tentative:"Official calendar date, marked tentative"}, chk:"Check the official website", board:"Papers run until {z}. We plan for the first paper.",
  buf:"Finish everything this long before the exam", bw:function(n){return n+(n===1?" week before":" weeks before")},
  tl:["Exam","Days left","Finish by","Weeks to study"], short0:"The exam is very near, so there is no spare time in this plan. Do the high-marks topics first.", short1:"Time is short, so we kept {b} spare instead of {w}.",
@@ -111,7 +111,7 @@ en: { tag:"Study Calendar Maker", h1:"Your study plan, with weekly milestones", 
  mon:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], and:" and ", made:"Make yours free", page:"Page {p} of {n}" },
 hi: { tag:"स्टडी कैलेंडर मेकर", h1:"आपका स्टडी प्लान, हर हफ़्ते के लक्ष्य के साथ", lead:"अपनी परीक्षा चुनें और जो पढ़ चुके हैं उस पर निशान लगाएँ। टूल बचा हुआ समय गिनकर हर हफ़्ते का लक्ष्य देगा, और परीक्षा से पहले कुछ खाली समय भी रखेगा।", s1:"मिनट", s2:"लॉगिन", s3:"खर्च",
  q1:"1. आपकी परीक्षा", exam:"आप किस परीक्षा की तैयारी कर रहे हैं?", sel:"चुनें…", other:"कोई और परीक्षा या स्कूल टेस्ट", gb:"CG बोर्ड", gc:"छत्तीसगढ़ की प्रवेश परीक्षाएँ", gn:"राष्ट्रीय प्रवेश परीक्षाएँ", gg:"सरकारी और डिफ़ेंस परीक्षाएँ", gt:"टीचिंग की परीक्षाएँ",
- q2:"2. आप परीक्षा कब देंगे?", left:function(n){return n+" दिन बाकी"}, est:"अनुमान", estn:"तारीख घोषित नहीं हुई है। हमने इस साल की परीक्षा के समय से अनुमान लिया है।", own:"मेरी तारीख अलग है", ownn:"तारीख खुद लिखें", nod:"तारीख अभी घोषित नहीं हुई", nodn:"वह तारीख लिखें जब तक आप तैयार होना चाहते हैं", fo:"फ़ॉर्म {d} तक खुला है", fs:"फ़ॉर्म {d} से खुलेगा", fc:"फ़ॉर्म बंद हो चुका है। फ़ॉर्म भरा हो तभी इसे चुनें।", date:"परीक्षा की तारीख",
+ q2:"2. आप परीक्षा कब देंगे?", left:function(n){return n+" दिन बाकी"}, est:"अनुमान", estn:"तारीख घोषित नहीं हुई है। हमने इस साल की परीक्षा के समय से अनुमान लिया है।", este:"तारीख घोषित नहीं हुई है, यह हमारा अनुमान है।", own:"मेरी तारीख अलग है", ownn:"तारीख खुद लिखें", nod:"तारीख अभी घोषित नहीं हुई", nodn:"वह तारीख लिखें जब तक आप तैयार होना चाहते हैं", fo:"फ़ॉर्म {d} तक खुला है", fs:"फ़ॉर्म {d} से खुलेगा", fc:"फ़ॉर्म बंद हो चुका है। फ़ॉर्म भरा हो तभी इसे चुनें।", date:"परीक्षा की तारीख",
  conf:{official:"तारीख आधिकारिक वेबसाइट से",reported:"तारीख आधिकारिक सूचना से, जैसा छपा है",tentative:"आधिकारिक कैलेंडर की संभावित तारीख"}, chk:"आधिकारिक वेबसाइट देखें", board:"पेपर {z} तक चलेंगे। प्लान पहले पेपर के हिसाब से है।",
  buf:"परीक्षा से कितने पहले सब पूरा करना है", bw:function(n){return n+(n===1?" हफ़्ता पहले":" हफ़्ते पहले")},
  tl:["परीक्षा","दिन बाकी","इस दिन तक पूरा","पढ़ाई के हफ़्ते"], short0:"परीक्षा बहुत पास है, इसलिए इस प्लान में खाली समय नहीं है। पहले ज़्यादा नंबर वाले टॉपिक करें।", short1:"समय कम है, इसलिए {w} की जगह {b} खाली रखा है।",
@@ -157,11 +157,12 @@ function chances(){
   var x = fam(), now = S.todayIST(), out = [], nx = [], wait = false; if (!x) return out;
   x.attempts.forEach(function(id){
     var d = DL[id]; if (!d) return; var e = S.iso(d.exam_start);
-    if (e === null) { wait = true; return; }
+    if (e === null) { wait = true; (d.expect || []).forEach(function(z){ out.push({ id: id + ":" + z.id, d: d, e: S.iso(z.date), est: true, n: z[ST.lang], last: z["last_" + ST.lang] }); }); return; }
+
     if (e > now) out.push({ id: id, d: d, e: e, n: li() && d.name_hi || d.name });
     nx.push({ id: id + "+1", d: d, e: e + 364 * DAY, est: true, n: (li() && d.name_hi || d.name).replace(/20\d\d/, function(y){ return +y + 1; }) });
   });
-  nx = nx.filter(function(c){ return c.e > now; }); out = out.concat(nx);
+  out = out.filter(function(c){ return c.e > now; }); nx = nx.filter(function(c){ return c.e > now; }); out = out.concat(nx);
   return { c: out.sort(function(a, b){ return a.e - b.e; }), wait: wait };
 }
 function pick(){ var c = chances().c || []; return c.filter(function(x){ return x.id === ST.att; })[0]; }
@@ -184,15 +185,15 @@ function paint(){
 }
 function atts(){
   var L = t(), x = fam(), o = chances(), now = S.todayIST(), h = "";
-  el("step-when").hidden = el("step-hrs").hidden = !ST.exam; el("step-syl").hidden = !ST.exam;
+  el("step-when").hidden = !ST.exam; el("step-syl").hidden = !ST.exam;
   function card(id, top, mid, bot, cls){ return '<label class="att"><input type="radio" name="att" value="' + id + '"' + (ST.att === id ? " checked" : "") + '><span><b>' + top + '</b><em>' + mid + '</em>' + (bot ? '<small' + (cls ? ' class="' + cls + '"' : "") + '>' + bot + '</small>' : "") + '</span></label>'; }
   if (x) {
     h = o.c.map(function(c){
       var a = S.iso(c.d.apply_start), z = S.iso(c.d.apply_end), b = [], n = Math.round((c.e - now) / DAY), cls = "";
-      if (c.est) b.push(L.estn);
+      if (c.est) b.push(c.last ? L.este + " " + c.last : L.estn);
       else { if (z !== null && z < now) { b.push(L.fc); cls = "hot"; } else if (a !== null && a > now) b.push(f(L.fs, { d: dShort(a) })); else if (z !== null) b.push(f(L.fo, { d: dShort(z) })); b.push(L.conf[c.d.confidence]); if (c.d.id.indexOf("cgb") === 0) b.push(f(L.board, { z: dShort(S.iso(c.d.exam_end)) })); }
       return card(c.id, esc(c.n) + (c.est ? ' <i class="tagx">' + L.est + '</i>' : ""), dFull(c.e) + " · " + L.left(n), b.filter(Boolean).join(" · ").replace(/\. · /g, ". "), cls);
-    }).join("") + card("own", o.wait ? L.nod : L.own, o.wait ? L.nodn : L.ownn, "");
+    }).join("") + card("own", o.c.length ? L.own : L.nod, o.c.length ? L.ownn : L.nodn, "");
   }
   el("atts").innerHTML = h; el("own-date").hidden = !ownDate();
   el("att-link").innerHTML = x && x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + L.chk + '</a>' : "";
@@ -377,7 +378,7 @@ document.querySelectorAll(".lang button").forEach(function(b){ b.addEventListene
 function choose(k){
   ST.exam = k; ST.sub = {}; ST.date = ""; openK = ""; ST.mine.forEach(function(m){ ST.sub[m] = { on: false, lv: 2 }; });
   var x = fam(), now = S.todayIST(); if (x) x.on.forEach(function(s){ ST.sub[s[0]] = { on: true, lv: 2 }; });
-  var c = (chances().c || []), ok = c.filter(function(z){ var e = S.iso(z.d.apply_end); return !z.est && !(e !== null && e < now); })[0] || c.filter(function(z){ return !z.est; })[0];
+  var c = (chances().c || []), ok = c.filter(function(z){ var e = S.iso(z.d.apply_end); return !z.est && !(e !== null && e < now); })[0] || c.filter(function(z){ return !z.est; })[0] || c[0];
   ST.att = ok ? ok.id : x ? "own" : ""; ST.start = ""; ST.done = {}; save(); paint();
 }
 el("f-exam").addEventListener("change", function(){ choose(el("f-exam").value); });
