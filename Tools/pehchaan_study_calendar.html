@@ -16,13 +16,13 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pehchaan Careers">
 <meta property="og:title" content="Study Calendar Maker – Pehchaan Careers">
-<meta property="og:description" content="Free study calendar maker for CG Board, NEET, JEE, CG PET and other exams. Get a week-by-week plan for 1 month, 6 months or 1 year. Print it or share it on WhatsApp.">
+<meta property="og:description" content="Free study calendar maker for CG Board, NEET, JEE, CG PET and other exams. See the days left, tick the syllabus you have done, and get weekly milestones to print or share as a PDF on WhatsApp.">
 <meta property="og:url" content="https://pehchaancareers.in/Tools/pehchaan_study_calendar.html">
 <meta property="og:image" content="https://pehchaancareers.in/assets/pehchaan_og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Free study calendar maker for CG Board, NEET, JEE, CG PET and other exams. Get a week-by-week plan for 1 month, 6 months or 1 year. Print it or share it on WhatsApp.">
+<meta name="description" content="Free study calendar maker for CG Board, NEET, JEE, CG PET and other exams. See the days left, tick the syllabus you have done, and get weekly milestones to print or share as a PDF on WhatsApp.">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/pehchaan_tool_ui.css">
 <style>
@@ -55,14 +55,19 @@ body{font-family:'Poppins',sans-serif;background:radial-gradient(1200px 520px at
 .lang{display:flex;gap:8px}.lang button{font-family:inherit;font-size:13px;font-weight:600;padding:8px 16px;min-height:40px;border-radius:10px;border:1.5px solid var(--teal);background:#fff;color:var(--teal-dark);cursor:pointer}.lang button[aria-pressed=true]{background:var(--teal-dark);color:#fff}
 .step{border-top:1px solid var(--border);padding-top:18px;margin-top:18px}.step:first-child{border:0;padding:0;margin:0}.card .step h2{font-size:16px}
 .quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.quick button,.addb{font-family:inherit;font-size:13px;font-weight:600;min-height:40px;padding:8px 14px;border-radius:10px;border:1.5px solid var(--teal);background:#fff;color:var(--teal-dark);cursor:pointer}
-.sub{display:grid;grid-template-columns:minmax(0,1fr) 128px 84px;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--border)}.sub .chk{margin:0;font-size:14px}.sub select,.sub input[type=number]{padding:9px 8px;font-size:13px;min-height:40px}.sub.off select,.sub.off input[type=number]{visibility:hidden}.subh{font-size:12px;color:var(--gray);font-weight:600;padding:0 0 4px}
+[hidden]{display:none!important}
+.att{display:flex;gap:12px;align-items:flex-start;border:1.5px solid var(--border);border-radius:14px;padding:13px 14px;margin:0 0 8px;cursor:pointer;font-weight:400}.att:has(input:checked){border-color:var(--teal-dark);background:var(--teal-light)}.att input{width:20px;height:20px;padding:0;margin-top:2px;flex-shrink:0;accent-color:var(--teal-dark)}.att b{display:block;font-size:14.5px;color:var(--teal-dark);line-height:1.45}.att em{display:block;font-style:normal;font-size:14px;font-weight:600;color:var(--text);margin-top:2px}.att small{display:block;font-size:12.5px;line-height:1.6;color:#475569;margin-top:3px}.att small.hot{color:#8a2b12}.tagx{font-style:normal;font-size:12px;font-weight:600;color:#7A4A00;background:#FAEEDA;border-radius:8px;padding:2px 8px;margin-left:4px}#own-date{margin-top:12px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}.tiles div{background:var(--teal-light);border-radius:12px;padding:12px 10px}.tiles b{display:block;font-size:16px;line-height:1.35;color:var(--teal-dark)}.tiles span{font-size:12px;color:#475569}
+.subx{border-bottom:1px solid var(--border);padding:8px 0}.sub2{display:grid;grid-template-columns:minmax(0,1fr) 122px;gap:8px;align-items:center}.sub2 .chk{margin:0;font-size:14.5px}.sub2 select{padding:9px 8px;font-size:13px;min-height:40px}.subx.off select{visibility:hidden}.subx summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--teal-dark);padding:10px 0 10px 30px;min-height:40px}.subx details[open]{padding-bottom:12px}.tps{columns:2;column-gap:20px;margin-top:6px}.tps .chk{break-inside:avoid;align-items:flex-start;margin:0;padding:7px 0;line-height:1.5}
+.wkx{border-left:5px solid var(--c);padding:2px 0 4px 14px;margin:0 0 18px}.wkh{font-size:13.5px;color:var(--text)}.wkh b{font-size:14.5px;color:var(--teal-dark);margin-right:4px}.wkh small{display:block;font-size:12.5px;color:#475569;margin-top:2px}.now{color:#7A4A00;background:#FAEEDA;border-radius:8px;padding:2px 8px;font-size:12px;margin-left:8px}.mrow{display:flex;gap:10px}.md{flex:0 0 118px;font-weight:600;color:var(--teal-dark)}.pname{display:none}#p-msg:empty{display:none}
 .addr{display:flex;gap:8px;margin-top:12px}.addr input{flex:1;min-width:0}
 .ph{display:grid;grid-template-columns:5px minmax(0,1fr);gap:14px;padding:10px 0}.ph i{border-radius:9px;background:var(--c)}.ph b{display:block;font-size:14.5px;color:var(--teal-dark)}.ph span{font-size:13px;line-height:1.65;color:var(--text)}.ph small{font-size:12.5px;color:var(--gray)}
 .tt{width:100%;border-collapse:collapse;font-size:13.5px}.tt th,.tt td{text-align:left;vertical-align:top;padding:9px 8px 9px 0;border-bottom:1px solid var(--border);line-height:1.6}.tt th{font-weight:600;color:var(--teal-dark);width:92px}
 details.mo{border-bottom:1px solid var(--border)}details.mo summary{cursor:pointer;font-weight:600;font-size:14.5px;color:var(--teal-dark);padding:12px 0;min-height:44px}.wk label{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;margin:0;padding:10px 0 12px;font-weight:400;cursor:pointer}.wk input{width:22px;height:22px;padding:0;margin:0;accent-color:var(--teal)}.wk b{display:block;font-size:13.5px;color:var(--text);font-weight:600}.wk span{display:block;font-size:13px;line-height:1.65;color:var(--text)}.wk .now{display:inline;color:#7A4A00;background:#FAEEDA;border-radius:8px;padding:2px 8px;font-size:12px;margin-left:6px}.wk input:checked+div{opacity:.55}
 .warn{background:#FAEEDA;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.7;color:#5b3800;margin-top:12px}.tips{margin:0 0 0 1.1rem}.tips li{font-size:14px;line-height:1.7;margin-bottom:8px}
-@media(max-width:480px){.sub{grid-template-columns:minmax(0,1fr) 104px 66px}}
-@media print{details.mo{break-inside:auto}.wk label,.ph,.tt tr{break-inside:avoid}.warn{border:1px solid #999;background:#fff}.wk .now{display:none}.disclaimer{display:none}}
+@media(max-width:560px){.tiles{grid-template-columns:1fr 1fr}.tps{columns:1}}
+@page{size:A4;margin:12mm}
+@media print{details.mo{break-inside:auto}.wkx,.tick li,.tt tr{break-inside:avoid}.wrap{padding:0;max-width:none}.topbar{padding:0 0 10px}.card{overflow:visible!important}.tick li{margin:0!important;line-height:1.45!important}.tick label{padding:3px 0;font-size:12.5px;line-height:1.45}.tick input{width:16px;height:16px}.pb{margin-top:10px;padding-top:10px}.wkx{display:grid;grid-template-columns:170px 1fr;margin:0 0 8px;padding:0 0 0 10px}.wkh b{display:block}details.mo summary{padding:4px 0;min-height:0}.tt td,.tt th{padding:4px 8px 4px 0;font-size:12.5px}.pname{display:block;margin-bottom:16px!important}.tips,.tipsn{break-inside:avoid}.warn{border:1px solid #999;background:#fff}.wk .now{display:none}.disclaimer{display:none}}
 </style><script src="../assets/pehchaan_exam_status.js"></script><script src="../assets/pehchaan_journey.js"></script><script src="../assets/pehchaan_tool_links.js"></script><script src="../assets/pehchaan_tool_recommendations.js"></script>
 </head>
 <body class="pc-tool-ui">
@@ -70,63 +75,66 @@ details.mo{border-bottom:1px solid var(--border)}details.mo summary{cursor:point
 <div class="no-print lang" role="group" aria-label="Language" style="margin-bottom:14px"><button type="button" data-l="en" lang="en">English</button><button type="button" data-l="hi" lang="hi">हिंदी</button></div>
 <div class="hero-card"><div class="hero-tag" data-t="tag"></div><h1 data-t="h1"></h1><p data-t="lead"></p><div class="hero-stats"><div class="hero-stat"><div class="v">~2</div><div class="l" data-t="s1"></div></div><div class="hero-stat"><div class="v">0</div><div class="l" data-t="s2"></div></div><div class="hero-stat"><div class="v">₹0</div><div class="l" data-t="s3"></div></div></div></div>
 <div class="card" id="form-card">
-<div class="step"><h2 data-t="q1"></h2><label for="f-exam" data-t="exam"></label><select id="f-exam"></select><p id="exam-note" class="inote"></p></div>
-<div class="step"><h2 data-t="q2"></h2><label for="f-date" data-t="date"></label><input id="f-date" type="date"><p class="inote" data-t="or"></p><div class="quick"><button type="button" data-d="30" data-t="d30"></button><button type="button" data-d="90" data-t="d90"></button><button type="button" data-d="182" data-t="d182"></button><button type="button" data-d="365" data-t="d365"></button></div></div>
+<div class="step"><h2 data-t="q1"></h2><label for="f-exam" data-t="exam"></label><select id="f-exam"></select></div>
+<div class="step" id="step-when" hidden><h2 data-t="q2"></h2><div id="atts" role="radiogroup"></div><div id="own-date" hidden><label for="f-date" data-t="date"></label><input id="f-date" type="date"></div><p class="inote" id="att-link"></p><div style="margin-top:14px"><label for="f-buf" data-t="buf"></label><select id="f-buf"></select></div><div id="time"></div></div>
 <div class="step"><h2 data-t="q3"></h2><p class="inote" data-t="hnote"></p><div class="filters" style="margin-top:10px"><div><label for="f-hw" data-t="hw"></label><select id="f-hw"></select></div><div><label for="f-hs" data-t="hs"></label><select id="f-hs"></select></div></div></div>
-<div class="step"><h2 data-t="q4"></h2><p class="inote" data-t="snote"></p><div id="subs" style="margin-top:12px"></div><div class="addr"><input id="f-new" type="text" maxlength="30"><button type="button" class="addb" id="b-add" data-t="add"></button></div></div>
+<div class="step" id="step-syl" hidden><h2 data-t="q4"></h2><p class="inote" data-t="snote"></p><p class="inote" id="syl-note"></p><div id="subs" style="margin-top:12px"></div><div class="addr"><input id="f-new" type="text" maxlength="30"><button type="button" class="addb" id="b-add" data-t="add"></button></div></div>
 </div>
 <div id="plan" aria-live="polite"></div>
 <div class="card no-print"><h2 data-t="moreh"></h2><div class="acts"><a href="pehchaan_deadline_calendar.html" data-t="m1"></a><a href="pehchaan_my_plan.html" data-t="m2"></a><a id="m-help" href="../guides/confused-after-10th-12th.html" data-t="m3"></a></div></div>
 <div class="card contact-help-card"><div class="card-title">Still have questions?</div><p class="meta contact-help-meta">Did not find what you were looking for? Go to the Contact Us card on the home page and send your query.</p><a class="btn-pe-primary contact-help-cta" href="../index.html#contact">Still have questions? Reach out to us</a></div><div class="disclaimer"><h4>Important — please read</h4><p><span data-t="disc"></span></p></div><footer class="brand-footer"><p class="brand-tagline">Aapki pehchaan, aapki raah.</p><p>This tool is brought to you by <strong>Pehchaan Careers</strong><br>hello.pehchaan@gmail.com &nbsp;·&nbsp; buddy@pehchaancareers.in &nbsp;·&nbsp; pehchaancareers.in</p><p class="brand-consultation" style="font-size:12px;color:#64748B;line-height:1.75;margin-top:12px;max-width:42rem;margin-left:auto;margin-right:auto;">This information is for discussion purposes only. Final decisions must be taken independently after consulting parents, guardians, teachers, and professional career counselors.</p></footer></div>
 <script>
-/* Study Calendar Maker. All text is in T (English and Hindi). Exam dates come from DB/pehchaan_deadlines.json. */
-var S = PehchaanExamStatus, DAY = S.DAY;
+/* Study Calendar Maker. All text is in T (English and Hindi). Dates: DB/pehchaan_deadlines.json. Exams, subjects and topics: DB/pehchaan_syllabus.json. */
+var S = PehchaanExamStatus, DAY = S.DAY, WK = 7 * DAY;
 var T = {
-en: { tag:"Study Calendar Maker", h1:"Your study calendar, week by week", lead:"Choose your exam, the time you have and your subjects. Get a plan you can really follow, then print it or send it on WhatsApp.", s1:"Minutes", s2:"Logins", s3:"Cost",
+en: { tag:"Study Calendar Maker", h1:"Your study plan, with weekly milestones", lead:"Choose your exam and tick what you have already studied. The tool counts the time left and gives you a target for every week, with time to spare before the exam.", s1:"Minutes", s2:"Logins", s3:"Cost",
  q1:"1. Your exam", exam:"Which exam are you preparing for?", sel:"Select…", other:"Another exam or school test", gb:"CG Board", gc:"Chhattisgarh entrance exams", gn:"National entrance exams", gg:"Government and defence exams", gt:"Teaching exams",
- q2:"2. How much time you have", date:"Exam date", or:"Do not know the date? Choose how long you want to study:", d30:"1 month", d90:"3 months", d182:"6 months", d365:"1 year",
+ q2:"2. When will you take it?", left:function(n){return n+(n===1?" day left":" days left")}, est:"Estimate", estn:"The date is not announced. We used the same time as this year’s exam.", own:"I have a different date", ownn:"Type the date yourself", nod:"Date not announced yet", nodn:"Type the date you want to be ready by", fo:"Form open until {d}", fs:"Form opens {d}", fc:"Form closed. Choose this only if you have applied.", date:"Exam date",
+ conf:{official:"Date from the official website",reported:"Date from the official notice, as reported",tentative:"Official calendar date, marked tentative"}, chk:"Check the official website", board:"Papers run until {z}. We plan for the first paper.",
+ buf:"Finish everything this long before the exam", bw:function(n){return n+(n===1?" week before":" weeks before")},
+ tl:["Exam","Days left","Finish by","Weeks to study"], short0:"The exam is very near, so there is no spare time in this plan. Do the high-marks topics first.", short1:"Time is short, so we kept {b} spare instead of {w}.",
  q3:"3. Your study hours", hnote:"Count only self-study, not school or coaching. Choose what you can do even on a tiring day.", hw:"Monday to Saturday", hs:"Sunday or holiday", hr:function(n){return n+(n===1?" hour":" hours")},
- q4:"4. Your subjects", snote:"Tick your subjects and match them with your official syllabus. Chapters left is optional, but it gives you a weekly target.", lv:["Weak","Okay","Strong"], lvl:"How are you in this subject?", chl:"Chapters left", add:"Add", addp:"Add a subject",
- fill:"Your calendar will appear here when you choose an exam, a date and at least one subject.", past:"This date is today or has passed. Choose a later date.", far:"Please choose a date within the next 2 years.",
- conf:{official:"Date read on the official website.",reported:"Date from the official notice, as reported by news or exam sites.",tentative:"The authority calls this date tentative.",awaited:"The exam date is not announced yet. Choose a length of time below, and change it when the date comes."}, chk:"Official website", board:"Papers run until {z}. Your calendar ends on the day of the first paper. Check the new timetable with your school.", ownd:"Type your exam date below, or choose a length of time.",
- title:"{e}: study calendar", sub:"{a} to {b} · {w} · about {h} of self-study", wks:function(n){return n+(n===1?" week":" weeks")}, prog:"{d} of {w} weeks done",
- phh:"Your plan in {n} parts", ph1:"One plan for the time left", ph:{learn:["Finish the syllabus","Start with chapters that carry more marks. After each chapter, close the book and answer 5 questions in writing."],prac:["Practise papers","Solve old papers with a clock. Write every mistake in one notebook."],rev:["Revise only","Read your mistakes notebook daily. Do not start a new book now."]},
- tth:"Your weekly timetable", ttn:"Study for 50 minutes, then take a 10-minute break. Use the last 15 minutes of each day to write what you remember from yesterday, without the book.", days:["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
- sun:{learn:"Test from this week’s chapters: 1 hour",prac:"One full paper with a clock",rev:"One full paper with a clock"}, sunr:"Then {s}: {h}", sunm:"Then correct it and write your mistakes", rest:"Keep the rest of the day free.",
- wh:"Week by week", whn:"Tick a week when you finish it. Your ticks stay saved on this phone.", wk:"Week {n}", now:"This week", focus:"Give extra time to {s}.", tgt:"Target: {s}.", ch:function(n){return n+(n===1?" chapter":" chapters")}, catchup:"Catch-up week. No new chapters. Finish what is left and revise.", last:"Last days: light revision, full sleep. Keep your admit card and pens ready.", prw:"Solve papers. Main subjects: {s}.", rvw:"Revise. Main subjects: {s}.", and:" and ",
- chw:"You have about {h} hours for each chapter until {d}.", chl2:"That is tight. Do the high-marks chapters first, and ask your teacher which ones can wait.", sleep:"These are long study days. Do not cut your sleep: 8 to 10 hours a day is advised for ages 13 to 18.",
- tipsh:"Three habits that help", tips:["<b>Test yourself.</b> Reading again and again feels easy, but writing answers without the book helps you remember more.","<b>Come back to a topic.</b> Revise it after 2 days, then after a week, instead of doing it all in one day.","<b>Missed a day?</b> Do not try to study double the next day. Continue from today. The catch-up time is there for this."],
+ q4:"4. Your syllabus", snote:"Tick your subjects. Open each one and tick the topics you have already finished.", lv:["Weak","Okay","Strong"], lvl:"How are you in this subject?", dn:"{d} of {n} done", all:"Tick all", none:"Untick all", addt:"Add a topic", add:"Add", addp:"Add a subject", nol:"We do not have a topic list for this subject. Add your topics, or write how many chapters are left.", chl:"Chapters left", open:"Topics", src:"We grouped the syllabus into main topics. Match them with your book and the official syllabus.",
+ fill:"Your plan will appear here when you choose an exam, a date and at least one subject.", past:"This date is today or has passed. Choose a later date.", far:"Please choose a date within the next 2 years.",
+ title:"{e}: study plan", sub:"{a} to {b} · about {h} of self-study", name:"Name", wks:function(n){return n+(n===1?" week":" weeks")}, prog:"{d} of {w} weekly milestones done",
+ mh:"Main milestones", m50:"Half of the remaining syllabus done", m100:"Full syllabus done", mp:"Practice papers done", mr:"Revision done. You are ready.", mx:"Exam day", by:"by",
+ wh:"Weekly milestones", whn:"Tick each one when you finish it. Ticks stay saved on this phone.", wk:"Week {n}", now:"This week", ph:{learn:"Finish the syllabus",prac:"Practise papers",rev:"Revise",buf:"Spare time before the exam"},
+ part:"part {i} of {n}", study:"Study {s}", go:"{s}: work on {n}", test:"Take a 1-hour test on this week’s topics", cu1:"Finish anything left from the last 3 weeks", cu2:"Revise what you studied. No new topics.", pp:function(n){return n>1?"Solve "+n+" full papers with a clock":"Solve 1 full paper with a clock"}, pc:"Correct it and write your mistakes in one notebook", pf:"Give extra time to {s}", rv:"Revise {s}", rn:"Read your mistakes notebook", lf:"Finish what is left, high-marks topics first", b1:"Finish anything you missed", b2:"Light revision of {s}", b3:"Solve 1 paper at the same time of day as the exam", b4:"Keep your admit card, ID and pens ready. Check how to reach the centre.", b5:"Sleep well. No new topics.",
+ up:"I fell behind. Update my plan", upn:"Your ticked topics will count as done, and the rest will be spread over the time left from today.", upd:"Plan updated from today.",
+ tth:"Weekly timetable", ttn:"Study for 50 minutes, then take a 10-minute break. Use the last 15 minutes of each day to write what you remember from yesterday, without the book.", days:["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+ sun:{learn:"Test on this week’s topics: 1 hour",prac:"One full paper with a clock",rev:"One full paper with a clock",buf:"One paper at exam time"}, sunr:"Then {s}: {h}", sunm:"Then correct it and write your mistakes", rest:"Keep the rest of the day free.",
+ chw:"You have about {h} hours for each topic that is left.", chl2:"That is tight. Do the high-marks topics first, and ask your teacher which ones can wait.", alld:"You have ticked the full syllabus, so this plan is only papers and revision.", sleep:"These are long study days. Do not cut your sleep: 8 to 10 hours a day is advised for ages 13 to 18.",
+ tipsh:"Three habits that help", tips:["<b>Test yourself.</b> Reading again and again feels easy, but writing answers without the book helps you remember more.","<b>Come back to a topic.</b> Revise it after 2 days, then after a week, instead of doing it all in one day.","<b>Missed a week?</b> Do not try to study double. Tap “Update my plan” and continue from today."],
  tipsn:"The first two habits come from a 2013 review of 10 study methods by John Dunlosky and colleagues. The split of weeks and hours is our suggestion, so change it to suit you.",
- wa:"Send on WhatsApp", pr:"Print or save PDF", re:"Start again from today", cl:"Clear everything", clq:"Clear your calendar and all ticks?",
- moreh:"More help", m1:"All form and exam dates →", m2:"Make my career plan →", m3:"Feeling tense? Start here →", disc:"This calendar is a guide, not a promise of marks. Exam dates can change, so check the official website. Ask your teacher to look at your plan once.",
- mon:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], made:"Make yours free" },
-hi: { tag:"स्टडी कैलेंडर मेकर", h1:"आपका स्टडी कैलेंडर, हर हफ़्ते का प्लान", lead:"अपनी परीक्षा, समय और विषय चुनें। ऐसा प्लान पाएँ जिसे आप सच में निभा सकें। फिर प्रिंट करें या व्हाट्सऐप पर भेजें।", s1:"मिनट", s2:"लॉगिन", s3:"खर्च",
+ pdf:"Share as PDF", pdfw:"Making your PDF…", pdfd:"PDF saved on your device. You can attach it in WhatsApp.", pdfe:"The PDF could not be made on this browser. Please use Print.", pr:"Print", wa:"Send as message", cl:"Clear everything", clq:"Clear your plan and all ticks?",
+ moreh:"More help", m1:"All form and exam dates →", m2:"Make my career plan →", m3:"Feeling tense? Start here →", disc:"This plan is a guide, not a promise of marks. Exam dates and syllabus can change, so check the official website. Ask your teacher to look at your plan once.",
+ mon:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], and:" and ", made:"Make yours free", page:"Page {p} of {n}" },
+hi: { tag:"स्टडी कैलेंडर मेकर", h1:"आपका स्टडी प्लान, हर हफ़्ते के लक्ष्य के साथ", lead:"अपनी परीक्षा चुनें और जो पढ़ चुके हैं उस पर निशान लगाएँ। टूल बचा हुआ समय गिनकर हर हफ़्ते का लक्ष्य देगा, और परीक्षा से पहले कुछ खाली समय भी रखेगा।", s1:"मिनट", s2:"लॉगिन", s3:"खर्च",
  q1:"1. आपकी परीक्षा", exam:"आप किस परीक्षा की तैयारी कर रहे हैं?", sel:"चुनें…", other:"कोई और परीक्षा या स्कूल टेस्ट", gb:"CG बोर्ड", gc:"छत्तीसगढ़ की प्रवेश परीक्षाएँ", gn:"राष्ट्रीय प्रवेश परीक्षाएँ", gg:"सरकारी और डिफ़ेंस परीक्षाएँ", gt:"टीचिंग की परीक्षाएँ",
- q2:"2. आपके पास कितना समय है", date:"परीक्षा की तारीख", or:"तारीख नहीं पता? चुनें कि कितने समय पढ़ना है:", d30:"1 महीना", d90:"3 महीने", d182:"6 महीने", d365:"1 साल",
+ q2:"2. आप परीक्षा कब देंगे?", left:function(n){return n+" दिन बाकी"}, est:"अनुमान", estn:"तारीख घोषित नहीं हुई है। हमने इस साल की परीक्षा के समय से अनुमान लिया है।", own:"मेरी तारीख अलग है", ownn:"तारीख खुद लिखें", nod:"तारीख अभी घोषित नहीं हुई", nodn:"वह तारीख लिखें जब तक आप तैयार होना चाहते हैं", fo:"फ़ॉर्म {d} तक खुला है", fs:"फ़ॉर्म {d} से खुलेगा", fc:"फ़ॉर्म बंद हो चुका है। फ़ॉर्म भरा हो तभी इसे चुनें।", date:"परीक्षा की तारीख",
+ conf:{official:"तारीख आधिकारिक वेबसाइट से",reported:"तारीख आधिकारिक सूचना से, जैसा छपा है",tentative:"आधिकारिक कैलेंडर की संभावित तारीख"}, chk:"आधिकारिक वेबसाइट देखें", board:"पेपर {z} तक चलेंगे। प्लान पहले पेपर के हिसाब से है।",
+ buf:"परीक्षा से कितने पहले सब पूरा करना है", bw:function(n){return n+(n===1?" हफ़्ता पहले":" हफ़्ते पहले")},
+ tl:["परीक्षा","दिन बाकी","इस दिन तक पूरा","पढ़ाई के हफ़्ते"], short0:"परीक्षा बहुत पास है, इसलिए इस प्लान में खाली समय नहीं है। पहले ज़्यादा नंबर वाले टॉपिक करें।", short1:"समय कम है, इसलिए {w} की जगह {b} खाली रखा है।",
  q3:"3. पढ़ाई के घंटे", hnote:"सिर्फ़ खुद की पढ़ाई गिनें, स्कूल या कोचिंग नहीं। उतना ही चुनें जितना थकान वाले दिन भी हो सके।", hw:"सोमवार से शनिवार", hs:"रविवार या छुट्टी", hr:function(n){return n+(n===1?" घंटा":" घंटे")},
- q4:"4. आपके विषय", snote:"अपने विषय चुनें और उन्हें आधिकारिक सिलेबस से मिला लें। बचे हुए अध्याय लिखना ज़रूरी नहीं है, पर इससे हर हफ़्ते का लक्ष्य मिलेगा।", lv:["कमज़ोर","ठीक","मज़बूत"], lvl:"इस विषय में आप कैसे हैं?", chl:"बचे अध्याय", add:"जोड़ें", addp:"विषय जोड़ें",
- fill:"परीक्षा, तारीख और कम से कम एक विषय चुनते ही आपका कैलेंडर यहाँ दिखेगा।", past:"यह तारीख आज की है या निकल चुकी है। आगे की तारीख चुनें।", far:"अगले 2 साल के अंदर की तारीख चुनें।",
- conf:{official:"तारीख आधिकारिक वेबसाइट पर देखी गई है।",reported:"तारीख आधिकारिक सूचना से है, जैसा समाचार या परीक्षा वेबसाइटों ने छापा है।",tentative:"यह संभावित तारीख है। यह बदल सकती है।",awaited:"परीक्षा की तारीख अभी घोषित नहीं हुई है। नीचे समय चुनें, और तारीख आने पर बदल दें।"}, chk:"आधिकारिक वेबसाइट", board:"पेपर {z} तक चलेंगे। आपका कैलेंडर पहले पेपर के दिन तक बनेगा। नया टाइम टेबल अपने स्कूल से मिला लें।", ownd:"नीचे परीक्षा की तारीख लिखें, या समय चुनें।",
- title:"{e}: स्टडी कैलेंडर", sub:"{a} से {b} · {w} · खुद की पढ़ाई करीब {h}", wks:function(n){return n+(n===1?" हफ़्ता":" हफ़्ते")}, prog:"{w} में से {d} हफ़्ते पूरे",
- phh:"आपका प्लान {n} हिस्सों में", ph1:"बचे हुए समय का प्लान", ph:{learn:["कोर्स पूरा करें","ज़्यादा नंबर वाले अध्यायों से शुरू करें। हर अध्याय के बाद किताब बंद करके 5 सवालों के जवाब लिखें।"],prac:["पेपर हल करें","पुराने पेपर घड़ी देखकर हल करें। हर गलती एक कॉपी में लिखें।"],rev:["सिर्फ़ दोहराएँ","गलतियों वाली कॉपी रोज़ देखें। अब कोई नई किताब शुरू न करें।"]},
+ q4:"4. आपका सिलेबस", snote:"अपने विषय चुनें। हर विषय खोलें और जो टॉपिक पूरे हो चुके हैं उन पर निशान लगाएँ।", lv:["कमज़ोर","ठीक","मज़बूत"], lvl:"इस विषय में आप कैसे हैं?", dn:"{n} में से {d} पूरे", all:"सब चुनें", none:"सब हटाएँ", addt:"टॉपिक जोड़ें", add:"जोड़ें", addp:"विषय जोड़ें", nol:"इस विषय की टॉपिक सूची हमारे पास नहीं है। अपने टॉपिक जोड़ें, या लिखें कि कितने अध्याय बचे हैं।", chl:"बचे अध्याय", open:"टॉपिक", src:"हमने सिलेबस को मुख्य टॉपिक में बाँटा है। इन्हें अपनी किताब और आधिकारिक सिलेबस से मिला लें।",
+ fill:"परीक्षा, तारीख और कम से कम एक विषय चुनते ही आपका प्लान यहाँ दिखेगा।", past:"यह तारीख आज की है या निकल चुकी है। आगे की तारीख चुनें।", far:"अगले 2 साल के अंदर की तारीख चुनें।",
+ title:"{e}: स्टडी प्लान", sub:"{a} से {b} · खुद की पढ़ाई करीब {h}", name:"नाम", wks:function(n){return n+(n===1?" हफ़्ता":" हफ़्ते")}, prog:"{w} में से {d} हफ़्ते के लक्ष्य पूरे",
+ mh:"बड़े पड़ाव", m50:"बचा हुआ आधा सिलेबस पूरा", m100:"पूरा सिलेबस खत्म", mp:"पुराने पेपर हल", mr:"दोहराना पूरा। आप तैयार हैं।", mx:"परीक्षा का दिन", by:"तक",
+ wh:"हर हफ़्ते के लक्ष्य", whn:"लक्ष्य पूरा होने पर निशान लगाएँ। निशान इसी फ़ोन में सेव रहते हैं।", wk:"हफ़्ता {n}", now:"यह हफ़्ता", ph:{learn:"सिलेबस पूरा करें",prac:"पेपर हल करें",rev:"दोहराएँ",buf:"परीक्षा से पहले का खाली समय"},
+ part:"{n} में से भाग {i}", study:"{s} पढ़ें", go:"{s}: {n} पर काम करें", test:"इस हफ़्ते के टॉपिक का 1 घंटे का टेस्ट दें", cu1:"पिछले 3 हफ़्तों में जो छूटा है उसे पूरा करें", cu2:"जो पढ़ा है उसे दोहराएँ। कोई नया टॉपिक नहीं।", pp:function(n){return "घड़ी देखकर "+n+(n>1?" पूरे पेपर":" पूरा पेपर")+" हल करें"}, pc:"जाँचें और अपनी गलतियाँ एक कॉपी में लिखें", pf:"ज़्यादा समय दें: {s}", rv:"दोहराएँ: {s}", rn:"गलतियों वाली कॉपी पढ़ें", lf:"जो बचा है उसे पूरा करें, पहले ज़्यादा नंबर वाले टॉपिक", b1:"जो छूट गया है उसे पूरा करें", b2:"हल्का दोहराएँ: {s}", b3:"परीक्षा वाले समय पर ही 1 पेपर हल करें", b4:"एडमिट कार्ड, आईडी और पेन तैयार रखें। सेंटर तक जाने का रास्ता देख लें।", b5:"पूरी नींद लें। कोई नया टॉपिक नहीं।",
+ up:"मैं पीछे रह गया/गई। प्लान अपडेट करें", upn:"निशान लगे टॉपिक पूरे माने जाएँगे, और बाकी आज से बचे हुए समय में बँट जाएँगे।", upd:"प्लान आज से अपडेट हो गया।",
  tth:"हफ़्ते का टाइम टेबल", ttn:"50 मिनट पढ़ें, फिर 10 मिनट आराम करें। हर दिन के आखिरी 15 मिनट में, बिना किताब देखे वह लिखें जो कल पढ़ा था।", days:["सोमवार","मंगलवार","बुधवार","गुरुवार","शुक्रवार","शनिवार","रविवार"],
- sun:{learn:"इस हफ़्ते के अध्यायों का टेस्ट: 1 घंटा",prac:"घड़ी देखकर एक पूरा पेपर",rev:"घड़ी देखकर एक पूरा पेपर"}, sunr:"फिर {s}: {h}", sunm:"फिर जाँचें और अपनी गलतियाँ लिखें", rest:"बाकी दिन आराम करें।",
- wh:"हफ़्ते-दर-हफ़्ते", whn:"हफ़्ता पूरा होने पर निशान लगाएँ। निशान इसी फ़ोन में सेव रहते हैं।", wk:"हफ़्ता {n}", now:"यह हफ़्ता", focus:"ज़्यादा समय दें: {s}।", tgt:"लक्ष्य: {s}।", ch:function(n){return n+" अध्याय"}, catchup:"छूटा हुआ पूरा करने का हफ़्ता। कोई नया अध्याय नहीं। जो बचा है उसे पूरा करें और दोहराएँ।", last:"आखिरी दिन: हल्का दोहराएँ और पूरी नींद लें। एडमिट कार्ड और पेन तैयार रखें।", prw:"पेपर हल करें। मुख्य विषय: {s}।", rvw:"दोहराएँ। मुख्य विषय: {s}।", and:" और ",
- chw:"{d} तक हर अध्याय के लिए आपके पास करीब {h} घंटे हैं।", chl2:"यह कम समय है। पहले ज़्यादा नंबर वाले अध्याय करें, और टीचर से पूछें कि कौन से अध्याय बाद में हो सकते हैं।", sleep:"ये लंबे पढ़ाई के दिन हैं। नींद मत काटें: 13 से 18 साल की उम्र में रोज़ 8 से 10 घंटे की नींद की सलाह दी जाती है।",
- tipsh:"तीन आदतें जो मदद करती हैं", tips:["<b>खुद का टेस्ट लें।</b> बार-बार पढ़ना आसान लगता है, पर बिना देखे जवाब लिखने से ज़्यादा याद रहता है।","<b>विषय पर वापस आएँ।</b> सब कुछ एक दिन में करने के बजाय 2 दिन बाद दोहराएँ, फिर एक हफ़्ते बाद।","<b>एक दिन छूट गया?</b> अगले दिन दोगुना पढ़ने की कोशिश न करें। आज से आगे बढ़ें। छूटा हुआ पूरा करने का समय इसी के लिए है।"],
+ sun:{learn:"इस हफ़्ते के टॉपिक का टेस्ट: 1 घंटा",prac:"घड़ी देखकर एक पूरा पेपर",rev:"घड़ी देखकर एक पूरा पेपर",buf:"परीक्षा वाले समय पर एक पेपर"}, sunr:"फिर {s}: {h}", sunm:"फिर जाँचें और अपनी गलतियाँ लिखें", rest:"बाकी दिन आराम करें।",
+ chw:"हर बचे हुए टॉपिक के लिए आपके पास करीब {h} घंटे हैं।", chl2:"यह कम समय है। पहले ज़्यादा नंबर वाले टॉपिक करें, और टीचर से पूछें कि कौन से टॉपिक बाद में हो सकते हैं।", alld:"आपने पूरे सिलेबस पर निशान लगाया है, इसलिए इस प्लान में सिर्फ़ पेपर और दोहराना है।", sleep:"ये लंबे पढ़ाई के दिन हैं। नींद मत काटें: 13 से 18 साल की उम्र में रोज़ 8 से 10 घंटे की नींद की सलाह दी जाती है।",
+ tipsh:"तीन आदतें जो मदद करती हैं", tips:["<b>खुद का टेस्ट लें।</b> बार-बार पढ़ना आसान लगता है, पर बिना देखे जवाब लिखने से ज़्यादा याद रहता है।","<b>टॉपिक पर वापस आएँ।</b> सब कुछ एक दिन में करने के बजाय 2 दिन बाद दोहराएँ, फिर एक हफ़्ते बाद।","<b>एक हफ़्ता छूट गया?</b> दोगुना पढ़ने की कोशिश न करें। “प्लान अपडेट करें” दबाएँ और आज से आगे बढ़ें।"],
  tipsn:"पहली दो आदतें जॉन डनलॉस्की और उनके साथियों की 2013 की समीक्षा से हैं, जिसमें पढ़ाई के 10 तरीके जाँचे गए थे। हफ़्तों और घंटों का बँटवारा हमारा सुझाव है, इसे अपने हिसाब से बदलें।",
- wa:"व्हाट्सऐप पर भेजें", pr:"प्रिंट या PDF", re:"आज से फिर शुरू करें", cl:"सब मिटाएँ", clq:"कैलेंडर और सारे निशान मिटा दें?",
- moreh:"और मदद", m1:"सभी फ़ॉर्म और परीक्षा की तारीखें →", m2:"मेरा करियर प्लान बनाएँ →", m3:"टेंशन है? यहाँ से शुरू करें →", disc:"यह कैलेंडर एक मदद है, नंबरों का वादा नहीं। परीक्षा की तारीख बदल सकती है, इसलिए आधिकारिक वेबसाइट देखें। अपना प्लान एक बार टीचर को ज़रूर दिखाएँ।",
- mon:["जनवरी","फ़रवरी","मार्च","अप्रैल","मई","जून","जुलाई","अगस्त","सितंबर","अक्टूबर","नवंबर","दिसंबर"], made:"अपना कैलेंडर मुफ़्त बनाएँ" } };
-var SUB = { hin:["Hindi","हिंदी"], eng:["English","अंग्रेज़ी"], san:["Sanskrit or third language","संस्कृत या तृतीय भाषा"], mat:["Maths","मैथ्स"], sci:["Science","विज्ञान"], sst:["Social Science","सामाजिक विज्ञान"], phy:["Physics","फ़िज़िक्स"], che:["Chemistry","केमिस्ट्री"], bio:["Biology","बायोलॉजी"], acc:["Accountancy","अकाउंटेंसी"], bst:["Business Studies","बिज़नेस स्टडीज़"], eco:["Economics","इकोनॉमिक्स"], his:["History","इतिहास"], pol:["Political Science","राजनीति विज्ञान"], geo:["Geography","भूगोल"], agr:["Agriculture","कृषि"], nap:["Nursing aptitude","नर्सिंग एप्टीट्यूड"], gk:["General knowledge","सामान्य ज्ञान"], rea:["Reasoning","रीज़निंग"], tap:["Teaching aptitude","टीचिंग एप्टीट्यूड"], gs:["General Studies","सामान्य अध्ययन"], csat:["CSAT","CSAT"], cur:["Current affairs","करेंट अफ़ेयर्स"], cgk:["Chhattisgarh GK","छत्तीसगढ़ सामान्य ज्ञान"], dom:["Main subject","मुख्य विषय"], lan:["Language","भाषा"], gt:["General test","जनरल टेस्ट"], cdp:["Child development","बाल विकास"], evs:["Environment studies","पर्यावरण अध्ययन"], apt:["General aptitude","जनरल एप्टीट्यूड"], ess:["Essay and comprehension","निबंध और कॉम्प्रिहेंशन"] };
-/* [group, subjects already ticked, subjects offered but not ticked] */
-var EX = { cgb10:["gb","hin eng san mat sci sst",""], cgb12:["gb","","hin eng phy che mat bio acc bst eco his pol geo agr"],
- cgpet27:["gc","phy che mat",""], cgppt27:["gc","sci mat",""], cgnursing27:["gc","phy che bio eng nap",""], cgppht27:["gc","phy che","mat bio"], cgpat27:["gc","phy che","mat bio agr"],
- neet27:["gn","phy che bio",""], jee27s1:["gn","phy che mat",""], jee27s2:["gn","phy che mat",""], cuet27:["gn","lan dom","gt"], gate27:["gn","dom mat apt",""],
- cgpsc26:["gg","gs csat cgk cur",""], upsc27:["gg","gs csat cur",""], ssc27:["gg","mat rea eng gk",""], nda27_1:["gg","mat eng gs",""], nda27_2:["gg","mat eng gs",""], cds27_1:["gg","eng gk mat",""], cds27_2:["gg","eng gk mat",""], capf27:["gg","gs apt ess",""],
- cgbed27:["gt","rea gk tap hin eng",""], cgdeled27:["gt","rea gk tap hin eng",""], cgtet27:["gt","cdp hin eng","mat evs sci sst"], ctet27:["gt","cdp lan eng","mat evs sci sst"], other:["","","hin eng mat sci sst phy che bio"] };
-var KEY = "pehchaan_study_calendar_v1", DL = {}, ST;
-function fresh(){ return { lang: "en", exam: "", date: "", hw: 2, hs: 3, sub: {}, mine: [], done: {}, start: "" }; }
+ pdf:"PDF भेजें", pdfw:"PDF बन रहा है…", pdfd:"PDF आपके फ़ोन या कंप्यूटर में सेव हो गया है। इसे व्हाट्सऐप में जोड़ सकते हैं।", pdfe:"इस ब्राउज़र में PDF नहीं बन पाया। कृपया प्रिंट का इस्तेमाल करें।", pr:"प्रिंट करें", wa:"मैसेज में भेजें", cl:"सब मिटाएँ", clq:"प्लान और सारे निशान मिटा दें?",
+ moreh:"और मदद", m1:"सभी फ़ॉर्म और परीक्षा की तारीखें →", m2:"मेरा करियर प्लान बनाएँ →", m3:"टेंशन है? यहाँ से शुरू करें →", disc:"यह प्लान एक मदद है, नंबरों का वादा नहीं। परीक्षा की तारीख और सिलेबस बदल सकते हैं, इसलिए आधिकारिक वेबसाइट देखें। अपना प्लान एक बार टीचर को ज़रूर दिखाएँ।",
+ mon:["जनवरी","फ़रवरी","मार्च","अप्रैल","मई","जून","जुलाई","अगस्त","सितंबर","अक्टूबर","नवंबर","दिसंबर"], and:" और ", made:"अपना प्लान मुफ़्त बनाएँ", page:"पेज {p} / {n}" } };
+var SUB = { hin:["Hindi","हिंदी"], eng:["English","अंग्रेज़ी"], san:["Sanskrit","संस्कृत"], mat:["Maths","मैथ्स"], sci:["Science","विज्ञान"], sst:["Social Science","सामाजिक विज्ञान"], phy:["Physics","फ़िज़िक्स"], che:["Chemistry","केमिस्ट्री"], bio:["Biology","बायोलॉजी"], acc:["Accountancy","अकाउंटेंसी"], bst:["Business Studies","बिज़नेस स्टडीज़"], eco:["Economics","इकोनॉमिक्स"], his:["History","इतिहास"], pol:["Political Science","राजनीति विज्ञान"], geo:["Geography","भूगोल"], agr:["Agriculture","कृषि"], nap:["Nursing aptitude","नर्सिंग एप्टीट्यूड"], gk:["General knowledge","सामान्य ज्ञान"], rea:["Reasoning","रीज़निंग"], tap:["Teaching aptitude","टीचिंग एप्टीट्यूड"], gs:["General Studies","सामान्य अध्ययन"], csat:["Aptitude paper (CSAT)","एप्टीट्यूड पेपर (CSAT)"], cgk:["Chhattisgarh GK","छत्तीसगढ़ सामान्य ज्ञान"], dom:["Main subject","मुख्य विषय"], lan:["Language 1","भाषा 1"], gt:["General test","जनरल टेस्ट"], cdp:["Child development","बाल विकास"], evs:["Environment studies","पर्यावरण अध्ययन"], apt:["General aptitude","जनरल एप्टीट्यूड"], ess:["Essay and comprehension","निबंध और कॉम्प्रिहेंशन"] };
+var ANY = ["hin","eng","mat","sci","sst","phy","che","bio"];
+var KEY = "pehchaan_study_calendar_v2", DL = {}, EX = {}, TP = {}, ST, openK = "", LAST = null;
+function fresh(){ return { lang: "en", exam: "", att: "", date: "", buf: 2, hw: 2, hs: 3, sub: {}, mine: [], done: {}, start: "" }; }
 ST = fresh();
 try { var old = JSON.parse(localStorage.getItem(KEY) || "{}"); Object.keys(ST).forEach(function(k){ if (old[k] != null) ST[k] = old[k]; }); } catch (e) {}
 var ql = (/[?&]lang=(hi|en)\b/.exec(location.search) || [])[1]; if (ql) ST.lang = ql;
@@ -134,13 +142,32 @@ function save(){ try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch (e
 function el(i){ return document.getElementById(i); }
 function esc(v){ return String(v == null ? "" : v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 function t(){ return T[ST.lang]; }
+function li(){ return ST.lang === "hi" ? 1 : 0; }
 function f(s, o){ return s.replace(/\{(\w+)\}/g, function(m, k){ return o[k]; }); }
 function isoS(ms){ return new Date(ms).toISOString().slice(0, 10); }
 function dShort(ms){ var d = new Date(ms); return d.getUTCDate() + " " + t().mon[d.getUTCMonth()]; }
 function dFull(ms){ return dShort(ms) + " " + new Date(ms).getUTCFullYear(); }
-function sName(k){ return SUB[k] ? SUB[k][ST.lang === "hi" ? 1 : 0] : k; }
-function eName(k){ if (k === "other") return t().other; return DL[k] ? (ST.lang === "hi" && DL[k].name_hi || DL[k].name) : ""; }
+function rng(a, b){ return b > a ? dShort(a) + " – " + dShort(b) : dShort(a); }
+function sName(k){ return SUB[k] ? SUB[k][li()] : k; }
 function list(a){ return a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + t().and + a[a.length - 1]; }
+function fam(){ return EX[ST.exam]; }
+
+/* Every chance to take this exam: announced dates first, then an estimate for next year. */
+function chances(){
+  var x = fam(), now = S.todayIST(), out = [], nx = [], wait = false; if (!x) return out;
+  x.attempts.forEach(function(id){
+    var d = DL[id]; if (!d) return; var e = S.iso(d.exam_start);
+    if (e === null) { wait = true; return; }
+    if (e > now) out.push({ id: id, d: d, e: e, n: li() && d.name_hi || d.name });
+    nx.push({ id: id + "+1", d: d, e: e + 364 * DAY, est: true, n: (li() && d.name_hi || d.name).replace(/20\d\d/, function(y){ return +y + 1; }) });
+  });
+  nx = nx.filter(function(c){ return c.e > now; }); out = out.concat(nx);
+  return { c: out.sort(function(a, b){ return a.e - b.e; }), wait: wait };
+}
+function pick(){ var c = chances().c || []; return c.filter(function(x){ return x.id === ST.att; })[0]; }
+function ownDate(){ return ST.exam === "other" || ST.att === "own"; }
+function examDate(){ if (ownDate()) return S.iso(ST.date); var c = pick(); return c ? c.e : null; }
+function eTitle(){ var c = pick(), x = fam(); if (c && !ownDate()) return c.n; return x ? x[ST.lang] : t().other; }
 
 function paint(){
   var L = t(); document.documentElement.lang = ST.lang;
@@ -148,37 +175,58 @@ function paint(){
   document.querySelectorAll(".lang button").forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.l === ST.lang); });
   el("f-new").placeholder = L.addp; el("f-new").setAttribute("aria-label", L.addp);
   el("m-help").href = (ST.lang === "hi" ? "../hi/guides/" : "../guides/") + "confused-after-10th-12th.html";
-  var now = S.todayIST(), h = '<option value="">' + L.sel + '</option>';
-  ["gb","gc","gn","gg","gt"].forEach(function(g){
-    var o = Object.keys(EX).filter(function(k){ var d = DL[k]; return EX[k][0] === g && d && !(S.iso(d.exam_start) !== null && S.iso(d.exam_start) <= now); });
-    if (o.length) h += '<optgroup label="' + L[g] + '">' + o.map(function(k){ return '<option value="' + k + '">' + esc(eName(k)) + '</option>'; }).join("") + '</optgroup>';
-  });
-  el("f-exam").innerHTML = h + '<option value="other">' + L.other + '</option>'; el("f-exam").value = ST.exam;
-  if (el("f-exam").value !== ST.exam) el("f-exam").value = "";
-  [["f-hw",6,"hw"],["f-hs",8,"hs"]].forEach(function(x){ var o = ""; for (var i = 1; i <= x[1]; i++) o += '<option value="' + i + '">' + L.hr(i) + '</option>'; el(x[0]).innerHTML = o; el(x[0]).value = ST[x[2]]; });
-  el("f-date").value = ST.date; el("f-date").min = isoS(now + DAY); el("f-date").max = isoS(now + 730 * DAY);
-  note(); subs(); render();
+  var h = '<option value="">' + L.sel + '</option>';
+  ["gb","gc","gn","gg","gt"].forEach(function(g){ var o = Object.keys(EX).filter(function(k){ return EX[k].group === g; }); if (o.length) h += '<optgroup label="' + L[g] + '">' + o.map(function(k){ return '<option value="' + k + '">' + esc(EX[k][ST.lang]) + '</option>'; }).join("") + '</optgroup>'; });
+  el("f-exam").innerHTML = h + '<option value="other">' + L.other + '</option>'; el("f-exam").value = ST.exam; if (el("f-exam").value !== ST.exam) el("f-exam").value = "";
+  [["f-hw",6,"hw",L.hr],["f-hs",8,"hs",L.hr],["f-buf",4,"buf",L.bw]].forEach(function(x){ var o = ""; for (var i = 1; i <= x[1]; i++) o += '<option value="' + i + '">' + x[3](i) + '</option>'; el(x[0]).innerHTML = o; el(x[0]).value = ST[x[2]]; });
+  var now = S.todayIST(); el("f-date").value = ST.date; el("f-date").min = isoS(now + DAY); el("f-date").max = isoS(now + 730 * DAY);
+  atts(); subs(); render();
 }
-function note(){
-  var d = DL[ST.exam], L = t(), h = "";
-  if (ST.exam === "other") h = L.ownd;
-  else if (d) { h = L.conf[d.confidence] || ""; if (d.board) h += " " + f(L.board, { z: dFull(S.iso(d.exam_end)) }); h += ' <a href="' + esc(d.url) + '" target="_blank" rel="noopener noreferrer">' + L.chk + '</a>'; }
-  el("exam-note").innerHTML = h;
+function atts(){
+  var L = t(), x = fam(), o = chances(), now = S.todayIST(), h = "";
+  el("step-when").hidden = !ST.exam; el("step-syl").hidden = !ST.exam;
+  function card(id, top, mid, bot, cls){ return '<label class="att"><input type="radio" name="att" value="' + id + '"' + (ST.att === id ? " checked" : "") + '><span><b>' + top + '</b><em>' + mid + '</em>' + (bot ? '<small' + (cls ? ' class="' + cls + '"' : "") + '>' + bot + '</small>' : "") + '</span></label>'; }
+  if (x) {
+    h = o.c.map(function(c){
+      var a = S.iso(c.d.apply_start), z = S.iso(c.d.apply_end), b = [], n = Math.round((c.e - now) / DAY), cls = "";
+      if (c.est) b.push(L.estn);
+      else { if (z !== null && z < now) { b.push(L.fc); cls = "hot"; } else if (a !== null && a > now) b.push(f(L.fs, { d: dShort(a) })); else if (z !== null) b.push(f(L.fo, { d: dShort(z) })); b.push(L.conf[c.d.confidence]); if (c.d.id.indexOf("cgb") === 0) b.push(f(L.board, { z: dShort(S.iso(c.d.exam_end)) })); }
+      return card(c.id, esc(c.n) + (c.est ? ' <i class="tagx">' + L.est + '</i>' : ""), dFull(c.e) + " · " + L.left(n), b.filter(Boolean).join(" · ").replace(/\. · /g, ". "), cls);
+    }).join("") + card("own", o.wait ? L.nod : L.own, o.wait ? L.nodn : L.ownn, "");
+  }
+  el("atts").innerHTML = h; el("own-date").hidden = !ownDate();
+  el("att-link").innerHTML = x && x.url ? '<a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + L.chk + '</a>' : "";
+  el("atts").querySelectorAll("input").forEach(function(n){ n.addEventListener("change", function(){ ST.att = n.value; el("own-date").hidden = !ownDate(); changed(); }); });
 }
-function subKeys(){ var e = EX[ST.exam]; return (e ? (e[1] + " " + e[2]).split(" ").filter(Boolean) : []).concat(ST.mine); }
+function subDefs(){ var x = fam(), a = x ? x.on.concat(x.off) : ST.exam === "other" ? ANY.map(function(k){ return [k]; }) : []; return a.concat(ST.mine.map(function(k){ return [k]; })); }
+function topics(k){ var d = subDefs().filter(function(s){ return s[0] === k; })[0], a = d && d[1] && TP[d[1]] ? TP[d[1]].map(function(x){ return x[li()]; }) : [], o = (ST.sub[k] || {}).own || []; return a.concat(o); }
+function nDone(k){ var d = (ST.sub[k] || {}).d || {}; return Object.keys(d).length; }
 function subs(){
-  var L = t(), ks = subKeys();
-  el("subs").innerHTML = ks.length ? '<div class="sub subh" aria-hidden="true"><span></span><span></span><span>' + L.chl + '</span></div>' + ks.map(function(k, i){
-    var x = ST.sub[k] || {};
-    return '<div class="sub' + (x.on ? "" : " off") + '"><label class="chk"><input type="checkbox" data-k="' + esc(k) + '" data-p="on"' + (x.on ? " checked" : "") + '><span>' + esc(sName(k)) + '</span></label><select data-k="' + esc(k) + '" data-p="lv" aria-label="' + esc(sName(k)) + ": " + L.lvl + '">' + [3,2,1].map(function(v, j){ return '<option value="' + v + '"' + ((x.lv || 2) === v ? " selected" : "") + '>' + L.lv[j] + '</option>'; }).join("") + '</select><input type="number" inputmode="numeric" min="0" max="99" data-k="' + esc(k) + '" data-p="ch" value="' + (x.ch || "") + '" aria-label="' + esc(sName(k)) + ": " + L.chl + '"></div>';
-  }).join("") : "";
-  el("subs").querySelectorAll("[data-k]").forEach(function(n){ n.addEventListener("change", function(){
-    var x = ST.sub[n.dataset.k] = ST.sub[n.dataset.k] || { lv: 2 };
-    if (n.dataset.p === "on") { x.on = n.checked; n.closest(".sub").classList.toggle("off", !n.checked); }
-    else if (n.dataset.p === "lv") x.lv = +n.value;
-    else { x.ch = Math.max(0, Math.min(99, parseInt(n.value, 10) || 0)); n.value = x.ch || ""; }
+  var L = t(), x = fam(), h = "";
+  subDefs().forEach(function(s, i){
+    var k = s[0], v = ST.sub[k] || {}, tp = topics(k), q = esc(k);
+    h += '<div class="subx' + (v.on ? "" : " off") + '"><div class="sub2"><label class="chk"><input type="checkbox" data-k="' + q + '" data-p="on"' + (v.on ? " checked" : "") + '><span>' + esc(sName(k)) + '</span></label><select data-k="' + q + '" data-p="lv" aria-label="' + esc(sName(k)) + ": " + L.lvl + '">' + [3,2,1].map(function(n, j){ return '<option value="' + n + '"' + ((v.lv || 2) === n ? " selected" : "") + '>' + L.lv[j] + '</option>'; }).join("") + '</select></div>';
+    if (v.on) {
+      h += '<details data-o="' + q + '"' + (openK === k ? " open" : "") + '><summary>' + L.open + (tp.length ? ' · <span>' + f(L.dn, { d: nDone(k), n: tp.length }) + '</span>' : "") + '</summary>';
+      if (tp.length) h += '<div class="quick"><button type="button" data-a="all" data-k="' + q + '">' + L.all + '</button><button type="button" data-a="none" data-k="' + q + '">' + L.none + '</button></div><div class="tps">' + tp.map(function(n, j){ return '<label class="chk"><input type="checkbox" data-k="' + q + '" data-i="' + j + '"' + (v.d && v.d[j] ? " checked" : "") + '><span>' + esc(n) + '</span></label>'; }).join("") + '</div>';
+      else h += '<p class="inote">' + L.nol + '</p><label for="cl-' + i + '" style="margin-top:10px">' + L.chl + '</label><input id="cl-' + i + '" type="number" inputmode="numeric" min="0" max="99" data-k="' + q + '" data-p="left" value="' + (v.left || "") + '" style="max-width:130px">';
+      h += '<div class="addr"><input type="text" maxlength="60" data-nt="' + q + '" placeholder="' + L.addt + '" aria-label="' + esc(sName(k)) + ": " + L.addt + '"><button type="button" class="addb" data-a="add" data-k="' + q + '">' + L.add + '</button></div></details>';
+    }
+    h += '</div>';
+  });
+  el("subs").innerHTML = h;
+  el("syl-note").innerHTML = (x && x["note_" + ST.lang] ? esc(x["note_" + ST.lang]) + " " : "") + (x ? L.src : "");
+  el("subs").querySelectorAll("details").forEach(function(d){ d.addEventListener("toggle", function(){ if (d.open) openK = d.dataset.o; else if (openK === d.dataset.o) openK = ""; }); });
+  el("subs").querySelectorAll("input[data-k],select[data-k]").forEach(function(n){ n.addEventListener("change", function(){
+    var v = ST.sub[n.dataset.k] = ST.sub[n.dataset.k] || { lv: 2 };
+    if (n.dataset.i != null) { v.d = v.d || {}; if (n.checked) v.d[n.dataset.i] = 1; else delete v.d[n.dataset.i]; n.closest("details").querySelector("summary span").textContent = f(t().dn, { d: nDone(n.dataset.k), n: topics(n.dataset.k).length }); changed(); return; }
+    if (n.dataset.p === "on") { v.on = n.checked; changed(); subs(); return; }
+    if (n.dataset.p === "lv") v.lv = +n.value; else { v.left = Math.max(0, Math.min(99, parseInt(n.value, 10) || 0)); n.value = v.left || ""; }
     changed();
   }); });
+  function addT(k){ var n = [].filter.call(el("subs").querySelectorAll("[data-nt]"), function(z){ return z.dataset.nt === k; })[0], v = n.value.split(",").map(function(z){ return z.trim(); }).filter(Boolean); if (!v.length) return; ST.sub[k].own = (ST.sub[k].own || []).concat(v); openK = k; changed(); subs(); }
+  el("subs").querySelectorAll("[data-a]").forEach(function(b){ b.addEventListener("click", function(){ var k = b.dataset.k; if (b.dataset.a === "add") return addT(k); ST.sub[k].d = {}; if (b.dataset.a === "all") topics(k).forEach(function(z, i){ ST.sub[k].d[i] = 1; }); openK = k; changed(); subs(); }); });
+  el("subs").querySelectorAll("[data-nt]").forEach(function(n){ n.addEventListener("keydown", function(e){ if (e.key === "Enter") { e.preventDefault(); addT(n.dataset.nt); } }); });
 }
 /* A new answer makes a new plan, so it starts today and old ticks go. */
 function changed(){ ST.start = ""; ST.done = {}; save(); render(); }
@@ -190,82 +238,161 @@ function turns(ss, n){
   return out;
 }
 function build(){
-  var ss = subKeys().filter(function(k){ return ST.sub[k] && ST.sub[k].on; }).map(function(k){ return { k: k, w: [0, 1, 2, 4][ST.sub[k].lv || 2], ch: ST.sub[k].ch || 0 }; });
-  ss.sort(function(a, b){ return b.w - a.w; });
-  var end = S.iso(ST.date), now = S.todayIST();
+  var L = t(), end = examDate(), now = S.todayIST(), tot = 0, rem = 0;
+  var ss = subDefs().map(function(s){ return s[0]; }).filter(function(k){ return ST.sub[k] && ST.sub[k].on; }).map(function(k){
+    var v = ST.sub[k], tp = topics(k), left = [];
+    tp.forEach(function(n, i){ if (!(v.d && v.d[i])) left.push({ i: i, n: n }); });
+    if (!tp.length) for (var i = 1; i <= (v.left || 0); i++) left.push({ n: f(L.part, { i: i, n: v.left }) });
+    var open = !tp.length && !v.left; tot += tp.length || v.left || 1; rem += open ? 1 : left.length;
+    return { k: k, left: left, open: open, lw: [0, 1, 2, 4][v.lv || 2] };
+  });
+  ss.forEach(function(s){ s.w = s.lw; }); ss.sort(function(a, b){ return b.w - a.w; });
   if (!ST.exam || end === null || !ss.length) return { msg: "fill" };
   if (end <= now) return { msg: "past" };
   if (end - now > 731 * DAY) return { msg: "far" };
   var a = S.iso(ST.start); if (a === null || a > now || a >= end) { a = now; ST.start = isoS(now); save(); }
-  var days = Math.round((end - a) / DAY), W = Math.ceil(days / 7), p = W <= 2 ? [0, .5] : W <= 5 ? [.35, .4] : [.5, .3];
-  var nr = Math.max(1, Math.round(W * (1 - p[0] - p[1]))), nl = p[0] ? Math.max(1, Math.round(W * p[0])) : 0, np = Math.max(0, W - nl - nr);
-  var ph = [["learn", nl], ["prac", np], ["rev", nr]].filter(function(x){ return x[1]; }), wk = [], i = 0;
-  ph.forEach(function(x){ for (var j = 0; j < x[1]; j++, i++) wk.push({ n: i + 1, p: x[0], a: a + i * 7 * DAY, b: Math.min(a + (i * 7 + 6) * DAY, end - DAY), c: x[0] === "learn" && nl >= 4 && (j % 4 === 3) }); });
-  var nw = wk.filter(function(w){ return w.p === "learn" && !w.c; }), fo = turns(ss, W * 2);
-  wk.forEach(function(w, i){ var u = []; [fo[2 * i], fo[2 * i + 1]].forEach(function(s){ if (u.indexOf(s.k) < 0) u.push(s.k); }); w.f = u; w.t = []; });
-  nw.forEach(function(w, i){ ss.forEach(function(s){ var c = Math.round(s.ch * (i + 1) / nw.length) - Math.round(s.ch * i / nw.length); if (c) w.t.push([s.k, c]); }); });
+  var TW = Math.ceil((end - a) / WK), buf = TW >= ST.buf + 5 ? +ST.buf : TW >= 5 ? 1 : 0; buf = Math.min(buf, +ST.buf);
+  var fin = end - buf * WK, W = Math.max(1, Math.ceil((fin - a) / WK)), r = rem / tot;
+  var nl = r ? Math.max(1, Math.round(W * (.25 + .35 * r))) : 0, nr = W - nl > 0 ? Math.max(1, Math.round((W - nl) * .4)) : 0, np = W - nl - nr;
+  var ph = [["learn", nl], ["prac", np], ["rev", nr]].filter(function(x){ return x[1] > 0; }), wk = [], i = 0;
+  ph.forEach(function(x){ for (var j = 0; j < x[1]; j++, i++) wk.push({ p: x[0], a: a + i * WK, b: Math.min(a + (i + 1) * WK, fin) - DAY, c: x[0] === "learn" && nl >= 4 && j % 4 === 3 }); });
+  for (var j = 0; j < buf; j++) wk.push({ p: "buf", a: fin + j * WK, b: fin + (j + 1) * WK - DAY, last: j === buf - 1 });
+  if (!buf) wk[wk.length - 1].last = true;
+  var nw = wk.filter(function(w){ return w.p === "learn" && !w.c; }), N = nw.length, fo = turns(ss, wk.length * 2), cum = 0, all = ss.reduce(function(x, s){ return x + s.left.length; }, 0), half = null;
+  nw.forEach(function(w, i){ w.t = []; ss.forEach(function(s, j){ var o = (j + .5) / ss.length, n = s.left.length, x = Math.floor(n * i / N + o), y = Math.floor(n * (i + 1) / N + o); if (y > x) w.t.push({ k: s.k, x: s.left.slice(x, y) }); else if (s.open) w.t.push({ k: s.k, x: [] }); else if (s.left[y]) w.t.push({ k: s.k, go: s.left[y].n }); cum += y - x; }); if (half === null && all && cum >= all / 2) half = w.b; });
+  wk.forEach(function(w, i){
+    w.n = i + 1; var m = w.m = [], u = []; [fo[2 * i], fo[2 * i + 1]].forEach(function(s){ var n = sName(s.k); if (u.indexOf(n) < 0) u.push(n); }); var fs = list(u);
+    if (w.p === "learn" && w.c) m.push({ s: L.cu1 }, { s: L.cu2 });
+    else if (w.p === "learn") { w.t.forEach(function(x){ m.push(x.go ? { s: f(L.go, { s: sName(x.k), n: x.go }) } : x.x.length ? { s: sName(x.k) + ": " + x.x.map(function(z){ return z.n; }).join("; "), k: x.k, i: x.x.map(function(z){ return z.i; }) } : { s: f(L.study, { s: sName(x.k) }) }); }); m.push({ s: L.test }); }
+    else if (w.p === "prac") m.push({ s: L.pp(ST.hs >= 5 ? 2 : 1) }, { s: L.pc }, { s: f(L.pf, { s: fs }) });
+    else if (w.p === "rev") m.push({ s: f(L.rv, { s: fs }) }, { s: L.pp(1) }, { s: L.rn });
+    else { if (i === wk.length - buf) m.push({ s: L.b1 }); m.push({ s: f(L.b2, { s: fs }) }, { s: L.b3 }); }
+    if (w.last) m.push({ s: L.b4 }, { s: L.b5 });
+  });
   function hrs(x, y){ var h = 0; for (var d = x; d <= y; d += DAY) h += new Date(d).getUTCDay() === 0 ? +ST.hs : +ST.hw; return h; }
-  var tot = ss.reduce(function(a, s){ return a + s.ch; }, 0), lend = nl ? wk[nl - 1].b : null;
-  return { ss: ss, a: a, end: end, W: W, ph: ph, wk: wk, hrs: hrs(a, end - DAY), per: tot && nl ? hrs(a, lend) / tot : 0, lend: lend, now: now };
+  var ms = [], at = function(n){ return wk[n - 1].b; };
+  if (half !== null && nl > 2 && half < at(nl)) ms.push([L.m50, half]); if (nl) ms.push([L.m100, at(nl)]); if (np) ms.push([L.mp, at(nl + np)]); if (nr) ms.push([L.mr, at(W)]); ms.push([L.mx, end]);
+  var g = 0, per = 0; if (nl && all) { nw.forEach(function(w){ g += hrs(w.a, w.b); }); per = g / all; }
+  return { ss: ss, a: a, end: end, fin: fin, buf: buf, W: W, ph: ph, wk: wk, ms: ms, hrs: hrs(a, end - DAY), per: per, r: r, now: now };
 }
-function cur(P){ var i = Math.min(P.W - 1, Math.floor((P.now - P.a) / (7 * DAY))); return P.wk[Math.max(0, i)]; }
+function cur(P){ var c = P.wk.filter(function(w){ return P.now >= w.a && P.now <= w.b; })[0]; return c || P.wk[P.now < P.a ? 0 : P.wk.length - 1]; }
+function wDone(w){ return w.m.every(function(m, i){ return ST.done[w.n + "." + i]; }); }
 function table(P, p){
-  var q = turns(P.ss, 6 * ST.hw), rows = [], L = t();
-  for (var d = 0; d < 6; d++) { var m = {}, o = []; q.slice(d * ST.hw, (d + 1) * ST.hw).forEach(function(s){ if (!m[s.k]) { m[s.k] = 0; o.push(s.k); } m[s.k]++; }); rows.push(o.map(function(k){ return esc(sName(k)) + ": " + L.hr(m[k]); }).join("<br>")); }
-  var x = L.sun[p], left = ST.hs - 1;
-  if (p === "learn") { if (left > 0) x += "<br>" + f(L.sunr, { s: esc(sName(P.ss[0].k)), h: L.hr(left) }); } else x += "<br>" + L.sunm;
-  rows.push(x + "<br>" + L.rest); return rows;
+  var ss = P.ss.map(function(s){ return { k: s.k, w: p === "learn" && !s.left.length && !s.open ? s.w / 2 : s.w }; });
+  var q = turns(ss, 6 * ST.hw), rows = [], L = t();
+  for (var d = 0; d < 6; d++) { var m = {}, o = []; q.slice(d * ST.hw, (d + 1) * ST.hw).forEach(function(s){ if (!m[s.k]) { m[s.k] = 0; o.push(s.k); } m[s.k]++; }); rows.push(o.map(function(k){ return sName(k) + ": " + L.hr(m[k]); })); }
+  var x = [L.sun[p]]; if (p === "learn") { if (ST.hs > 1) x.push(f(L.sunr, { s: sName(P.ss[0].k), h: L.hr(ST.hs - 1) })); } else x.push(L.sunm);
+  x.push(L.rest); rows.push(x); return rows;
 }
-function line(w, P){
-  var L = t(), s = esc(list(w.f.map(sName)));
-  if (w.n === P.W) return (P.W > 1 ? "" : f(L.rvw, { s: s }) + " ") + L.last;
-  if (w.c) return L.catchup;
-  if (w.p === "prac") return f(L.prw, { s: s });
-  if (w.p === "rev") return f(L.rvw, { s: s });
-  return (w.t.length ? f(L.tgt, { s: esc(w.t.map(function(x){ return sName(x[0]) + " " + L.ch(x[1]); }).join(", ")) }) + " " : "") + f(L.focus, { s: s });
-}
-function span(P, i){ var k = 0; for (var j = 0; j < i; j++) k += P.ph[j][1]; return dShort(P.wk[k].a) + " – " + dShort(P.wk[k + P.ph[i][1] - 1].b); }
 function share(P){
-  var L = t(), o = ["*" + f(L.title, { e: eName(ST.exam) }) + "*", f(L.sub, { a: dShort(P.a), b: dFull(P.end), w: L.wks(P.W), h: L.hr(P.hrs) }), ""];
-  P.ph.forEach(function(x, i){ o.push("*" + span(P, i) + ": " + L.ph[x[0]][0] + "*", L.ph[x[0]][1], ""); });
-  o.push("*" + L.tth + "*"); table(P, cur(P).p).forEach(function(r, i){ o.push(L.days[i] + ": " + r.replace(/<br>/g, ", ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"')); });
+  var L = t(), c = cur(P), o = ["*" + f(L.title, { e: eTitle() }) + "*", f(L.sub, { a: dShort(P.a), b: dFull(P.end), h: L.hr(P.hrs) }), "", "*" + L.mh + "*"];
+  P.ms.forEach(function(m, i){ o.push((ST.done["M" + i] ? "☑ " : "☐ ") + dShort(m[1]) + ": " + m[0]); });
+  P.wk.filter(function(w){ return w.n >= c.n && w.n < c.n + 4; }).forEach(function(w){ o.push("", "*" + f(L.wk, { n: w.n }) + ", " + rng(w.a, w.b) + "*"); w.m.forEach(function(m, i){ o.push((ST.done[w.n + "." + i] ? "☑ " : "☐ ") + m.s); }); });
   o.push("", L.made + ": https://pehchaancareers.in/Tools/pehchaan_study_calendar.html" + (ST.lang === "hi" ? "?lang=hi" : "")); return o.join("\n");
 }
-function render(){
-  var L = t(), P = build();
-  if (P.msg) { el("plan").innerHTML = '<div class="card empty">' + L[P.msg] + '</div>'; return; }
-  var c = cur(P), C = { learn: "#1D9E75", prac: "#EF9F27", rev: "#534AB7" }, dn = P.wk.filter(function(w){ return ST.done[w.n]; }).length;
-  var h = '<div class="card"><div class="plan-h">' + esc(f(L.title, { e: eName(ST.exam) })) + '</div><div class="plan-sub">' + f(L.sub, { a: dShort(P.a), b: dFull(P.end), w: L.wks(P.W), h: L.hr(P.hrs) }) + '</div>';
-  h += '<div class="acts"><a class="pri no-print" id="b-wa" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text=' + encodeURIComponent(share(P)) + '">' + L.wa + '</a><button type="button" class="no-print" onclick="window.print()">' + L.pr + '</button></div>';
-  if (P.per) h += '<div class="warn">' + f(L.chw, { h: P.per < 10 ? Math.round(P.per * 2) / 2 : Math.round(P.per), d: dShort(P.lend) }) + (P.per < 3 ? " " + L.chl2 : "") + '</div>';
+function render(msg){
+  var L = t(), P = LAST = build(); el("time").innerHTML = "";
+  if (P.msg) { el("plan").innerHTML = '<div class="card empty">' + L[P.msg] + '</div>'; }
+  var e = examDate(), now = S.todayIST();
+  if (!P.msg) {
+    el("time").innerHTML = '<div class="tiles">' + [dFull(P.end), Math.round((P.end - now) / DAY), P.buf ? dFull(P.fin) : "–", P.W].map(function(v, i){ return '<div><b>' + v + '</b><span>' + L.tl[i] + '</span></div>'; }).join("") + '</div>' + (P.buf < ST.buf ? '<div class="warn">' + (P.buf ? f(L.short1, { b: L.wks(P.buf), w: L.wks(+ST.buf) }) : L.short0) + '</div>' : "");
+  }
+  if (P.msg) return;
+  var c = cur(P), dn = P.wk.filter(wDone).length, C = { learn: "#1D9E75", prac: "#EF9F27", rev: "#534AB7", buf: "#64748B" };
+  var h = '<div class="card"><p class="pname">' + L.name + ': ______________________________</p><div class="plan-h">' + esc(f(L.title, { e: eTitle() })) + '</div><div class="plan-sub">' + f(L.sub, { a: dShort(P.a), b: dFull(P.end), h: L.hr(P.hrs) }) + '</div>';
+  h += '<div class="acts no-print"><button type="button" class="pri" id="b-pdf">' + L.pdf + '</button><button type="button" onclick="window.print()">' + L.pr + '</button><a target="_blank" rel="noopener noreferrer" id="b-wa" href="https://wa.me/?text=' + encodeURIComponent(share(P)) + '">' + L.wa + '</a></div><p class="inote no-print" id="p-msg" role="status">' + (msg || "") + '</p>';
+  if (P.per) h += '<div class="warn">' + f(L.chw, { h: P.per < 10 ? Math.round(P.per * 2) / 2 : Math.round(P.per) }) + (P.per < 3 ? " " + L.chl2 : "") + '</div>';
+  if (!P.r) h += '<div class="warn">' + L.alld + '</div>';
   if (ST.hw >= 5 || ST.hs >= 7) h += '<div class="warn">' + L.sleep + '</div>';
-  h += '<div class="pb"><h2>' + (P.ph.length > 1 ? f(L.phh, { n: P.ph.length }) : L.ph1) + '</h2>' + P.ph.map(function(x, i){ return '<div class="ph" style="--c:' + C[x[0]] + '"><i></i><div><b>' + L.ph[x[0]][0] + '</b><small>' + span(P, i) + ' · ' + L.wks(x[1]) + '</small><br><span>' + L.ph[x[0]][1] + '</span></div></div>'; }).join("") + '</div>';
-  h += '<div class="pb"><h2>' + L.tth + '</h2><table class="tt"><tbody>' + table(P, c.p).map(function(r, i){ return '<tr><th scope="row">' + L.days[i] + '</th><td>' + r + '</td></tr>'; }).join("") + '</tbody></table><p class="inote" style="margin-top:12px">' + L.ttn + '</p></div>';
-  h += '<div class="pb"><h2>' + L.wh + '</h2><p>' + L.whn + '</p><div class="pbar"><i id="w-bar" style="width:' + 100 * dn / P.W + '%"></i></div><p id="w-n">' + f(L.prog, { d: dn, w: P.W }) + '</p>';
-  var mo = [], k = ""; P.wk.forEach(function(w){ var d = new Date(w.a), m = d.getUTCFullYear() + "-" + d.getUTCMonth(); if (m !== k) { mo.push({ n: t().mon[d.getUTCMonth()] + " " + d.getUTCFullYear(), w: [] }); k = m; } mo[mo.length - 1].w.push(w); });
-  h += mo.map(function(m){ return '<details class="mo"' + (m.w.indexOf(c) >= 0 || P.W <= 10 ? " open" : "") + '><summary>' + m.n + '</summary>' + m.w.map(function(w){ return '<div class="wk"><label><input type="checkbox" data-w="' + w.n + '"' + (ST.done[w.n] ? " checked" : "") + '><div><b>' + f(L.wk, { n: w.n }) + ' · ' + dShort(w.a) + (w.b > w.a ? " – " + dShort(w.b) : "") + (w === c ? '<span class="now">' + L.now + '</span>' : "") + '</b><span>' + line(w, P) + '</span></div></label></div>'; }).join("") + '</details>'; }).join("") + '</div>';
-  h += '<div class="pb"><h2>' + L.tipsh + '</h2><ul class="tips">' + L.tips.map(function(x){ return "<li>" + x + "</li>"; }).join("") + '</ul><p class="inote">' + L.tipsn + '</p></div>';
-  h += '<div class="acts">' + (P.a < P.now ? '<button type="button" id="b-re">' + L.re + '</button>' : "") + '<button type="button" id="b-cl">' + L.cl + '</button></div></div>';
+  h += '<div class="pb"><h2>' + L.mh + '</h2><ul class="tick">' + P.ms.map(function(m, i){ return '<li><label><input type="checkbox" data-d="M' + i + '"' + (ST.done["M" + i] ? " checked" : "") + '><span class="mrow"><b class="md">' + dFull(m[1]) + '</b><span>' + m[0] + '</span></span></label></li>'; }).join("") + '</ul></div>';
+  h += '<div class="pb"><h2>' + L.wh + '</h2><p class="no-print">' + L.whn + '</p><div class="pbar no-print"><i id="w-bar" style="width:' + 100 * dn / P.wk.length + '%"></i></div><p id="w-n" class="no-print">' + f(L.prog, { d: dn, w: P.wk.length }) + '</p>';
+  var mo = [], k = ""; P.wk.forEach(function(w){ var d = new Date(w.a), m = d.getUTCFullYear() + "-" + d.getUTCMonth(); if (m !== k) { mo.push({ n: L.mon[d.getUTCMonth()] + " " + d.getUTCFullYear(), w: [] }); k = m; } mo[mo.length - 1].w.push(w); });
+  h += mo.map(function(m){ return '<details class="mo"' + (m.w.indexOf(c) >= 0 || P.wk.length <= 6 ? " open" : "") + '><summary>' + m.n + '</summary>' + m.w.map(function(w){ return '<div class="wkx" style="--c:' + C[w.p] + '"><div class="wkh"><b>' + f(L.wk, { n: w.n }) + '</b> ' + rng(w.a, w.b) + (w === c ? '<span class="now">' + L.now + '</span>' : "") + '<small>' + L.ph[w.p] + '</small></div><ul class="tick">' + w.m.map(function(m, i){ var q = w.n + "." + i; return '<li><label><input type="checkbox" data-d="' + q + '"' + (ST.done[q] ? " checked" : "") + '><span>' + esc(m.s) + '</span></label></li>'; }).join("") + '</ul></div>'; }).join("") + '</details>'; }).join("");
+  h += '<div class="acts no-print"><button type="button" id="b-up">' + L.up + '</button></div><p class="inote no-print">' + L.upn + '</p></div>';
+  h += '<div class="pb"><h2>' + L.tth + '</h2><table class="tt"><tbody>' + table(P, c.p).map(function(r, i){ return '<tr><th scope="row">' + L.days[i] + '</th><td>' + r.map(esc).join("<br>") + '</td></tr>'; }).join("") + '</tbody></table><p class="inote" style="margin-top:12px">' + L.ttn + '</p></div>';
+  h += '<div class="pb"><h2>' + L.tipsh + '</h2><ul class="tips">' + L.tips.map(function(x){ return "<li>" + x + "</li>"; }).join("") + '</ul><p class="inote">' + L.tipsn + '</p></div><div class="acts"><button type="button" id="b-cl">' + L.cl + '</button></div></div>';
   el("plan").innerHTML = h;
-  el("plan").querySelectorAll("[data-w]").forEach(function(n){ n.addEventListener("change", function(){ if (n.checked) ST.done[n.dataset.w] = 1; else delete ST.done[n.dataset.w]; save(); var d = P.wk.filter(function(w){ return ST.done[w.n]; }).length; el("w-bar").style.width = 100 * d / P.W + "%"; el("w-n").textContent = f(L.prog, { d: d, w: P.W }); }); });
-  if (el("b-re")) el("b-re").addEventListener("click", changed);
-  el("b-cl").addEventListener("click", function(){ if (!confirm(L.clq)) return; var l = ST.lang; ST = fresh(); ST.lang = l; save(); paint(); window.scrollTo(0, 0); });
+  el("plan").querySelectorAll("[data-d]").forEach(function(n){ n.addEventListener("change", function(){ if (n.checked) ST.done[n.dataset.d] = 1; else delete ST.done[n.dataset.d]; save(); var d = P.wk.filter(wDone).length; el("w-bar").style.width = 100 * d / P.wk.length + "%"; el("w-n").textContent = f(L.prog, { d: d, w: P.wk.length }); el("b-wa").href = "https://wa.me/?text=" + encodeURIComponent(share(P)); }); });
+  el("b-pdf").addEventListener("click", function(){ sharePdf(P); });
+  el("b-up").addEventListener("click", function(){
+    P.wk.forEach(function(w){ w.m.forEach(function(m, i){ if (!m.k || !ST.done[w.n + "." + i]) return; var v = ST.sub[m.k]; if (m.i[0] == null) v.left = Math.max(0, (v.left || 0) - m.i.length); else { v.d = v.d || {}; m.i.forEach(function(z){ v.d[z] = 1; }); } }); });
+    ST.start = ""; ST.done = {}; save(); subs(); render(L.upd); el("plan").scrollIntoView();
+  });
+  el("b-cl").addEventListener("click", function(){ if (!confirm(L.clq)) return; var l = ST.lang; ST = fresh(); ST.lang = l; openK = ""; save(); paint(); window.scrollTo(0, 0); });
 }
+
+/* PDF: each A4 page is drawn on a canvas (so Hindi letters join correctly) and placed in a small PDF file made here. */
+function pages(P){
+  var L = t(), PW = 1240, PH = 1754, M = 84, out = [], g, y, F = 'Poppins,"Noto Sans Devanagari",sans-serif';
+  function add(){ var c = document.createElement("canvas"); c.width = PW; c.height = PH; g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, PW, PH); g.textBaseline = "alphabetic"; out.push(c); y = M; }
+  function font(s, w){ g.font = (w || 400) + " " + s + "px " + F; }
+  function wrap(s, mw){ var a = [], l = ""; String(s).split(" ").forEach(function(w){ var n = l ? l + " " + w : w; if (l && g.measureText(n).width > mw) { a.push(l); l = w; } else l = n; }); a.push(l); return a; }
+  function text(s, x, size, w, col, mw, lh){ font(size, w); g.fillStyle = col; wrap(s, mw).forEach(function(l){ y += lh; g.fillText(l, x, y); }); }
+  function need(h){ if (y + h > PH - 110) add(); }
+  function box(x, yy, on){ g.lineWidth = 3; g.strokeStyle = "#085041"; g.strokeRect(x, yy, 26, 26); if (on) { g.beginPath(); g.moveTo(x + 5, yy + 14); g.lineTo(x + 11, yy + 20); g.lineTo(x + 22, yy + 6); g.stroke(); } }
+  function head(s){ need(120); y += 30; text(s, M, 30, 700, "#085041", PW - 2 * M, 40); y += 14; }
+  add(); font(24, 600); g.fillStyle = "#334155"; g.fillText(L.name + ": ________________________________", M, y + 20); y += 40;
+  text(f(L.title, { e: eTitle() }), M, 42, 700, "#085041", PW - 2 * M, 56);
+  text(f(L.sub, { a: dShort(P.a), b: dFull(P.end), h: L.hr(P.hrs) }), M, 24, 400, "#475569", PW - 2 * M, 38);
+  head(L.mh);
+  P.ms.forEach(function(m, i){ need(50); var y0 = y; box(M, y0 + 10, ST.done["M" + i]); font(24, 600); g.fillStyle = "#085041"; g.fillText(dFull(m[1]), M + 46, y0 + 32); text(m[0], M + 330, 24, 400, "#1A1A2E", PW - 2 * M - 330, 32); y += 14; });
+  head(L.wh);
+  P.wk.forEach(function(w){
+    var X = M + 262, mw = PW - M - X - 46, h = 0; font(22, 400); w.m.forEach(function(m){ h += wrap(m.s, mw).length * 31 + 10; }); h = Math.max(h, 96) + 26; need(h);
+    var y0 = y; g.fillStyle = "#D1E8DF"; g.fillRect(M, y0, PW - 2 * M, 2);
+    font(25, 700); g.fillStyle = "#085041"; g.fillText(f(L.wk, { n: w.n }), M, y0 + 40); font(20, 600); g.fillStyle = "#334155"; g.fillText(rng(w.a, w.b), M, y0 + 70); y = y0 + 72; text(L.ph[w.p], M, 18, 400, "#64748B", 236, 26);
+    y = y0 + 12; w.m.forEach(function(m, i){ box(X, y + 7, ST.done[w.n + "." + i]); text(m.s, X + 46, 22, 400, "#1A1A2E", mw, 31); y += 10; });
+    y = y0 + h;
+  });
+  head(L.tth);
+  table(P, cur(P).p).forEach(function(r, i){ var s = r.join(", "), X = M + 220, h; font(22, 400); h = wrap(s, PW - M - X).length * 31 + 16; need(h); var y0 = y; font(22, 600); g.fillStyle = "#085041"; g.fillText(L.days[i], M, y0 + 31); text(s, X, 22, 400, "#1A1A2E", PW - M - X, 31); y = y0 + h; });
+  need(120); y += 10; text(L.ttn, M, 20, 400, "#475569", PW - 2 * M, 30);
+  out.forEach(function(c, i){ g = c.getContext("2d"); font(18, 400); g.fillStyle = "#64748B"; g.fillText("Pehchaan Careers · pehchaancareers.in", M, PH - 48); var s = f(L.page, { p: i + 1, n: out.length }); g.fillText(s, PW - M - g.measureText(s).width, PH - 48); });
+  return out;
+}
+function makePdf(cs){
+  var parts = [], len = 0, off = [], enc = new TextEncoder();
+  function put(x){ var b = typeof x === "string" ? enc.encode(x) : x; parts.push(b); len += b.length; }
+  function obj(n, s){ off[n] = len; put(n + " 0 obj\n" + s + "\nendobj\n"); }
+  put("%PDF-1.4\n"); obj(1, "<</Type/Catalog/Pages 2 0 R>>"); obj(2, "<</Type/Pages/Count " + cs.length + "/Kids[" + cs.map(function(c, i){ return (3 + i * 3) + " 0 R"; }).join(" ") + "]>>");
+  cs.forEach(function(c, i){
+    var n = 3 + i * 3, s = atob(c.toDataURL("image/jpeg", .85).split(",")[1]), b = new Uint8Array(s.length), q = "q 595 0 0 842 0 0 cm /I Do Q"; for (var j = 0; j < s.length; j++) b[j] = s.charCodeAt(j);
+    obj(n, "<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</XObject<</I " + (n + 2) + " 0 R>>>>/Contents " + (n + 1) + " 0 R>>"); obj(n + 1, "<</Length " + q.length + ">>stream\n" + q + "\nendstream");
+    off[n + 2] = len; put((n + 2) + " 0 obj\n<</Type/XObject/Subtype/Image/Width " + c.width + "/Height " + c.height + "/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length " + b.length + ">>stream\n"); put(b); put("\nendstream\nendobj\n");
+  });
+  var x = len, N = 3 + cs.length * 3; put("xref\n0 " + N + "\n0000000000 65535 f \n"); for (var k = 1; k < N; k++) put(("000000000" + off[k]).slice(-10) + " 00000 n \n"); put("trailer<</Size " + N + "/Root 1 0 R>>\nstartxref\n" + x + "\n%%EOF");
+  return new Blob(parts, { type: "application/pdf" });
+}
+function sharePdf(P){
+  var L = t(), m = el("p-msg"), b = el("b-pdf"), s = "पढ़ाई Aa"; m.textContent = L.pdfw; b.disabled = true;
+  Promise.all([400, 600, 700].map(function(w){ return document.fonts ? document.fonts.load(w + ' 24px Poppins', s) : 0; })).catch(function(){}).then(function(){
+    var blob = makePdf(pages(P)), name = "Pehchaan-study-plan.pdf", file = null; try { file = new File([blob], name, { type: "application/pdf" }); } catch (e) {}
+    function dl(){ var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){ URL.revokeObjectURL(a.href); }, 60000); m.textContent = L.pdfd; }
+    if (file && navigator.canShare && navigator.canShare({ files: [file] })) return navigator.share({ files: [file], title: f(L.title, { e: eTitle() }) }).then(function(){ m.textContent = ""; }, function(e){ if (e && e.name === "AbortError") m.textContent = ""; else dl(); });
+    dl();
+  }).catch(function(){ m.textContent = L.pdfe; }).then(function(){ b.disabled = false; });
+}
+
 document.querySelectorAll(".lang button").forEach(function(b){ b.addEventListener("click", function(){ ST.lang = b.dataset.l; save(); paint(); }); });
-el("f-exam").addEventListener("change", function(){
-  ST.exam = el("f-exam").value; var e = EX[ST.exam], d = DL[ST.exam];
-  ST.date = d && d.exam_start || ""; ST.sub = {}; ST.mine.forEach(function(k){ ST.sub[k] = { on: false, lv: 2 }; });
-  if (e) e[1].split(" ").filter(Boolean).forEach(function(k){ ST.sub[k] = { on: true, lv: 2 }; });
-  el("f-date").value = ST.date; note(); subs(); changed();
-});
+function choose(k){
+  ST.exam = k; ST.sub = {}; ST.date = ""; openK = ""; ST.mine.forEach(function(m){ ST.sub[m] = { on: false, lv: 2 }; });
+  var x = fam(), now = S.todayIST(); if (x) x.on.forEach(function(s){ ST.sub[s[0]] = { on: true, lv: 2 }; });
+  var c = (chances().c || []), ok = c.filter(function(z){ var e = S.iso(z.d.apply_end); return !z.est && !(e !== null && e < now); })[0] || c.filter(function(z){ return !z.est; })[0];
+  ST.att = ok ? ok.id : x ? "own" : ""; ST.start = ""; ST.done = {}; save(); paint();
+}
+el("f-exam").addEventListener("change", function(){ choose(el("f-exam").value); });
 el("f-date").addEventListener("change", function(){ ST.date = el("f-date").value; changed(); });
-["hw","hs"].forEach(function(k){ el("f-" + k).addEventListener("change", function(){ ST[k] = +el("f-" + k).value; changed(); }); });
-document.querySelectorAll("[data-d]").forEach(function(b){ b.addEventListener("click", function(){ ST.date = isoS(S.todayIST() + b.dataset.d * DAY); el("f-date").value = ST.date; changed(); }); });
-function addSub(){ var v = el("f-new").value.trim(); if (!v) return; if (subKeys().every(function(k){ return sName(k).toLowerCase() !== v.toLowerCase(); })) { ST.mine.push(v); ST.sub[v] = { on: true, lv: 2 }; } el("f-new").value = ""; subs(); changed(); }
+["hw","hs","buf"].forEach(function(k){ el("f-" + k).addEventListener("change", function(){ ST[k] = +el("f-" + k).value; changed(); }); });
+function addSub(){ var v = el("f-new").value.trim(); if (!v) return; if (subDefs().every(function(s){ return sName(s[0]).toLowerCase() !== v.toLowerCase(); })) { ST.mine.push(v); ST.sub[v] = { on: true, lv: 2 }; openK = v; } el("f-new").value = ""; subs(); changed(); }
 el("b-add").addEventListener("click", addSub); el("f-new").addEventListener("keydown", function(e){ if (e.key === "Enter") { e.preventDefault(); addSub(); } });
 window.addEventListener("beforeprint", function(){ document.querySelectorAll("details.mo").forEach(function(d){ d.open = true; }); });
 paint();
-fetch("../DB/pehchaan_deadlines.json", { cache: "no-store" }).then(function(r){ return r.json(); }).then(function(x){ (x.boards || []).forEach(function(d){ d.board = true; DL[d.id] = d; }); x.items.forEach(function(d){ DL[d.id] = d; }); paint(); }).catch(function(){});
+function get(u){ return fetch(u, { cache: "no-store" }).then(function(r){ return r.json(); }); }
+Promise.all([get("../DB/pehchaan_deadlines.json"), get("../DB/pehchaan_syllabus.json")]).then(function(x){
+  (x[0].boards || []).concat(x[0].items).forEach(function(d){ DL[d.id] = d; }); EX = x[1].exams; TP = x[1].topics;
+  var q = (/[?&]exam=(\w+)/.exec(location.search) || [])[1]; if (q && EX[q] && ST.exam !== q) choose(q);
+  else { if (ST.exam && ST.exam !== "other" && !EX[ST.exam]) ST.exam = ""; if (fam() && !ownDate() && !pick()) ST.att = ""; paint(); }
+}).catch(function(){});
 </script>
 <script src="../assets/pehchaan_whatsapp.js"></script>
 </body></html>

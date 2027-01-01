@@ -1,7 +1,7 @@
 {
   "meta": {
     "last_checked": "2026-12-30",
-    "note": "confidence: official = read on the authority's own website; reported = the authority's notice as reported by several news or exam sites; tentative = the authority itself calls the date tentative; awaited = not announced yet. Dates are ISO (YYYY-MM-DD). Finished items hide themselves."
+    "note": "confidence: official = read on the authority's own website; reported = the authority's notice as reported by several news or exam sites; tentative = the authority itself calls the date tentative; awaited = not announced yet. Dates are ISO (YYYY-MM-DD). Finished items hide themselves. The Study Calendar Maker uses these dates: when a new cycle is announced (for example CDS I 2028), add it here and add its id to that exam's attempts in DB/pehchaan_syllabus.json. Until then the tool shows an estimate."
   },
   "boards": [
     {"id": "cgb10", "name": "CG Board Class 10, 2027", "name_hi": "CG बोर्ड 10वीं, 2027", "exam_start": "2027-03-13", "exam_end": "2027-04-05", "confidence": "reported", "url": "https://cgbse.nic.in"},

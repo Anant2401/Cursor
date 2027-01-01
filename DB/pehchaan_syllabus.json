@@ -1,0 +1,2925 @@
+{
+ "meta": {
+  "last_checked": "2027-01-01",
+  "note": "Main topics for the Study Calendar Maker, [English, Hindi]. Grouped from official syllabi as reported by exam sites, and from CG Board 2026-27 chapter lists. A subject without a list lets the student add topics. Weights and marks are not included."
+ },
+ "exams": {
+  "cgb10": {
+   "group": "gb",
+   "en": "CG Board Class 10",
+   "hi": "CG बोर्ड 10वीं",
+   "attempts": [
+    "cgb10"
+   ],
+   "on": [
+    [
+     "hin",
+     "hin10"
+    ],
+    [
+     "eng",
+     "eng10"
+    ],
+    [
+     "san",
+     "san10"
+    ],
+    [
+     "mat",
+     "mat10"
+    ],
+    [
+     "sci",
+     "sci10"
+    ],
+    [
+     "sst",
+     "sst10"
+    ]
+   ],
+   "off": [],
+   "url": "https://cgbse.nic.in"
+  },
+  "cgb12": {
+   "group": "gb",
+   "en": "CG Board Class 12",
+   "hi": "CG बोर्ड 12वीं",
+   "attempts": [
+    "cgb12"
+   ],
+   "on": [],
+   "off": [
+    [
+     "hin"
+    ],
+    [
+     "eng",
+     "eng12"
+    ],
+    [
+     "phy",
+     "phy_ncert"
+    ],
+    [
+     "che",
+     "che_ncert"
+    ],
+    [
+     "mat",
+     "mat_ncert"
+    ],
+    [
+     "bio",
+     "bio_ncert"
+    ],
+    [
+     "acc",
+     "acc_ncert"
+    ],
+    [
+     "bst",
+     "bst_ncert"
+    ],
+    [
+     "eco"
+    ],
+    [
+     "his",
+     "his_ncert"
+    ],
+    [
+     "pol",
+     "pol_ncert"
+    ],
+    [
+     "geo",
+     "geo_ncert"
+    ],
+    [
+     "agr"
+    ]
+   ],
+   "url": "https://cgbse.nic.in",
+   "note_en": "For Accountancy, Business Studies, History, Political Science and Geography we show NCERT chapters. We could not check the CG Board list for these, so match them with your book.",
+   "note_hi": "अकाउंटेंसी, बिज़नेस स्टडीज़, इतिहास, राजनीति विज्ञान और भूगोल में NCERT के अध्याय दिए हैं। इनकी CG बोर्ड सूची हम जाँच नहीं पाए, इसलिए अपनी किताब से मिला लें।"
+  },
+  "cgpet": {
+   "group": "gc",
+   "en": "CG PET (engineering)",
+   "hi": "CG PET (इंजीनियरिंग)",
+   "attempts": [
+    "cgpet27"
+   ],
+   "on": [
+    [
+     "phy",
+     "phy_cg"
+    ],
+    [
+     "che",
+     "che_cg"
+    ],
+    [
+     "mat",
+     "mat_cg"
+    ]
+   ],
+   "off": [],
+   "url": "https://cgssb.cgstate.gov.in"
+  },
+  "cgppt": {
+   "group": "gc",
+   "en": "CG PPT (polytechnic)",
+   "hi": "CG PPT (पॉलिटेक्निक)",
+   "attempts": [
+    "cgppt27"
+   ],
+   "on": [
+    [
+     "sci",
+     "sci_ppt"
+    ],
+    [
+     "mat",
+     "mat_ppt"
+    ]
+   ],
+   "off": [],
+   "url": "https://cgssb.cgstate.gov.in"
+  },
+  "cgnursing": {
+   "group": "gc",
+   "en": "CG Pre B.Sc. Nursing",
+   "hi": "CG प्री बी.एससी. नर्सिंग",
+   "attempts": [
+    "cgnursing27"
+   ],
+   "on": [
+    [
+     "phy",
+     "phy_cg"
+    ],
+    [
+     "che",
+     "che_cg"
+    ],
+    [
+     "bio",
+     "bio_cg"
+    ],
+    [
+     "eng",
+     "eng_nur"
+    ],
+    [
+     "nap",
+     "nap"
+    ]
+   ],
+   "off": [],
+   "url": "https://cgssb.cgstate.gov.in"
+  },
+  "cgppht": {
+   "group": "gc",
+   "en": "CG PPHT (pharmacy)",
+   "hi": "CG PPHT (फ़ार्मेसी)",
+   "attempts": [
+    "cgppht27"
+   ],
+   "on": [
+    [
+     "phy",
+     "phy_cg"
+    ],
+    [
+     "che",
+     "che_cg"
+    ]
+   ],
+   "off": [
+    [
+     "mat",
+     "mat_cg"
+    ],
+    [
+     "bio",
+     "bio_cg"
+    ]
+   ],
+   "url": "https://cgssb.cgstate.gov.in",
+   "note_en": "Keep Maths or Biology, the one you choose in the form.",
+   "note_hi": "मैथ्स या बायोलॉजी में से वही रखें जो आप फ़ॉर्म में चुनेंगे।"
+  },
+  "cgpat": {
+   "group": "gc",
+   "en": "CG PAT / PVPT (agriculture, veterinary)",
+   "hi": "CG PAT / PVPT (कृषि, पशु चिकित्सा)",
+   "attempts": [
+    "cgpat27"
+   ],
+   "on": [
+    [
+     "phy",
+     "phy_cg"
+    ],
+    [
+     "che",
+     "che_cg"
+    ]
+   ],
+   "off": [
+    [
+     "bio",
+     "bio_cg"
+    ],
+    [
+     "mat",
+     "mat_cg"
+    ],
+    [
+     "agr"
+    ]
+   ],
+   "url": "https://cgssb.cgstate.gov.in",
+   "note_en": "PVPT uses Physics, Chemistry and Biology. For PAT, tick the subjects of the paper you choose in the form.",
+   "note_hi": "PVPT में फ़िज़िक्स, केमिस्ट्री और बायोलॉजी आते हैं। PAT के लिए वही विषय चुनें जो आपके पेपर में हैं।"
+  },
+  "neet": {
+   "group": "gn",
+   "en": "NEET UG",
+   "hi": "NEET UG",
+   "attempts": [
+    "neet27"
+   ],
+   "on": [
+    [
+     "phy",
+     "phy_nta"
+    ],
+    [
+     "che",
+     "che_nta"
+    ],
+    [
+     "bio",
+     "bio_neet"
+    ]
+   ],
+   "off": [],
+   "url": "https://neet.nta.nic.in",
+   "note_en": "The units are from the latest notified syllabus (2026). Check again when the 2027 bulletin comes.",
+   "note_hi": "ये यूनिट पिछले घोषित सिलेबस (2026) से हैं। 2027 का बुलेटिन आने पर फिर से मिला लें।"
+  },
+  "jee": {
+   "group": "gn",
+   "en": "JEE Main",
+   "hi": "JEE Main",
+   "attempts": [
+    "jee27s1",
+    "jee27s2"
+   ],
+   "on": [
+    [
+     "phy",
+     "phy_nta"
+    ],
+    [
+     "che",
+     "che_nta"
+    ],
+    [
+     "mat",
+     "mat_jee"
+    ]
+   ],
+   "off": [],
+   "url": "https://jeemain.nta.nic.in"
+  },
+  "cuet": {
+   "group": "gn",
+   "en": "CUET UG",
+   "hi": "CUET UG",
+   "attempts": [
+    "cuet27"
+   ],
+   "on": [
+    [
+     "lan"
+    ],
+    [
+     "dom"
+    ]
+   ],
+   "off": [
+    [
+     "gt",
+     "gt_cuet"
+    ]
+   ],
+   "url": "https://cuet.nta.nic.in",
+   "note_en": "Your subjects depend on your course and university. Add your own subjects and topics below.",
+   "note_hi": "आपके विषय कोर्स और विश्वविद्यालय पर निर्भर हैं। नीचे अपने विषय और टॉपिक जोड़ें।"
+  },
+  "gate": {
+   "group": "gn",
+   "en": "GATE",
+   "hi": "GATE",
+   "attempts": [
+    "gate27"
+   ],
+   "on": [
+    [
+     "dom"
+    ],
+    [
+     "mat"
+    ],
+    [
+     "apt"
+    ]
+   ],
+   "off": [],
+   "url": "https://gate2027.iitm.ac.in",
+   "note_en": "The syllabus depends on your branch. Add your branch topics under Main subject.",
+   "note_hi": "सिलेबस आपकी ब्रांच पर निर्भर है। मुख्य विषय में अपनी ब्रांच के टॉपिक जोड़ें।"
+  },
+  "cgpsc": {
+   "group": "gg",
+   "en": "CGPSC State Service (Prelims)",
+   "hi": "CGPSC राज्य सेवा (प्रारंभिक)",
+   "attempts": [
+    "cgpsc26"
+   ],
+   "on": [
+    [
+     "gs",
+     "gs_cgpsc"
+    ],
+    [
+     "cgk",
+     "cgk"
+    ],
+    [
+     "csat",
+     "csat_cg"
+    ]
+   ],
+   "off": [],
+   "url": "https://psc.cg.gov.in"
+  },
+  "upsc": {
+   "group": "gg",
+   "en": "UPSC Civil Services (Prelims)",
+   "hi": "UPSC सिविल सेवा (प्रारंभिक)",
+   "attempts": [
+    "upsc27"
+   ],
+   "on": [
+    [
+     "gs",
+     "gs_upsc"
+    ],
+    [
+     "csat",
+     "csat"
+    ]
+   ],
+   "off": [],
+   "url": "https://upsc.gov.in"
+  },
+  "ssc": {
+   "group": "gg",
+   "en": "SSC CGL, CHSL and MTS",
+   "hi": "SSC CGL, CHSL और MTS",
+   "attempts": [
+    "ssc27"
+   ],
+   "on": [
+    [
+     "mat",
+     "mat_ssc"
+    ],
+    [
+     "rea",
+     "rea"
+    ],
+    [
+     "eng",
+     "eng_def"
+    ],
+    [
+     "gk",
+     "gk_ssc"
+    ]
+   ],
+   "off": [],
+   "url": "https://ssc.gov.in"
+  },
+  "nda": {
+   "group": "gg",
+   "en": "NDA and NA",
+   "hi": "NDA और NA",
+   "attempts": [
+    "nda27_1",
+    "nda27_2"
+   ],
+   "on": [
+    [
+     "mat",
+     "mat_nda"
+    ],
+    [
+     "eng",
+     "eng_def"
+    ],
+    [
+     "gk",
+     "gk_nda"
+    ]
+   ],
+   "off": [],
+   "url": "https://upsc.gov.in"
+  },
+  "cds": {
+   "group": "gg",
+   "en": "CDS",
+   "hi": "CDS",
+   "attempts": [
+    "cds27_1",
+    "cds27_2"
+   ],
+   "on": [
+    [
+     "eng",
+     "eng_def"
+    ],
+    [
+     "gk",
+     "gk_cds"
+    ],
+    [
+     "mat",
+     "mat_cds"
+    ]
+   ],
+   "off": [],
+   "url": "https://upsc.gov.in",
+   "note_en": "Only for OTA? Then untick Maths. OTA has English and General Knowledge.",
+   "note_hi": "सिर्फ़ OTA के लिए? तो मैथ्स हटा दें। OTA में अंग्रेज़ी और सामान्य ज्ञान ही होते हैं।"
+  },
+  "capf": {
+   "group": "gg",
+   "en": "UPSC CAPF Assistant Commandant",
+   "hi": "UPSC CAPF असिस्टेंट कमांडेंट",
+   "attempts": [
+    "capf27"
+   ],
+   "on": [
+    [
+     "apt",
+     "gma_capf"
+    ],
+    [
+     "gs",
+     "gs_capf"
+    ],
+    [
+     "ess",
+     "ess"
+    ]
+   ],
+   "off": [],
+   "url": "https://upsc.gov.in"
+  },
+  "cgbed": {
+   "group": "gt",
+   "en": "CG Pre B.Ed.",
+   "hi": "CG प्री बी.एड.",
+   "attempts": [
+    "cgbed27"
+   ],
+   "on": [
+    [
+     "rea",
+     "rea"
+    ],
+    [
+     "gk",
+     "gk_edu"
+    ],
+    [
+     "tap",
+     "tap"
+    ],
+    [
+     "hin",
+     "hin_edu"
+    ],
+    [
+     "eng",
+     "eng_edu"
+    ]
+   ],
+   "off": [],
+   "url": "https://cgssb.cgstate.gov.in"
+  },
+  "cgdeled": {
+   "group": "gt",
+   "en": "CG Pre D.El.Ed.",
+   "hi": "CG प्री डी.एल.एड.",
+   "attempts": [
+    "cgdeled27"
+   ],
+   "on": [
+    [
+     "rea",
+     "rea"
+    ],
+    [
+     "gk",
+     "gk_edu"
+    ],
+    [
+     "tap",
+     "tap"
+    ],
+    [
+     "hin",
+     "hin_edu"
+    ],
+    [
+     "eng",
+     "eng_edu"
+    ]
+   ],
+   "off": [],
+   "url": "https://cgssb.cgstate.gov.in"
+  },
+  "cgtet": {
+   "group": "gt",
+   "en": "CG TET",
+   "hi": "CG TET",
+   "attempts": [
+    "cgtet27"
+   ],
+   "on": [
+    [
+     "cdp",
+     "cdp"
+    ],
+    [
+     "hin",
+     "lan_tet"
+    ],
+    [
+     "eng",
+     "lan_tet"
+    ]
+   ],
+   "off": [
+    [
+     "mat"
+    ],
+    [
+     "evs"
+    ],
+    [
+     "sci"
+    ],
+    [
+     "sst"
+    ]
+   ],
+   "url": "https://cgssb.cgstate.gov.in",
+   "note_en": "Paper 1 (Classes 1 to 5) has Maths and Environment studies. Paper 2 (Classes 6 to 8) has Maths and Science, or Social Science.",
+   "note_hi": "पेपर 1 (कक्षा 1 से 5) में मैथ्स और पर्यावरण अध्ययन हैं। पेपर 2 (कक्षा 6 से 8) में मैथ्स और विज्ञान, या सामाजिक विज्ञान।"
+  },
+  "ctet": {
+   "group": "gt",
+   "en": "CTET",
+   "hi": "CTET",
+   "attempts": [
+    "ctet27"
+   ],
+   "on": [
+    [
+     "cdp",
+     "cdp"
+    ],
+    [
+     "lan",
+     "lan_tet"
+    ],
+    [
+     "eng",
+     "lan_tet"
+    ]
+   ],
+   "off": [
+    [
+     "mat"
+    ],
+    [
+     "evs"
+    ],
+    [
+     "sci"
+    ],
+    [
+     "sst"
+    ]
+   ],
+   "url": "https://ctet.nic.in",
+   "note_en": "Paper 1 (Classes 1 to 5) has Maths and Environment studies. Paper 2 (Classes 6 to 8) has Maths and Science, or Social Science.",
+   "note_hi": "पेपर 1 (कक्षा 1 से 5) में मैथ्स और पर्यावरण अध्ययन हैं। पेपर 2 (कक्षा 6 से 8) में मैथ्स और विज्ञान, या सामाजिक विज्ञान।"
+  }
+ },
+ "topics": {
+  "phy_ncert": [
+   [
+    "Electric Charges and Fields",
+    "वैद्युत आवेश तथा क्षेत्र"
+   ],
+   [
+    "Electrostatic Potential and Capacitance",
+    "स्थिरवैद्युत विभव तथा धारिता"
+   ],
+   [
+    "Current Electricity",
+    "विद्युत धारा"
+   ],
+   [
+    "Moving Charges and Magnetism",
+    "गतिमान आवेश और चुंबकत्व"
+   ],
+   [
+    "Magnetism and Matter",
+    "चुंबकत्व एवं द्रव्य"
+   ],
+   [
+    "Electromagnetic Induction",
+    "वैद्युतचुंबकीय प्रेरण"
+   ],
+   [
+    "Alternating Current",
+    "प्रत्यावर्ती धारा"
+   ],
+   [
+    "Electromagnetic Waves",
+    "वैद्युतचुंबकीय तरंगें"
+   ],
+   [
+    "Ray Optics and Optical Instruments",
+    "किरण प्रकाशिकी एवं प्रकाशिक यंत्र"
+   ],
+   [
+    "Wave Optics",
+    "तरंग प्रकाशिकी"
+   ],
+   [
+    "Dual Nature of Radiation and Matter",
+    "विकिरण तथा द्रव्य की द्वैत प्रकृति"
+   ],
+   [
+    "Atoms",
+    "परमाणु"
+   ],
+   [
+    "Nuclei",
+    "नाभिक"
+   ],
+   [
+    "Semiconductor Electronics",
+    "अर्धचालक इलेक्ट्रॉनिकी"
+   ]
+  ],
+  "che_ncert": [
+   [
+    "Solutions",
+    "विलयन"
+   ],
+   [
+    "Electrochemistry",
+    "वैद्युतरसायन"
+   ],
+   [
+    "Chemical Kinetics",
+    "रासायनिक बलगतिकी"
+   ],
+   [
+    "d- and f-Block Elements",
+    "d एवं f ब्लॉक के तत्व"
+   ],
+   [
+    "Coordination Compounds",
+    "उपसहसंयोजन यौगिक"
+   ],
+   [
+    "Haloalkanes and Haloarenes",
+    "हैलोऐल्केन तथा हैलोऐरीन"
+   ],
+   [
+    "Alcohols, Phenols and Ethers",
+    "ऐल्कोहॉल, फ़ीनॉल एवं ईथर"
+   ],
+   [
+    "Aldehydes, Ketones and Carboxylic Acids",
+    "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल"
+   ],
+   [
+    "Amines",
+    "ऐमीन"
+   ],
+   [
+    "Biomolecules",
+    "जैव अणु"
+   ]
+  ],
+  "mat_ncert": [
+   [
+    "Relations and Functions",
+    "संबंध एवं फलन"
+   ],
+   [
+    "Inverse Trigonometric Functions",
+    "प्रतिलोम त्रिकोणमितीय फलन"
+   ],
+   [
+    "Matrices",
+    "आव्यूह"
+   ],
+   [
+    "Determinants",
+    "सारणिक"
+   ],
+   [
+    "Continuity and Differentiability",
+    "सांतत्य तथा अवकलनीयता"
+   ],
+   [
+    "Applications of Derivatives",
+    "अवकलज के अनुप्रयोग"
+   ],
+   [
+    "Integrals",
+    "समाकलन"
+   ],
+   [
+    "Applications of Integrals",
+    "समाकलनों के अनुप्रयोग"
+   ],
+   [
+    "Differential Equations",
+    "अवकल समीकरण"
+   ],
+   [
+    "Vector Algebra",
+    "सदिश बीजगणित"
+   ],
+   [
+    "Three-Dimensional Geometry",
+    "त्रि-विमीय ज्यामिति"
+   ],
+   [
+    "Linear Programming",
+    "रैखिक प्रोग्रामन"
+   ],
+   [
+    "Probability",
+    "प्रायिकता"
+   ]
+  ],
+  "bio_ncert": [
+   [
+    "Sexual Reproduction in Flowering Plants",
+    "पुष्पी पादपों में लैंगिक प्रजनन"
+   ],
+   [
+    "Human Reproduction",
+    "मानव जनन"
+   ],
+   [
+    "Reproductive Health",
+    "जनन स्वास्थ्य"
+   ],
+   [
+    "Principles of Inheritance and Variation",
+    "वंशागति तथा विविधता के सिद्धांत"
+   ],
+   [
+    "Molecular Basis of Inheritance",
+    "वंशागति के आणविक आधार"
+   ],
+   [
+    "Evolution",
+    "विकास"
+   ],
+   [
+    "Human Health and Diseases",
+    "मानव स्वास्थ्य तथा रोग"
+   ],
+   [
+    "Microbes in Human Welfare",
+    "मानव कल्याण में सूक्ष्मजीव"
+   ],
+   [
+    "Biotechnology: Principles and Processes",
+    "जैव प्रौद्योगिकी: सिद्धांत व प्रक्रम"
+   ],
+   [
+    "Biotechnology and its Applications",
+    "जैव प्रौद्योगिकी एवं उसके उपयोग"
+   ],
+   [
+    "Organisms and Populations",
+    "जीव और समष्टियाँ"
+   ],
+   [
+    "Ecosystem",
+    "पारितंत्र"
+   ],
+   [
+    "Biodiversity and Conservation",
+    "जैव विविधता एवं संरक्षण"
+   ]
+  ],
+  "eng12": [
+   [
+    "Reading: unseen passages",
+    "पढ़ना: अपठित गद्यांश"
+   ],
+   [
+    "Note making and summary",
+    "नोट बनाना और सारांश"
+   ],
+   [
+    "Grammar: voice, narration, clauses",
+    "ग्रामर: वॉइस, नैरेशन, क्लॉज़"
+   ],
+   [
+    "Notice and advertisement writing",
+    "नोटिस और विज्ञापन लेखन"
+   ],
+   [
+    "Letter writing",
+    "पत्र लेखन"
+   ],
+   [
+    "Article and report writing",
+    "लेख और रिपोर्ट लेखन"
+   ],
+   [
+    "Flamingo: The Last Lesson, Lost Spring",
+    "Flamingo: The Last Lesson, Lost Spring"
+   ],
+   [
+    "Flamingo: Deep Water, The Rattrap",
+    "Flamingo: Deep Water, The Rattrap"
+   ],
+   [
+    "Flamingo: Indigo, Poets and Pancakes",
+    "Flamingo: Indigo, Poets and Pancakes"
+   ],
+   [
+    "Flamingo: The Interview, Going Places",
+    "Flamingo: The Interview, Going Places"
+   ],
+   [
+    "Flamingo poems: My Mother at Sixty-six, Keeping Quiet",
+    "Flamingo poems: My Mother at Sixty-six, Keeping Quiet"
+   ],
+   [
+    "Flamingo poems: A Thing of Beauty, A Roadside Stand, Aunt Jennifer's Tigers",
+    "Flamingo poems: A Thing of Beauty, A Roadside Stand, Aunt Jennifer's Tigers"
+   ],
+   [
+    "Vistas: The Third Level, The Tiger King",
+    "Vistas: The Third Level, The Tiger King"
+   ],
+   [
+    "Vistas: Journey to the End of the Earth, The Enemy",
+    "Vistas: Journey to the End of the Earth, The Enemy"
+   ],
+   [
+    "Vistas: Memories of Childhood",
+    "Vistas: Memories of Childhood"
+   ]
+  ],
+  "acc_ncert": [
+   [
+    "Partnership: basic concepts",
+    "साझेदारी लेखांकन: आधारभूत अवधारणाएँ"
+   ],
+   [
+    "Admission of a partner",
+    "साझेदार का प्रवेश"
+   ],
+   [
+    "Retirement or death of a partner",
+    "साझेदार की सेवानिवृत्ति या मृत्यु"
+   ],
+   [
+    "Dissolution of a partnership firm",
+    "साझेदारी फ़र्म का विघटन"
+   ],
+   [
+    "Accounting for share capital",
+    "अंश पूँजी का लेखांकन"
+   ],
+   [
+    "Issue and redemption of debentures",
+    "ऋणपत्रों का निर्गम एवं मोचन"
+   ],
+   [
+    "Financial statements of a company",
+    "कंपनी के वित्तीय विवरण"
+   ],
+   [
+    "Analysis of financial statements",
+    "वित्तीय विवरणों का विश्लेषण"
+   ],
+   [
+    "Accounting ratios",
+    "लेखांकन अनुपात"
+   ],
+   [
+    "Cash flow statement",
+    "रोकड़ प्रवाह विवरण"
+   ]
+  ],
+  "bst_ncert": [
+   [
+    "Nature and significance of management",
+    "प्रबंध की प्रकृति एवं महत्व"
+   ],
+   [
+    "Principles of management",
+    "प्रबंध के सिद्धांत"
+   ],
+   [
+    "Business environment",
+    "व्यावसायिक पर्यावरण"
+   ],
+   [
+    "Planning",
+    "नियोजन"
+   ],
+   [
+    "Organising",
+    "संगठन"
+   ],
+   [
+    "Staffing",
+    "नियुक्तिकरण"
+   ],
+   [
+    "Directing",
+    "निर्देशन"
+   ],
+   [
+    "Controlling",
+    "नियंत्रण"
+   ],
+   [
+    "Financial management",
+    "वित्तीय प्रबंध"
+   ],
+   [
+    "Financial markets",
+    "वित्तीय बाज़ार"
+   ],
+   [
+    "Marketing",
+    "विपणन"
+   ],
+   [
+    "Consumer protection",
+    "उपभोक्ता संरक्षण"
+   ]
+  ],
+  "his_ncert": [
+   [
+    "Bricks, Beads and Bones (Harappa)",
+    "ईंटें, मनके तथा अस्थियाँ (हड़प्पा)"
+   ],
+   [
+    "Kings, Farmers and Towns",
+    "राजा, किसान और नगर"
+   ],
+   [
+    "Kinship, Caste and Class",
+    "बंधुत्व, जाति तथा वर्ग"
+   ],
+   [
+    "Thinkers, Beliefs and Buildings",
+    "विचारक, विश्वास और इमारतें"
+   ],
+   [
+    "Through the Eyes of Travellers",
+    "यात्रियों के नज़रिए"
+   ],
+   [
+    "Bhakti-Sufi Traditions",
+    "भक्ति-सूफ़ी परंपराएँ"
+   ],
+   [
+    "Vijayanagara",
+    "विजयनगर"
+   ],
+   [
+    "Peasants, Zamindars and the State",
+    "किसान, ज़मींदार और राज्य"
+   ],
+   [
+    "Colonialism and the Countryside",
+    "उपनिवेशवाद और देहात"
+   ],
+   [
+    "Rebels and the Raj (1857)",
+    "विद्रोही और राज (1857)"
+   ],
+   [
+    "Mahatma Gandhi and the Nationalist Movement",
+    "महात्मा गांधी और राष्ट्रीय आंदोलन"
+   ],
+   [
+    "Framing the Constitution",
+    "संविधान का निर्माण"
+   ]
+  ],
+  "pol_ncert": [
+   [
+    "The End of Bipolarity",
+    "दो ध्रुवीयता का अंत"
+   ],
+   [
+    "Contemporary Centres of Power",
+    "सत्ता के समकालीन केंद्र"
+   ],
+   [
+    "Contemporary South Asia",
+    "समकालीन दक्षिण एशिया"
+   ],
+   [
+    "International Organisations",
+    "अंतर्राष्ट्रीय संगठन"
+   ],
+   [
+    "Security in the Contemporary World",
+    "समकालीन विश्व में सुरक्षा"
+   ],
+   [
+    "Environment and Natural Resources",
+    "पर्यावरण और प्राकृतिक संसाधन"
+   ],
+   [
+    "Globalisation",
+    "वैश्वीकरण"
+   ],
+   [
+    "Challenges of Nation Building",
+    "राष्ट्र निर्माण की चुनौतियाँ"
+   ],
+   [
+    "Era of One-Party Dominance",
+    "एक दल के प्रभुत्व का दौर"
+   ],
+   [
+    "Politics of Planned Development",
+    "नियोजित विकास की राजनीति"
+   ],
+   [
+    "India's External Relations",
+    "भारत के विदेश संबंध"
+   ],
+   [
+    "Challenges to the Congress System",
+    "कांग्रेस प्रणाली: चुनौतियाँ और पुनर्स्थापना"
+   ],
+   [
+    "The Crisis of Democratic Order",
+    "लोकतांत्रिक व्यवस्था का संकट"
+   ],
+   [
+    "Regional Aspirations",
+    "क्षेत्रीय आकांक्षाएँ"
+   ],
+   [
+    "Recent Developments in Indian Politics",
+    "भारतीय राजनीति: नए बदलाव"
+   ]
+  ],
+  "geo_ncert": [
+   [
+    "Human geography: nature and scope",
+    "मानव भूगोल: प्रकृति एवं विषय क्षेत्र"
+   ],
+   [
+    "World population",
+    "विश्व जनसंख्या"
+   ],
+   [
+    "Human development",
+    "मानव विकास"
+   ],
+   [
+    "Primary activities",
+    "प्राथमिक क्रियाएँ"
+   ],
+   [
+    "Secondary activities",
+    "द्वितीयक क्रियाएँ"
+   ],
+   [
+    "Tertiary and quaternary activities",
+    "तृतीयक और चतुर्थ क्रियाकलाप"
+   ],
+   [
+    "World transport and communication",
+    "विश्व परिवहन एवं संचार"
+   ],
+   [
+    "World trade",
+    "अंतर्राष्ट्रीय व्यापार"
+   ],
+   [
+    "India: population",
+    "भारत: जनसंख्या"
+   ],
+   [
+    "India: human settlements",
+    "भारत: मानव बस्तियाँ"
+   ],
+   [
+    "India: land resources and agriculture",
+    "भारत: भूसंसाधन तथा कृषि"
+   ],
+   [
+    "India: water resources",
+    "भारत: जल संसाधन"
+   ],
+   [
+    "India: mineral and energy resources",
+    "भारत: खनिज तथा ऊर्जा संसाधन"
+   ],
+   [
+    "India: planning and sustainable development",
+    "भारत: नियोजन और सतत पोषणीय विकास"
+   ],
+   [
+    "India: transport and communication",
+    "भारत: परिवहन तथा संचार"
+   ],
+   [
+    "India: international trade",
+    "भारत: अंतर्राष्ट्रीय व्यापार"
+   ],
+   [
+    "India: selected issues and problems",
+    "भारत: चयनित मुद्दे और समस्याएँ"
+   ]
+  ],
+  "mat10": [
+   [
+    "Polynomials",
+    "बहुपद"
+   ],
+   [
+    "Linear equations in two variables",
+    "दो चरों वाले रैखिक समीकरण"
+   ],
+   [
+    "Equations in one variable",
+    "एक चर वाले समीकरण"
+   ],
+   [
+    "Arithmetic progression",
+    "समान्तर श्रेणी"
+   ],
+   [
+    "Ratio and proportion",
+    "अनुपात और समानुपात"
+   ],
+   [
+    "Coordinate geometry",
+    "निर्देशांक ज्यामिति"
+   ],
+   [
+    "Graphs",
+    "ग्राफ"
+   ],
+   [
+    "Banking and taxation",
+    "बैंकिंग और कराधान"
+   ],
+   [
+    "Trigonometric equations and identities",
+    "त्रिकोणमितीय समीकरण एवं सर्वसमिकाएँ"
+   ],
+   [
+    "Heights and distances",
+    "ऊँचाई और दूरी"
+   ],
+   [
+    "Similarity in geometric shapes",
+    "ज्यामितीय आकृतियों में समरूपता"
+   ],
+   [
+    "Circles and tangents",
+    "वृत्त और स्पर्श रेखाएँ"
+   ],
+   [
+    "Geometric constructions",
+    "ज्यामितीय रचनाएँ"
+   ],
+   [
+    "Proof of mathematical statements",
+    "गणितीय कथनों का प्रमाण"
+   ],
+   [
+    "Surface area and volume of solids",
+    "ठोस आकृतियों का पृष्ठीय क्षेत्रफल और आयतन"
+   ],
+   [
+    "Data analysis",
+    "आँकड़ों का विश्लेषण"
+   ]
+  ],
+  "sci10": [
+   [
+    "Chemical reactions and equations",
+    "रासायनिक अभिक्रियाएँ एवं समीकरण"
+   ],
+   [
+    "Acids, bases and salts",
+    "अम्ल, क्षार एवं लवण"
+   ],
+   [
+    "Metals and non-metals",
+    "धातु एवं अधातु"
+   ],
+   [
+    "Carbon compounds",
+    "कार्बन यौगिक"
+   ],
+   [
+    "Periodic classification of elements",
+    "तत्वों का आवर्त वर्गीकरण"
+   ],
+   [
+    "Life processes",
+    "जीवन प्रक्रियाएँ"
+   ],
+   [
+    "Control and coordination",
+    "नियंत्रण एवं समन्वय"
+   ],
+   [
+    "Reproduction",
+    "जनन"
+   ],
+   [
+    "Heredity and evolution",
+    "आनुवंशिकता एवं जैव विकास"
+   ],
+   [
+    "Light",
+    "प्रकाश"
+   ],
+   [
+    "Human eye and optical instruments",
+    "मानव नेत्र एवं प्रकाशीय यंत्र"
+   ],
+   [
+    "Electricity",
+    "विद्युत"
+   ],
+   [
+    "Magnetic effects of current",
+    "विद्युत धारा के चुंबकीय प्रभाव"
+   ],
+   [
+    "Sources of energy",
+    "ऊर्जा के स्रोत"
+   ],
+   [
+    "Our environment",
+    "हमारा पर्यावरण"
+   ],
+   [
+    "Managing natural resources",
+    "प्राकृतिक संसाधनों का सतत प्रबंधन"
+   ]
+  ],
+  "sst10": [
+   [
+    "History: nationalism and related events",
+    "इतिहास: राष्ट्रवाद और संबंधित घटनाक्रम"
+   ],
+   [
+    "History: Indian national movement",
+    "इतिहास: भारतीय राष्ट्रीय आंदोलन"
+   ],
+   [
+    "History: industrialisation",
+    "इतिहास: औद्योगीकरण"
+   ],
+   [
+    "History: globalisation and related events",
+    "इतिहास: वैश्वीकरण और संबंधित घटनाक्रम"
+   ],
+   [
+    "Geography: resources and their use",
+    "भूगोल: संसाधन और उनका उपयोग"
+   ],
+   [
+    "Geography: agriculture",
+    "भूगोल: कृषि"
+   ],
+   [
+    "Geography: manufacturing",
+    "भूगोल: विनिर्माण उद्योग"
+   ],
+   [
+    "Geography: transport and communication",
+    "भूगोल: परिवहन और संचार"
+   ],
+   [
+    "Geography: maps",
+    "भूगोल: मानचित्र"
+   ],
+   [
+    "Civics: power sharing",
+    "राजनीति: सत्ता की साझेदारी"
+   ],
+   [
+    "Civics: federalism",
+    "राजनीति: संघवाद"
+   ],
+   [
+    "Civics: democracy",
+    "राजनीति: लोकतंत्र"
+   ],
+   [
+    "Civics: political parties",
+    "राजनीति: राजनीतिक दल"
+   ],
+   [
+    "Civics: outcomes and challenges of democracy",
+    "राजनीति: लोकतंत्र के परिणाम एवं चुनौतियाँ"
+   ],
+   [
+    "Economics: development",
+    "अर्थशास्त्र: विकास"
+   ],
+   [
+    "Economics: sectors of the economy",
+    "अर्थशास्त्र: अर्थव्यवस्था के क्षेत्र"
+   ],
+   [
+    "Economics: money and credit",
+    "अर्थशास्त्र: मुद्रा और साख"
+   ],
+   [
+    "Economics: globalisation",
+    "अर्थशास्त्र: वैश्वीकरण"
+   ],
+   [
+    "Economics: consumer topics",
+    "अर्थशास्त्र: उपभोक्ता संबंधी विषय"
+   ]
+  ],
+  "eng10": [
+   [
+    "Patriotism",
+    "Patriotism"
+   ],
+   [
+    "How the Little Kite Learned to Fly",
+    "How the Little Kite Learned to Fly"
+   ],
+   [
+    "A Great Moment for All Those Children",
+    "A Great Moment for All Those Children"
+   ],
+   [
+    "The Never-Never Nest",
+    "The Never-Never Nest"
+   ],
+   [
+    "Excuses, Excuses and Excuses",
+    "Excuses, Excuses and Excuses"
+   ],
+   [
+    "Uncle Podger Hangs a Picture",
+    "Uncle Podger Hangs a Picture"
+   ],
+   [
+    "The Girl Who Asked Why",
+    "The Girl Who Asked Why"
+   ],
+   [
+    "Including All My Friends",
+    "Including All My Friends"
+   ],
+   [
+    "An Open Letter to the Teacher from a Child with Autism",
+    "An Open Letter to the Teacher from a Child with Autism"
+   ],
+   [
+    "Swami is Expelled from School",
+    "Swami is Expelled from School"
+   ],
+   [
+    "About Me",
+    "About Me"
+   ],
+   [
+    "Daddy's Enduring Script",
+    "Daddy's Enduring Script"
+   ],
+   [
+    "Swiss Family Robinson",
+    "Swiss Family Robinson"
+   ],
+   [
+    "Sumba's Adventure",
+    "Sumba's Adventure"
+   ],
+   [
+    "Adventures of Ibn Battuta",
+    "Adventures of Ibn Battuta"
+   ]
+  ],
+  "hin10": [
+   [
+    "चंद्रगहना से लौटती बेर",
+    "चंद्रगहना से लौटती बेर"
+   ],
+   [
+    "नर्मदा का उद्गम अमरकंटक",
+    "नर्मदा का उद्गम अमरकंटक"
+   ],
+   [
+    "बादल को घिरते देखा है",
+    "बादल को घिरते देखा है"
+   ],
+   [
+    "मैं मजदूर हूँ",
+    "मैं मजदूर हूँ"
+   ],
+   [
+    "जनतंत्र का जन्म",
+    "जनतंत्र का जन्म"
+   ],
+   [
+    "अपनी अपनी बीमारी",
+    "अपनी अपनी बीमारी"
+   ],
+   [
+    "माटीवाली",
+    "माटीवाली"
+   ],
+   [
+    "कन्यादान",
+    "कन्यादान"
+   ],
+   [
+    "घीसा",
+    "घीसा"
+   ],
+   [
+    "पुरस्कार",
+    "पुरस्कार"
+   ],
+   [
+    "अमर शहीद वीरनारायण सिंह",
+    "अमर शहीद वीरनारायण सिंह"
+   ],
+   [
+    "गृह प्रवेश",
+    "गृह प्रवेश"
+   ],
+   [
+    "छत्तीसगढ़ की लोककलाएँ",
+    "छत्तीसगढ़ की लोककलाएँ"
+   ],
+   [
+    "ये जिनगी फेर चमक जाए",
+    "ये जिनगी फेर चमक जाए"
+   ],
+   [
+    "मरिया",
+    "मरिया"
+   ],
+   [
+    "शील के बरवै छंद",
+    "शील के बरवै छंद"
+   ],
+   [
+    "जीवन का झरना",
+    "जीवन का झरना"
+   ],
+   [
+    "एक था पेड़ और एक था ठूँठ",
+    "एक था पेड़ और एक था ठूँठ"
+   ],
+   [
+    "साध",
+    "साध"
+   ],
+   [
+    "मध्ययुगीन काव्य: मीराबाई, संत दादू दयाल",
+    "मध्ययुगीन काव्य: मीराबाई, संत दादू दयाल"
+   ],
+   [
+    "मैं लेखक कैसे बना",
+    "मैं लेखक कैसे बना"
+   ],
+   [
+    "जेबकतरा",
+    "जेबकतरा"
+   ],
+   [
+    "गोधूलि",
+    "गोधूलि"
+   ],
+   [
+    "हिंदी साहित्य का इतिहास",
+    "हिंदी साहित्य का इतिहास"
+   ]
+  ],
+  "san10": [
+   [
+    "लोष्ठशृगालयोः मित्रता",
+    "लोष्ठशृगालयोः मित्रता"
+   ],
+   [
+    "क्रियाकारक-कुतूहलम्",
+    "क्रियाकारक-कुतूहलम्"
+   ],
+   [
+    "बिलासा",
+    "बिलासा"
+   ],
+   [
+    "यक्ष-युधिष्ठिर-संवादः",
+    "यक्ष-युधिष्ठिर-संवादः"
+   ],
+   [
+    "प्राणेभ्योऽपि प्रियः सुहृद्",
+    "प्राणेभ्योऽपि प्रियः सुहृद्"
+   ],
+   [
+    "सुभाषितानि",
+    "सुभाषितानि"
+   ],
+   [
+    "स्वामी आत्मानन्दः",
+    "स्वामी आत्मानन्दः"
+   ],
+   [
+    "ओदनं सूक्तम्",
+    "ओदनं सूक्तम्"
+   ],
+   [
+    "परिवारः लघु एव वरम्",
+    "परिवारः लघु एव वरम्"
+   ],
+   [
+    "विचित्रः साक्षी",
+    "विचित्रः साक्षी"
+   ],
+   [
+    "हेमन्त-वर्णनम्",
+    "हेमन्त-वर्णनम्"
+   ],
+   [
+    "यात्रा मङ्गलम्प्रति",
+    "यात्रा मङ्गलम्प्रति"
+   ],
+   [
+    "व्याकरण खण्ड",
+    "व्याकरण खण्ड"
+   ]
+  ],
+  "phy_cg": [
+   [
+    "Measurement: units and dimensions",
+    "मापन: मात्रक और विमाएँ"
+   ],
+   [
+    "Kinematics",
+    "गतिकी"
+   ],
+   [
+    "Laws of motion and friction",
+    "गति के नियम और घर्षण"
+   ],
+   [
+    "Work, energy and power",
+    "कार्य, ऊर्जा और शक्ति"
+   ],
+   [
+    "Rotational motion",
+    "घूर्णन गति"
+   ],
+   [
+    "Gravitation and satellites",
+    "गुरुत्वाकर्षण और उपग्रह"
+   ],
+   [
+    "Properties of solids and fluids",
+    "ठोस और तरल के गुण"
+   ],
+   [
+    "Heat and thermodynamics",
+    "ऊष्मा और ऊष्मागतिकी"
+   ],
+   [
+    "Oscillations and waves",
+    "दोलन और तरंगें"
+   ],
+   [
+    "Optics",
+    "प्रकाशिकी"
+   ],
+   [
+    "Electrostatics and capacitors",
+    "स्थिरवैद्युतिकी और संधारित्र"
+   ],
+   [
+    "Current electricity",
+    "विद्युत धारा"
+   ],
+   [
+    "Magnetism and magnetic effects of current",
+    "चुंबकत्व और धारा के चुंबकीय प्रभाव"
+   ],
+   [
+    "Electromagnetic induction and AC",
+    "विद्युतचुंबकीय प्रेरण और प्रत्यावर्ती धारा"
+   ],
+   [
+    "Modern physics",
+    "आधुनिक भौतिकी"
+   ],
+   [
+    "Semiconductors",
+    "अर्धचालक"
+   ]
+  ],
+  "che_cg": [
+   [
+    "Atomic structure",
+    "परमाणु संरचना"
+   ],
+   [
+    "Chemical bonding",
+    "रासायनिक आबंधन"
+   ],
+   [
+    "Solutions",
+    "विलयन"
+   ],
+   [
+    "Solid state",
+    "ठोस अवस्था"
+   ],
+   [
+    "Nuclear chemistry",
+    "नाभिकीय रसायन"
+   ],
+   [
+    "Chemical and ionic equilibrium",
+    "रासायनिक और आयनिक साम्य"
+   ],
+   [
+    "Thermodynamics",
+    "ऊष्मागतिकी"
+   ],
+   [
+    "Chemical kinetics",
+    "रासायनिक बलगतिकी"
+   ],
+   [
+    "Electrochemistry",
+    "वैद्युतरसायन"
+   ],
+   [
+    "Surface chemistry",
+    "पृष्ठ रसायन"
+   ],
+   [
+    "Metallurgy",
+    "धातुकर्म"
+   ],
+   [
+    "Periodicity and families of elements",
+    "आवर्तिता और तत्वों के वर्ग"
+   ],
+   [
+    "Transition metals",
+    "संक्रमण धातुएँ"
+   ],
+   [
+    "Coordination compounds",
+    "उपसहसंयोजन यौगिक"
+   ],
+   [
+    "Qualitative analysis",
+    "गुणात्मक विश्लेषण"
+   ],
+   [
+    "Organic basics and hydrocarbons",
+    "कार्बनिक रसायन के आधार और हाइड्रोकार्बन"
+   ],
+   [
+    "Haloalkanes, alcohols, phenols and ethers",
+    "हैलोऐल्केन, ऐल्कोहॉल, फ़ीनॉल और ईथर"
+   ],
+   [
+    "Aldehydes, ketones and acids",
+    "ऐल्डिहाइड, कीटोन और अम्ल"
+   ],
+   [
+    "Amines",
+    "ऐमीन"
+   ],
+   [
+    "Polymers and biomolecules",
+    "बहुलक और जैव अणु"
+   ]
+  ],
+  "mat_cg": [
+   [
+    "Complex numbers and quadratic equations",
+    "सम्मिश्र संख्याएँ और द्विघात समीकरण"
+   ],
+   [
+    "Progressions",
+    "श्रेणियाँ"
+   ],
+   [
+    "Permutations, combinations and binomial theorem",
+    "क्रमचय, संचय और द्विपद प्रमेय"
+   ],
+   [
+    "Determinants and matrices",
+    "सारणिक और आव्यूह"
+   ],
+   [
+    "Trigonometry",
+    "त्रिकोणमिति"
+   ],
+   [
+    "Coordinate geometry, 2D",
+    "निर्देशांक ज्यामिति, द्विविमीय"
+   ],
+   [
+    "Coordinate geometry, 3D",
+    "निर्देशांक ज्यामिति, त्रिविमीय"
+   ],
+   [
+    "Vectors",
+    "सदिश"
+   ],
+   [
+    "Differential calculus",
+    "अवकलन"
+   ],
+   [
+    "Integral calculus",
+    "समाकलन"
+   ],
+   [
+    "Differential equations",
+    "अवकल समीकरण"
+   ],
+   [
+    "Statistics and probability",
+    "सांख्यिकी और प्रायिकता"
+   ],
+   [
+    "Numerical methods",
+    "संख्यात्मक विधियाँ"
+   ],
+   [
+    "Basic computer and IT",
+    "कंप्यूटर और आईटी के आधार"
+   ]
+  ],
+  "bio_cg": [
+   [
+    "Cell structure and division",
+    "कोशिका संरचना और विभाजन"
+   ],
+   [
+    "Genetics and DNA",
+    "आनुवंशिकी और डीएनए"
+   ],
+   [
+    "Microbes and classification",
+    "सूक्ष्मजीव और वर्गीकरण"
+   ],
+   [
+    "Plant tissues and anatomy",
+    "पादप ऊतक और आंतरिक संरचना"
+   ],
+   [
+    "Photosynthesis, respiration and nutrition",
+    "प्रकाश संश्लेषण, श्वसन और पोषण"
+   ],
+   [
+    "Plant hormones",
+    "पादप हार्मोन"
+   ],
+   [
+    "Ecosystems",
+    "पारितंत्र"
+   ],
+   [
+    "Economic botany and biotechnology",
+    "आर्थिक वनस्पति विज्ञान और जैव प्रौद्योगिकी"
+   ],
+   [
+    "Animal tissues",
+    "जंतु ऊतक"
+   ],
+   [
+    "Human organ systems",
+    "मानव अंग तंत्र"
+   ],
+   [
+    "Endocrine glands",
+    "अंतःस्रावी ग्रंथियाँ"
+   ],
+   [
+    "Reproduction and development",
+    "जनन और परिवर्धन"
+   ],
+   [
+    "Chromosomes, sex determination and blood groups",
+    "गुणसूत्र, लिंग निर्धारण और रक्त समूह"
+   ],
+   [
+    "Evolution",
+    "विकास"
+   ],
+   [
+    "Animal classification",
+    "जंतु वर्गीकरण"
+   ],
+   [
+    "Economic zoology",
+    "आर्थिक प्राणी विज्ञान"
+   ],
+   [
+    "Diseases and immunity",
+    "रोग और प्रतिरक्षा"
+   ],
+   [
+    "Wildlife conservation",
+    "वन्यजीव संरक्षण"
+   ]
+  ],
+  "sci_ppt": [
+   [
+    "General properties of matter and sound",
+    "पदार्थ के सामान्य गुण और ध्वनि"
+   ],
+   [
+    "Matter: structure and behaviour",
+    "पदार्थ: संरचना और व्यवहार"
+   ],
+   [
+    "Light",
+    "प्रकाश"
+   ],
+   [
+    "Electricity and magnetism",
+    "विद्युत और चुंबकत्व"
+   ],
+   [
+    "Elements, bonding and reactions",
+    "तत्व, आबंधन और अभिक्रियाएँ"
+   ],
+   [
+    "Natural resources",
+    "प्राकृतिक संसाधन"
+   ],
+   [
+    "Our environment",
+    "हमारा पर्यावरण"
+   ]
+  ],
+  "mat_ppt": [
+   [
+    "Algebra",
+    "बीजगणित"
+   ],
+   [
+    "Trigonometry",
+    "त्रिकोणमिति"
+   ],
+   [
+    "Geometry",
+    "ज्यामिति"
+   ],
+   [
+    "Coordinate geometry",
+    "निर्देशांक ज्यामिति"
+   ],
+   [
+    "Mensuration",
+    "क्षेत्रमिति"
+   ],
+   [
+    "Statistics",
+    "सांख्यिकी"
+   ],
+   [
+    "Computer",
+    "कंप्यूटर"
+   ]
+  ],
+  "eng_nur": [
+   [
+    "Reading comprehension",
+    "पढ़कर समझना"
+   ],
+   [
+    "Note making",
+    "नोट बनाना"
+   ],
+   [
+    "Notices, letters and composition",
+    "नोटिस, पत्र और रचना"
+   ],
+   [
+    "Grammar: voice, narration, clauses",
+    "ग्रामर: वॉइस, नैरेशन, क्लॉज़"
+   ],
+   [
+    "Flamingo lessons",
+    "फ़्लेमिंगो के पाठ"
+   ],
+   [
+    "Vistas lessons",
+    "विस्टाज़ के पाठ"
+   ]
+  ],
+  "nap": [
+   [
+    "Nursing profession in India",
+    "भारत में नर्सिंग पेशा"
+   ],
+   [
+    "Hospital departments",
+    "अस्पताल के विभाग"
+   ],
+   [
+    "Anatomy and hygiene basics",
+    "शरीर रचना और स्वच्छता के आधार"
+   ],
+   [
+    "Primary health care",
+    "प्राथमिक स्वास्थ्य देखभाल"
+   ],
+   [
+    "National health programmes",
+    "राष्ट्रीय स्वास्थ्य कार्यक्रम"
+   ],
+   [
+    "Maternal and child health",
+    "मातृ एवं शिशु स्वास्थ्य"
+   ],
+   [
+    "Health education and communication",
+    "स्वास्थ्य शिक्षा और संचार"
+   ],
+   [
+    "First aid and AYUSH",
+    "प्राथमिक उपचार और आयुष"
+   ]
+  ],
+  "phy_nta": [
+   [
+    "Units and measurements",
+    "मात्रक और मापन"
+   ],
+   [
+    "Kinematics",
+    "गतिकी"
+   ],
+   [
+    "Laws of motion",
+    "गति के नियम"
+   ],
+   [
+    "Work, energy and power",
+    "कार्य, ऊर्जा और शक्ति"
+   ],
+   [
+    "Rotational motion",
+    "घूर्णन गति"
+   ],
+   [
+    "Gravitation",
+    "गुरुत्वाकर्षण"
+   ],
+   [
+    "Properties of solids and liquids",
+    "ठोस और द्रव के गुण"
+   ],
+   [
+    "Thermodynamics",
+    "ऊष्मागतिकी"
+   ],
+   [
+    "Kinetic theory of gases",
+    "गैसों का अणुगति सिद्धांत"
+   ],
+   [
+    "Oscillations and waves",
+    "दोलन और तरंगें"
+   ],
+   [
+    "Electrostatics",
+    "स्थिरवैद्युतिकी"
+   ],
+   [
+    "Current electricity",
+    "विद्युत धारा"
+   ],
+   [
+    "Magnetic effects of current and magnetism",
+    "धारा के चुंबकीय प्रभाव और चुंबकत्व"
+   ],
+   [
+    "Electromagnetic induction and AC",
+    "विद्युतचुंबकीय प्रेरण और प्रत्यावर्ती धारा"
+   ],
+   [
+    "Electromagnetic waves",
+    "विद्युतचुंबकीय तरंगें"
+   ],
+   [
+    "Optics",
+    "प्रकाशिकी"
+   ],
+   [
+    "Dual nature of matter and radiation",
+    "द्रव्य और विकिरण की द्वैत प्रकृति"
+   ],
+   [
+    "Atoms and nuclei",
+    "परमाणु और नाभिक"
+   ],
+   [
+    "Electronic devices",
+    "इलेक्ट्रॉनिक युक्तियाँ"
+   ],
+   [
+    "Experimental skills",
+    "प्रायोगिक कौशल"
+   ]
+  ],
+  "che_nta": [
+   [
+    "Some basic concepts in chemistry",
+    "रसायन की मूल अवधारणाएँ"
+   ],
+   [
+    "Atomic structure",
+    "परमाणु संरचना"
+   ],
+   [
+    "Chemical bonding and molecular structure",
+    "रासायनिक आबंधन और आण्विक संरचना"
+   ],
+   [
+    "Chemical thermodynamics",
+    "रासायनिक ऊष्मागतिकी"
+   ],
+   [
+    "Solutions",
+    "विलयन"
+   ],
+   [
+    "Equilibrium",
+    "साम्यावस्था"
+   ],
+   [
+    "Redox reactions and electrochemistry",
+    "अपचयोपचय अभिक्रियाएँ और वैद्युतरसायन"
+   ],
+   [
+    "Chemical kinetics",
+    "रासायनिक बलगतिकी"
+   ],
+   [
+    "Classification of elements and periodicity",
+    "तत्वों का वर्गीकरण और आवर्तिता"
+   ],
+   [
+    "p-block elements",
+    "p-ब्लॉक तत्व"
+   ],
+   [
+    "d- and f-block elements",
+    "d और f ब्लॉक तत्व"
+   ],
+   [
+    "Coordination compounds",
+    "उपसहसंयोजन यौगिक"
+   ],
+   [
+    "Purification and characterisation of organic compounds",
+    "कार्बनिक यौगिकों का शोधन और विश्लेषण"
+   ],
+   [
+    "Basic principles of organic chemistry",
+    "कार्बनिक रसायन के मूल सिद्धांत"
+   ],
+   [
+    "Hydrocarbons",
+    "हाइड्रोकार्बन"
+   ],
+   [
+    "Organic compounds containing halogens",
+    "हैलोजन युक्त कार्बनिक यौगिक"
+   ],
+   [
+    "Organic compounds containing oxygen",
+    "ऑक्सीजन युक्त कार्बनिक यौगिक"
+   ],
+   [
+    "Organic compounds containing nitrogen",
+    "नाइट्रोजन युक्त कार्बनिक यौगिक"
+   ],
+   [
+    "Biomolecules",
+    "जैव अणु"
+   ],
+   [
+    "Practical chemistry",
+    "प्रायोगिक रसायन"
+   ]
+  ],
+  "bio_neet": [
+   [
+    "Diversity in the living world",
+    "जीव जगत में विविधता"
+   ],
+   [
+    "Structural organisation in animals and plants",
+    "जंतुओं और पादपों में संरचनात्मक संगठन"
+   ],
+   [
+    "Cell structure and function",
+    "कोशिका: संरचना और कार्य"
+   ],
+   [
+    "Plant physiology",
+    "पादप कार्यिकी"
+   ],
+   [
+    "Human physiology",
+    "मानव शरीर विज्ञान"
+   ],
+   [
+    "Reproduction",
+    "जनन"
+   ],
+   [
+    "Genetics and evolution",
+    "आनुवंशिकी और विकास"
+   ],
+   [
+    "Biology and human welfare",
+    "जीव विज्ञान और मानव कल्याण"
+   ],
+   [
+    "Biotechnology and its applications",
+    "जैव प्रौद्योगिकी और उपयोग"
+   ],
+   [
+    "Ecology and environment",
+    "पारिस्थितिकी और पर्यावरण"
+   ]
+  ],
+  "mat_jee": [
+   [
+    "Sets, relations and functions",
+    "समुच्चय, संबंध और फलन"
+   ],
+   [
+    "Complex numbers and quadratic equations",
+    "सम्मिश्र संख्याएँ और द्विघात समीकरण"
+   ],
+   [
+    "Matrices and determinants",
+    "आव्यूह और सारणिक"
+   ],
+   [
+    "Permutations and combinations",
+    "क्रमचय और संचय"
+   ],
+   [
+    "Binomial theorem",
+    "द्विपद प्रमेय"
+   ],
+   [
+    "Sequences and series",
+    "अनुक्रम और श्रेणी"
+   ],
+   [
+    "Limits, continuity and differentiability",
+    "सीमा, सांतत्य और अवकलनीयता"
+   ],
+   [
+    "Integral calculus",
+    "समाकलन"
+   ],
+   [
+    "Differential equations",
+    "अवकल समीकरण"
+   ],
+   [
+    "Coordinate geometry",
+    "निर्देशांक ज्यामिति"
+   ],
+   [
+    "Three-dimensional geometry",
+    "त्रि-विमीय ज्यामिति"
+   ],
+   [
+    "Vector algebra",
+    "सदिश बीजगणित"
+   ],
+   [
+    "Statistics and probability",
+    "सांख्यिकी और प्रायिकता"
+   ],
+   [
+    "Trigonometry",
+    "त्रिकोणमिति"
+   ]
+  ],
+  "mat_nda": [
+   [
+    "Algebra",
+    "बीजगणित"
+   ],
+   [
+    "Matrices and determinants",
+    "आव्यूह और सारणिक"
+   ],
+   [
+    "Trigonometry",
+    "त्रिकोणमिति"
+   ],
+   [
+    "Analytical geometry, 2D and 3D",
+    "विश्लेषणात्मक ज्यामिति, 2D और 3D"
+   ],
+   [
+    "Differential calculus",
+    "अवकलन"
+   ],
+   [
+    "Integral calculus and differential equations",
+    "समाकलन और अवकल समीकरण"
+   ],
+   [
+    "Vector algebra",
+    "सदिश बीजगणित"
+   ],
+   [
+    "Statistics and probability",
+    "सांख्यिकी और प्रायिकता"
+   ]
+  ],
+  "eng_def": [
+   [
+    "Grammar and usage",
+    "ग्रामर और प्रयोग"
+   ],
+   [
+    "Vocabulary: synonyms, antonyms",
+    "शब्दावली: समानार्थी, विलोम"
+   ],
+   [
+    "Comprehension",
+    "गद्यांश समझना"
+   ],
+   [
+    "Spotting errors",
+    "गलती पहचानना"
+   ],
+   [
+    "Ordering of words and sentences",
+    "शब्दों और वाक्यों का क्रम"
+   ],
+   [
+    "Idioms and phrases",
+    "मुहावरे"
+   ],
+   [
+    "Fill in the blanks",
+    "रिक्त स्थान भरना"
+   ]
+  ],
+  "gk_nda": [
+   [
+    "Physics",
+    "भौतिकी"
+   ],
+   [
+    "Chemistry",
+    "रसायन"
+   ],
+   [
+    "General science",
+    "सामान्य विज्ञान"
+   ],
+   [
+    "History and freedom movement",
+    "इतिहास और स्वतंत्रता आंदोलन"
+   ],
+   [
+    "Geography",
+    "भूगोल"
+   ],
+   [
+    "Current events",
+    "सम-सामयिक घटनाएँ"
+   ]
+  ],
+  "mat_cds": [
+   [
+    "Number system, HCF and LCM",
+    "संख्या पद्धति, महत्तम और लघुत्तम"
+   ],
+   [
+    "Percentage, interest, profit and loss",
+    "प्रतिशत, ब्याज, लाभ और हानि"
+   ],
+   [
+    "Ratio, proportion and variation",
+    "अनुपात, समानुपात और विचरण"
+   ],
+   [
+    "Time, work, speed and distance",
+    "समय, कार्य, चाल और दूरी"
+   ],
+   [
+    "Algebra",
+    "बीजगणित"
+   ],
+   [
+    "Trigonometry, heights and distances",
+    "त्रिकोणमिति, ऊँचाई और दूरी"
+   ],
+   [
+    "Geometry",
+    "ज्यामिति"
+   ],
+   [
+    "Mensuration",
+    "क्षेत्रमिति"
+   ],
+   [
+    "Statistics",
+    "सांख्यिकी"
+   ]
+  ],
+  "gk_cds": [
+   [
+    "Indian history",
+    "भारत का इतिहास"
+   ],
+   [
+    "Geography",
+    "भूगोल"
+   ],
+   [
+    "Indian polity",
+    "भारतीय राजव्यवस्था"
+   ],
+   [
+    "Economics",
+    "अर्थशास्त्र"
+   ],
+   [
+    "Physics",
+    "भौतिकी"
+   ],
+   [
+    "Chemistry",
+    "रसायन"
+   ],
+   [
+    "Biology",
+    "जीव विज्ञान"
+   ],
+   [
+    "Environment",
+    "पर्यावरण"
+   ],
+   [
+    "Current affairs and defence news",
+    "करेंट अफ़ेयर्स और रक्षा समाचार"
+   ]
+  ],
+  "gs_upsc": [
+   [
+    "Current events",
+    "सम-सामयिक घटनाएँ"
+   ],
+   [
+    "History of India and national movement",
+    "भारत का इतिहास और राष्ट्रीय आंदोलन"
+   ],
+   [
+    "Indian and world geography",
+    "भारत और विश्व का भूगोल"
+   ],
+   [
+    "Indian polity and governance",
+    "भारतीय राजव्यवस्था और शासन"
+   ],
+   [
+    "Economic and social development",
+    "आर्थिक और सामाजिक विकास"
+   ],
+   [
+    "Environment, biodiversity and climate change",
+    "पर्यावरण, जैव विविधता और जलवायु परिवर्तन"
+   ],
+   [
+    "General science",
+    "सामान्य विज्ञान"
+   ]
+  ],
+  "csat": [
+   [
+    "Comprehension",
+    "गद्यांश समझना"
+   ],
+   [
+    "Interpersonal and communication skills",
+    "पारस्परिक और संचार कौशल"
+   ],
+   [
+    "Logical reasoning and analytical ability",
+    "तार्किक और विश्लेषणात्मक क्षमता"
+   ],
+   [
+    "Decision making and problem solving",
+    "निर्णय लेना और समस्या समाधान"
+   ],
+   [
+    "General mental ability",
+    "सामान्य मानसिक योग्यता"
+   ],
+   [
+    "Basic numeracy",
+    "आधारभूत संख्यात्मक ज्ञान"
+   ],
+   [
+    "Data interpretation",
+    "आँकड़ों का विश्लेषण"
+   ]
+  ],
+  "gs_cgpsc": [
+   [
+    "History of India and national movement",
+    "भारत का इतिहास और राष्ट्रीय आंदोलन"
+   ],
+   [
+    "Geography of India",
+    "भारत का भूगोल"
+   ],
+   [
+    "Constitution and polity",
+    "भारत का संविधान और राजव्यवस्था"
+   ],
+   [
+    "Indian economy",
+    "भारतीय अर्थव्यवस्था"
+   ],
+   [
+    "General science and technology",
+    "सामान्य विज्ञान और प्रौद्योगिकी"
+   ],
+   [
+    "Indian philosophy, art, literature and culture",
+    "भारतीय दर्शन, कला, साहित्य और संस्कृति"
+   ],
+   [
+    "Environment",
+    "पर्यावरण"
+   ],
+   [
+    "Current affairs and sports",
+    "सम-सामयिक घटनाएँ और खेल"
+   ]
+  ],
+  "cgk": [
+   [
+    "History of Chhattisgarh and freedom movement",
+    "छत्तीसगढ़ का इतिहास और स्वतंत्रता आंदोलन"
+   ],
+   [
+    "Geography, climate, census and tourist places",
+    "भूगोल, जलवायु, जनगणना और पर्यटन स्थल"
+   ],
+   [
+    "Literature, music, dance, art and culture",
+    "साहित्य, संगीत, नृत्य, कला और संस्कृति"
+   ],
+   [
+    "Tribes, traditions, teej and festivals",
+    "जनजातियाँ, परंपराएँ, तीज और त्योहार"
+   ],
+   [
+    "Economy, forests and agriculture",
+    "अर्थव्यवस्था, वन और कृषि"
+   ],
+   [
+    "Administration, local government and Panchayati Raj",
+    "प्रशासन, स्थानीय शासन और पंचायती राज"
+   ],
+   [
+    "Industry, energy, water and minerals",
+    "उद्योग, ऊर्जा, जल और खनिज"
+   ],
+   [
+    "Current affairs of Chhattisgarh",
+    "छत्तीसगढ़ की सम-सामयिक घटनाएँ"
+   ]
+  ],
+  "csat_cg": [
+   [
+    "Interpersonal and communication skills",
+    "पारस्परिक और संचार कौशल"
+   ],
+   [
+    "Logical reasoning and analytical ability",
+    "तार्किक और विश्लेषणात्मक क्षमता"
+   ],
+   [
+    "Decision making and problem solving",
+    "निर्णय लेना और समस्या समाधान"
+   ],
+   [
+    "General mental ability",
+    "सामान्य मानसिक योग्यता"
+   ],
+   [
+    "Basic numeracy",
+    "आधारभूत संख्यात्मक ज्ञान"
+   ],
+   [
+    "Hindi language",
+    "हिंदी भाषा"
+   ],
+   [
+    "Chhattisgarhi language",
+    "छत्तीसगढ़ी भाषा"
+   ]
+  ],
+  "mat_ssc": [
+   [
+    "Number system and simplification",
+    "संख्या पद्धति और सरलीकरण"
+   ],
+   [
+    "Percentage, ratio and average",
+    "प्रतिशत, अनुपात और औसत"
+   ],
+   [
+    "Profit, loss, discount and interest",
+    "लाभ, हानि, छूट और ब्याज"
+   ],
+   [
+    "Time, work, speed and distance",
+    "समय, कार्य, चाल और दूरी"
+   ],
+   [
+    "Algebra",
+    "बीजगणित"
+   ],
+   [
+    "Geometry",
+    "ज्यामिति"
+   ],
+   [
+    "Mensuration",
+    "क्षेत्रमिति"
+   ],
+   [
+    "Trigonometry",
+    "त्रिकोणमिति"
+   ],
+   [
+    "Statistics and data interpretation",
+    "सांख्यिकी और आँकड़ों का विश्लेषण"
+   ]
+  ],
+  "rea": [
+   [
+    "Analogy and classification",
+    "सादृश्य और वर्गीकरण"
+   ],
+   [
+    "Number and letter series",
+    "संख्या और अक्षर श्रेणी"
+   ],
+   [
+    "Coding and decoding",
+    "कोडिंग और डिकोडिंग"
+   ],
+   [
+    "Blood relations",
+    "रक्त संबंध"
+   ],
+   [
+    "Number operations",
+    "संख्यात्मक संक्रियाएँ"
+   ],
+   [
+    "Hidden figures and pattern matching",
+    "छिपे चित्र और चित्र मिलान"
+   ],
+   [
+    "Logical thinking",
+    "तार्किक सोच"
+   ]
+  ],
+  "gk_ssc": [
+   [
+    "Indian history",
+    "भारत का इतिहास"
+   ],
+   [
+    "Geography",
+    "भूगोल"
+   ],
+   [
+    "Indian polity",
+    "भारतीय राजव्यवस्था"
+   ],
+   [
+    "Economy",
+    "अर्थव्यवस्था"
+   ],
+   [
+    "General science",
+    "सामान्य विज्ञान"
+   ],
+   [
+    "Culture, sports and books",
+    "संस्कृति, खेल और पुस्तकें"
+   ],
+   [
+    "Current affairs",
+    "करेंट अफ़ेयर्स"
+   ]
+  ],
+  "gk_edu": [
+   [
+    "Indian history and freedom movement",
+    "भारत का इतिहास और स्वतंत्रता आंदोलन"
+   ],
+   [
+    "Civics and the Constitution",
+    "नागरिक शास्त्र और संविधान"
+   ],
+   [
+    "Economics and current economy",
+    "अर्थशास्त्र और वर्तमान अर्थव्यवस्था"
+   ],
+   [
+    "Geography",
+    "भूगोल"
+   ],
+   [
+    "General science and health",
+    "सामान्य विज्ञान और स्वास्थ्य"
+   ],
+   [
+    "Sports, yoga and education policy",
+    "खेल, योग और शिक्षा नीति"
+   ]
+  ],
+  "tap": [
+   [
+    "Child-centred education",
+    "बाल-केंद्रित शिक्षा"
+   ],
+   [
+    "Teaching methods and theories",
+    "शिक्षण की विधियाँ और सिद्धांत"
+   ],
+   [
+    "Child psychology and development",
+    "बाल मनोविज्ञान और विकास"
+   ],
+   [
+    "Duties of a teacher and inclusive education",
+    "शिक्षक के कर्तव्य और समावेशी शिक्षा"
+   ],
+   [
+    "Learning and pedagogy",
+    "सीखना और शिक्षाशास्त्र"
+   ],
+   [
+    "Interest in the teaching profession",
+    "शिक्षण पेशे में रुचि"
+   ],
+   [
+    "New teaching techniques",
+    "आधुनिक शिक्षण तकनीकें"
+   ]
+  ],
+  "hin_edu": [
+   [
+    "Letters and sounds",
+    "वर्ण विचार"
+   ],
+   [
+    "Word formation",
+    "शब्द रचना"
+   ],
+   [
+    "Types of words",
+    "शब्द और पद भेद"
+   ],
+   [
+    "Sentences",
+    "वाक्य"
+   ],
+   [
+    "Idioms and proverbs",
+    "मुहावरे और लोकोक्तियाँ"
+   ],
+   [
+    "Punctuation",
+    "विराम चिह्न"
+   ],
+   [
+    "Common errors",
+    "व्याकरणिक अशुद्धियाँ"
+   ]
+  ],
+  "eng_edu": [
+   [
+    "Parts of speech and sentences",
+    "पार्ट्स ऑफ़ स्पीच और वाक्य"
+   ],
+   [
+    "Tenses and modals",
+    "टेंस और मोडल्स"
+   ],
+   [
+    "Voice and narration",
+    "वॉइस और नैरेशन"
+   ],
+   [
+    "Vocabulary",
+    "शब्दावली"
+   ],
+   [
+    "Reading passage",
+    "गद्यांश"
+   ]
+  ],
+  "cdp": [
+   [
+    "How children grow and develop",
+    "बच्चों की वृद्धि और विकास"
+   ],
+   [
+    "Theories of Piaget, Kohlberg and Vygotsky",
+    "पियाजे, कोहलबर्ग और वायगोत्स्की के सिद्धांत"
+   ],
+   [
+    "Intelligence and individual differences",
+    "बुद्धि और व्यक्तिगत अंतर"
+   ],
+   [
+    "Inclusive education and special needs",
+    "समावेशी शिक्षा और विशेष आवश्यकताएँ"
+   ],
+   [
+    "Learning and motivation",
+    "सीखना और प्रेरणा"
+   ],
+   [
+    "Assessment",
+    "मूल्यांकन"
+   ]
+  ],
+  "lan_tet": [
+   [
+    "Reading passages",
+    "अपठित गद्यांश और पद्यांश"
+   ],
+   [
+    "Grammar",
+    "व्याकरण"
+   ],
+   [
+    "Vocabulary",
+    "शब्दावली"
+   ],
+   [
+    "Language learning and teaching",
+    "भाषा सीखना और सिखाना"
+   ],
+   [
+    "Language skills: listening, speaking, reading, writing",
+    "भाषा कौशल: सुनना, बोलना, पढ़ना, लिखना"
+   ],
+   [
+    "Assessment and remedial teaching",
+    "मूल्यांकन और उपचारात्मक शिक्षण"
+   ]
+  ],
+  "gt_cuet": [
+   [
+    "General knowledge",
+    "सामान्य ज्ञान"
+   ],
+   [
+    "Current affairs",
+    "करेंट अफ़ेयर्स"
+   ],
+   [
+    "General mental ability",
+    "सामान्य मानसिक योग्यता"
+   ],
+   [
+    "Numerical ability and quantitative reasoning",
+    "संख्यात्मक योग्यता"
+   ],
+   [
+    "Logical and analytical reasoning",
+    "तार्किक और विश्लेषणात्मक रीज़निंग"
+   ]
+  ],
+  "gma_capf": [
+   [
+    "Logical reasoning",
+    "तार्किक रीज़निंग"
+   ],
+   [
+    "Quantitative and numerical ability",
+    "मात्रात्मक और संख्यात्मक योग्यता"
+   ],
+   [
+    "Data interpretation",
+    "आँकड़ों का विश्लेषण"
+   ]
+  ],
+  "gs_capf": [
+   [
+    "General science",
+    "सामान्य विज्ञान"
+   ],
+   [
+    "Current events",
+    "सम-सामयिक घटनाएँ"
+   ],
+   [
+    "Indian polity and economy",
+    "भारतीय राजव्यवस्था और अर्थव्यवस्था"
+   ],
+   [
+    "History of India",
+    "भारत का इतिहास"
+   ],
+   [
+    "Indian and world geography",
+    "भारत और विश्व का भूगोल"
+   ]
+  ],
+  "ess": [
+   [
+    "Essay writing",
+    "निबंध लेखन"
+   ],
+   [
+    "Comprehension and précis",
+    "गद्यांश और सार लेखन"
+   ],
+   [
+    "Counter-arguments and grammar",
+    "प्रतिवाद लेखन और ग्रामर"
+   ]
+  ]
+ }
+}
