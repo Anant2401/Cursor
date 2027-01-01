@@ -3,7 +3,7 @@
 
 Usage: python3 scripts/make-short-video.py scripts/videos/name.json assets/videos/name.mp4 [--check folder]
 --check saves one picture per scene and makes no video. Always look at these first.
-Scene types: hook, path, end. Icons: path, gear, heart, bars, book, tool, ask.
+Scene types: hook, path, clue (with n of 6), count (one big number), end. Icons: path, gear, heart, bars, book, tool, ask, cup, ring, bowl, coin, people, medal.
 The music is made by this script, so there is no copyright issue. Needs playwright, numpy, ffmpeg, Google Chrome.
 """
 import base64, html, json, pathlib, subprocess, sys, tempfile, wave
@@ -26,6 +26,12 @@ ICON = {
  "bars": '<path d="M12 88h76M24 88V62M44 88V48M64 88V34M84 88V18"/>',
  "book": '<path d="M50 28C40 18 24 16 10 18v60c14-2 30 0 40 10 10-10 26-12 40-10V18c-14-2-30 0-40 10zM50 28v60"/>',
  "tool": '<path d="M70 12a22 22 0 0 0-26 29L12 73a10 10 0 0 0 14 15l33-32a22 22 0 0 0 29-26L74 43 58 27z"/>',
+ "cup": '<path d="M16 36h54v26a22 22 0 0 1-22 22H38a22 22 0 0 1-22-22zM70 44h8a10 10 0 0 1 0 22h-8M32 12v12M46 12v12M60 12v12"/>',
+ "ring": '<rect x="14" y="20" width="72" height="66" rx="10"/><path d="M14 42h72M34 10v18M66 10v18M36 64h28"/>',
+ "bowl": '<path d="M10 48h80a40 36 0 0 1-80 0zM26 48c0-22 48-22 48 0M50 20v10"/>',
+ "coin": '<circle cx="38" cy="50" r="27"/><path d="M28 40h20M28 50h20M34 40c14 0 14 20 0 20l12 10M60 27a27 27 0 0 1 0 46"/>',
+ "people": '<circle cx="50" cy="32" r="13"/><path d="M26 82c0-32 48-32 48 0"/><circle cx="18" cy="42" r="9"/><circle cx="82" cy="42" r="9"/><path d="M6 76c0-12 6-18 14-18M94 76c0-12-6-18-14-18"/>',
+ "medal": '<circle cx="50" cy="64" r="24"/><path d="M36 44L24 10h20l8 24M64 44L76 10H56M50 54v20M42 62h16"/>',
  "ask": '<path d="M32 34c0-28 38-26 38-2 0 17-20 17-20 34"/><path d="M50 86v1"/>'}
 CSS = """*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;color:#fff;font-family:Poppins,"Noto Sans Devanagari",sans-serif;overflow:hidden}
 .w{position:absolute;left:80px;width:840px;top:260px}.i{width:210px;height:210px;border-radius:60px;background:#ffffff14;padding:42px;margin-bottom:44px}
@@ -33,15 +39,19 @@ CSS = """*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;color:
 .t{font-size:68px;line-height:1.5;font-weight:500}.c{background:#fff;color:#1a1a2e;border-radius:34px;padding:34px 44px;margin-bottom:28px}
 .c b{display:block;color:#085041;font-size:40px;margin-bottom:6px}.c span{display:block;font-size:56px;line-height:1.42;font-weight:600}
 .u{display:inline-block;background:#ef9f27;color:#1a1a2e;font-size:60px;font-weight:700;border-radius:30px;padding:26px 40px;margin-top:50px}
+.d{display:flex;gap:18px;margin-bottom:40px}.d i{width:34px;height:34px;border-radius:50%;border:5px solid #ef9f27}.d i.on{background:#ef9f27}.q{font-size:88px;line-height:1.5;font-weight:600;text-wrap:balance}.n{font-size:620px;font-weight:700;line-height:1;color:#ef9f27;text-align:center;margin-top:120px}
 .b{position:absolute;left:80px;top:110px;display:flex;align-items:center;gap:20px;font-size:36px;font-weight:600}.b img{width:72px;border-radius:16px}"""
 def page(s):
     a = '<div class="a">%s</div>'
-    parts = [a % f'<div class=i><svg viewBox="0 0 100 100" {S}>{ICON[s["icon"]]}</svg></div>']
+    if s["type"] == "count": parts = [f'<div class=k style="text-align:center;font-size:70px">{e(s["kicker"])}</div>', a % f'<div class=n>{s["n"]}</div>']
+    else: parts = [a % f'<div class=i><svg viewBox="0 0 100 100" {S}>{ICON[s["icon"]]}</svg></div>']
     if s["type"] == "path":
         parts += [a % f'<div class=k>{e(s.get("label") or "रास्ता " + str(s.get("n", "")))}</div><h1>{e(s["title"])}</h1>',
                   a % f'<div class=c><b>{e(s.get("labels", LAB)[0])}</b><span>{e(s["when"])}</span></div>',
                   a % f'<div class=c><b>{e(s.get("labels", LAB)[1])}</b><span>{e(s["leads"])}</span></div>']
-    else:
+    elif s["type"] == "clue":
+        parts += [a % ('<div class=d>' + "".join(f'<i class="{"on" if i < s["n"] else ""}"></i>' for i in range(6)) + f'</div><div class=k>{e(s["kicker"])}</div>'), a % f'<div class=q>{e(s["text"])}</div>']
+    elif s["type"] != "count":
         parts += [a % f'<div class=k>{e(s["kicker"])}</div><h1>{e(s["title"])}</h1>', a % f'<div class=t>{e(s["text"])}</div>']
         if s["type"] == "end": parts.append(a % '<div class=u>pehchaancareers.in</div>')
     return f'<style>{CSS}body{{background:{s["bg"]}}}</style><div class=b><img src="data:image/svg+xml;base64,{logo}">Pehchaan Careers</div><div class=w>{"".join(parts)}</div>'
@@ -68,7 +78,7 @@ with sync_playwright() as p, tempfile.TemporaryDirectory() as d:
     for n, s in enumerate(spec):
         pg.set_content(page(s)); pg.evaluate("document.fonts.ready.then(()=>1)")
         # Long text: make it slightly smaller until it stays clear of the app buttons.
-        box = pg.evaluate("""()=>{const b=()=>document.querySelector('.w').getBoundingClientRect().bottom,h=document.querySelector('h1'),c=document.querySelectorAll('.c span');
+        box = pg.evaluate("""()=>{const b=()=>document.querySelector('.w').getBoundingClientRect().bottom,h=document.querySelector('h1,.q,.n'),c=document.querySelectorAll('.c span');
           for(let k=0;k<8&&b()>1560;k++){h.style.fontSize=(110-k*4)+'px';c.forEach(x=>x.style.fontSize=(56-k)+'px')}return b()}""")
         if box > 1560: sys.exit(f"Scene {n+1}: too much text, it goes under the app buttons. Shorten it.")
         if check: pg.screenshot(path=check / f"{n+1}.png"); continue

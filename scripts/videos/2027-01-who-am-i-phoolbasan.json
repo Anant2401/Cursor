@@ -1,0 +1,114 @@
+{
+ "source": [
+  "https://www.shethepeople.tv/news/chattisgarh-phoolbasan-yadav-kbc-12-karamveer",
+  "https://www.indiawaterportal.org/amp/story/drinking-water/where-mind-without-fear",
+  "https://www.jamnalalbajajawards.org/Media/pdf/JBA_2008_Bio_Phoolbasan_Yadav(3).pdf"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "ask",
+   "kicker": "सच्ची कहानी, हमारे शब्दों में",
+   "title": "बताइए, मैं कौन?",
+   "text": "छह संकेत। वे छत्तीसगढ़ से हैं। क्या आप आखिर से पहले पहचान पाएँगे?",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 4
+  },
+  {
+   "type": "clue",
+   "n": 1,
+   "icon": "cup",
+   "kicker": "संकेत 1 / 6",
+   "text": "मेरा जन्म छत्तीसगढ़ के एक छोटे गाँव में हुआ। मेरे माता-पिता चाय बेचते थे।",
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 4.5
+  },
+  {
+   "type": "clue",
+   "n": 2,
+   "icon": "book",
+   "kicker": "संकेत 2 / 6",
+   "text": "मैं सिर्फ़ सातवीं कक्षा तक पढ़ पाई।",
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 4.5
+  },
+  {
+   "type": "clue",
+   "n": 3,
+   "icon": "ring",
+   "kicker": "संकेत 3 / 6",
+   "text": "दस साल की उम्र में मेरी शादी हो गई।",
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 4.5
+  },
+  {
+   "type": "clue",
+   "n": 4,
+   "icon": "bowl",
+   "kicker": "संकेत 4 / 6",
+   "text": "आगे ऐसे दिन भी आए जब चार बच्चों के लिए चावल और नमक दूसरों से माँगना पड़ा।",
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 5.5
+  },
+  {
+   "type": "clue",
+   "n": 5,
+   "icon": "coin",
+   "kicker": "संकेत 5 / 6",
+   "text": "2001 में मैंने गाँव की ग्यारह महिलाओं के साथ एक समूह बनाया। हर महिला हफ़्ते में दो रुपये बचाती थी।",
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 5.5
+  },
+  {
+   "type": "clue",
+   "n": 6,
+   "icon": "people",
+   "kicker": "संकेत 6 / 6",
+   "text": "काम गाँव-गाँव फैलता गया। दो लाख से ज़्यादा महिलाएँ जुड़ गईं।",
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 5.5
+  },
+  {
+   "type": "count",
+   "n": 3,
+   "icon": "ask",
+   "kicker": "वे कौन हैं?",
+   "bg": "#26215c",
+   "sec": 1.2
+  },
+  {
+   "type": "count",
+   "n": 2,
+   "icon": "ask",
+   "kicker": "वे कौन हैं?",
+   "bg": "#26215c",
+   "sec": 1.2
+  },
+  {
+   "type": "count",
+   "n": 1,
+   "icon": "ask",
+   "kicker": "वे कौन हैं?",
+   "bg": "#26215c",
+   "sec": 1.2
+  },
+  {
+   "type": "hook",
+   "icon": "medal",
+   "kicker": "ये हैं",
+   "title": "फूलबासन बाई यादव",
+   "text": "राजनांदगाँव, छत्तीसगढ़। 2012 में पद्मश्री मिला। शुरुआत हफ़्ते के दो रुपये से हुई थी।",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 7
+  },
+  {
+   "type": "end",
+   "icon": "path",
+   "kicker": "आपके लिए",
+   "title": "छोटी शुरुआत करें",
+   "text": "इस हफ़्ते आप कौन सी छोटी शुरुआत करेंगे? कमेंट में बताएँ।",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 5.5
+  }
+ ]
+}
