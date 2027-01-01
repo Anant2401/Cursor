@@ -1,0 +1,84 @@
+#!/usr/bin/env python3
+"""Make a vertical (1080x1920) text video with soft music, for YouTube Shorts and Instagram Reels.
+
+Usage: python3 scripts/make-short-video.py scripts/videos/name.json assets/videos/name.mp4 [--check folder]
+--check saves one picture per scene and makes no video. Always look at these first.
+Scene types: hook, path, end. Icons: path, gear, heart, bars, book, tool, ask.
+The music is made by this script, so there is no copyright issue. Needs playwright, numpy, ffmpeg, Google Chrome.
+"""
+import base64, html, json, pathlib, subprocess, sys, tempfile, wave
+import numpy as np
+from playwright.sync_api import sync_playwright
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+FPS, MOVE = 30, 27
+LAB = ["कब चुनें", "आगे क्या"]
+spec = json.load(open(sys.argv[1], encoding="utf-8"))["scenes"]
+check = pathlib.Path(sys.argv[sys.argv.index("--check") + 1]) if "--check" in sys.argv else None
+e = html.escape
+logo = base64.b64encode((ROOT / "assets/pehchaan_icon.svg").read_bytes()).decode()
+S = 'fill="none" stroke="#ef9f27" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"'
+teeth = "".join(f'<path d="M50 9v12" transform="rotate({a} 50 50)"/>' for a in range(0, 360, 45))
+ICON = {
+ "path": '<path d="M50 92V56M50 56C50 38 22 40 20 14M50 56C50 38 78 40 80 14M50 56V12"/><path d="M12 22l8-9 9 8M71 21l9-8 8 9M41 20l9-9 9 9"/>',
+ "gear": f'<circle cx="50" cy="50" r="28"/><circle cx="50" cy="50" r="10"/>{teeth}',
+ "heart": '<path d="M50 86C10 60 8 36 22 24c12-10 24-3 28 8 4-11 16-18 28-8 14 12 12 36-28 62z"/><path d="M50 42v24M38 54h24"/>',
+ "bars": '<path d="M12 88h76M24 88V62M44 88V48M64 88V34M84 88V18"/>',
+ "book": '<path d="M50 28C40 18 24 16 10 18v60c14-2 30 0 40 10 10-10 26-12 40-10V18c-14-2-30 0-40 10zM50 28v60"/>',
+ "tool": '<path d="M70 12a22 22 0 0 0-26 29L12 73a10 10 0 0 0 14 15l33-32a22 22 0 0 0 29-26L74 43 58 27z"/>',
+ "ask": '<path d="M32 34c0-28 38-26 38-2 0 17-20 17-20 34"/><path d="M50 86v1"/>'}
+CSS = """*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;color:#fff;font-family:Poppins,"Noto Sans Devanagari",sans-serif;overflow:hidden}
+.w{position:absolute;left:80px;width:840px;top:260px}.i{width:210px;height:210px;border-radius:60px;background:#ffffff14;padding:42px;margin-bottom:44px}
+.k{color:#ef9f27;font-size:50px;font-weight:700;margin-bottom:14px;line-height:1.4}h1,.t,.c span{text-wrap:balance}h1{font-size:110px;line-height:1.3;margin-bottom:44px}
+.t{font-size:68px;line-height:1.5;font-weight:500}.c{background:#fff;color:#1a1a2e;border-radius:34px;padding:34px 44px;margin-bottom:28px}
+.c b{display:block;color:#085041;font-size:40px;margin-bottom:6px}.c span{display:block;font-size:56px;line-height:1.42;font-weight:600}
+.u{display:inline-block;background:#ef9f27;color:#1a1a2e;font-size:60px;font-weight:700;border-radius:30px;padding:26px 40px;margin-top:50px}
+.b{position:absolute;left:80px;top:110px;display:flex;align-items:center;gap:20px;font-size:36px;font-weight:600}.b img{width:72px;border-radius:16px}"""
+def page(s):
+    a = '<div class="a">%s</div>'
+    parts = [a % f'<div class=i><svg viewBox="0 0 100 100" {S}>{ICON[s["icon"]]}</svg></div>']
+    if s["type"] == "path":
+        parts += [a % f'<div class=k>{e(s.get("label") or "रास्ता " + str(s.get("n", "")))}</div><h1>{e(s["title"])}</h1>',
+                  a % f'<div class=c><b>{e(s.get("labels", LAB)[0])}</b><span>{e(s["when"])}</span></div>',
+                  a % f'<div class=c><b>{e(s.get("labels", LAB)[1])}</b><span>{e(s["leads"])}</span></div>']
+    else:
+        parts += [a % f'<div class=k>{e(s["kicker"])}</div><h1>{e(s["title"])}</h1>', a % f'<div class=t>{e(s["text"])}</div>']
+        if s["type"] == "end": parts.append(a % '<div class=u>pehchaancareers.in</div>')
+    return f'<style>{CSS}body{{background:{s["bg"]}}}</style><div class=b><img src="data:image/svg+xml;base64,{logo}">Pehchaan Careers</div><div class=w>{"".join(parts)}</div>'
+JS = """f=>document.querySelectorAll('.a').forEach((x,i)=>{let p=Math.min(1,Math.max(0,(f-i*5)/11));p=1-Math.pow(1-p,3);x.style.opacity=p;x.style.transform=`translateY(${(1-p)*60}px)`})"""
+def music(path, sec):
+    sr = 44100; out = np.zeros(int(sr * (sec + 3))); rng = np.random.default_rng(7)
+    def note(at, f, d, v):
+        t = np.arange(int(sr * d)) / sr
+        w = (np.sin(2*np.pi*f*t) + .35*np.sin(4*np.pi*f*t) + .12*np.sin(6*np.pi*f*t)) * np.exp(-3.2*t/d) * np.minimum(1, t/.012)
+        i = int(at * sr); w = w[:max(0, len(out) - i)]; out[i:i+len(w)] += v * w
+    chords = [(261.6, 329.6, 392.0), (220.0, 261.6, 329.6), (174.6, 220.0, 261.6), (196.0, 246.9, 293.7)]
+    bar, k = 2.4, 0
+    while k * bar < sec:
+        c = chords[k % 4]; note(k*bar, c[0]/2, 2.4, .5)
+        for j in range(8): note(k*bar + j*.3, c[[0,1,2,1][j % 4]] * (2 if j % 4 == 2 or rng.random() < .25 else 1), 1.1, .22)
+        k += 1
+    out = out[:int(sr*sec)]; n = int(sr*1.5); out[-n:] *= np.linspace(1, 0, n)
+    with wave.open(str(path), "wb") as w:
+        w.setparams((1, 2, sr, 0, "NONE", "")); w.writeframes((out/np.abs(out).max()*.5*32767).astype("<i2").tobytes())
+with sync_playwright() as p, tempfile.TemporaryDirectory() as d:
+    d = pathlib.Path(d); b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox"])
+    pg = b.new_page(viewport={"width": 1080, "height": 1920}); names = []
+    if check: check.mkdir(parents=True, exist_ok=True)
+    for n, s in enumerate(spec):
+        pg.set_content(page(s)); pg.evaluate("document.fonts.ready.then(()=>1)")
+        box = pg.evaluate("(()=>{const w=document.querySelector('.w').getBoundingClientRect();return w.bottom})()")
+        if box > 1560: sys.exit(f"Scene {n+1}: too much text, it goes under the app buttons. Shorten it.")
+        if check: pg.screenshot(path=check / f"{n+1}.png"); continue
+        out = d / f"{n}.mp4"; names.append(f"file '{out}'")
+        ff = subprocess.Popen(["ffmpeg","-v","error","-y","-f","image2pipe","-framerate",str(FPS),"-c:v","mjpeg","-i","-","-vf",
+            f"tpad=stop_mode=clone:stop_duration={s['sec']},trim=duration={s['sec']},format=yuv420p","-r",str(FPS),"-c:v","libx264","-crf","20","-preset","fast",str(out)], stdin=subprocess.PIPE)
+        for f in range(1 if n == 0 else 0, MOVE + 1):
+            pg.evaluate(JS, 99 if n == 0 else f); ff.stdin.write(pg.screenshot(type="jpeg", quality=92))
+            if n == 0: break
+        ff.stdin.close()
+        if ff.wait(): sys.exit("ffmpeg failed")
+    b.close()
+    if not check:
+        (d/"l.txt").write_text("\n".join(names)); music(d/"m.wav", sum(s["sec"] for s in spec))
+        subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i",str(d/"l.txt"),"-i",str(d/"m.wav"),"-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","128k","-shortest","-movflags","+faststart",sys.argv[2]], check=True)
