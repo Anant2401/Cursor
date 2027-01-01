@@ -1,0 +1,141 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "book",
+   "kicker": "AI and Me · 1",
+   "title": "AI did the homework. What happened in the exam?",
+   "text": "A real experiment with about 1,000 students",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 4.5
+  },
+  {
+   "type": "bars",
+   "title": "First, scores in practice",
+   "rows": [
+    [
+     "Without AI",
+     "100",
+     62,
+     "#b9cfc6"
+    ],
+    [
+     "With answers from AI",
+     "148",
+     92,
+     "#ef9f27"
+    ]
+   ],
+   "src": "Students without AI are counted as 100",
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 5.5
+  },
+  {
+   "type": "pick",
+   "kicker": "Your guess?",
+   "title": "Then came the exam, without AI. Who scored more?",
+   "items": [
+    "Students who used AI",
+    "Students who did not"
+   ],
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 5
+  },
+  {
+   "type": "count",
+   "n": 3,
+   "kicker": "Think",
+   "icon": "ask",
+   "bg": "#26215c",
+   "sec": 1
+  },
+  {
+   "type": "count",
+   "n": 2,
+   "kicker": "Think",
+   "icon": "ask",
+   "bg": "#26215c",
+   "sec": 1
+  },
+  {
+   "type": "count",
+   "n": 1,
+   "kicker": "Think",
+   "icon": "ask",
+   "bg": "#26215c",
+   "sec": 1
+  },
+  {
+   "type": "bars",
+   "title": "In the exam, it turned around",
+   "rows": [
+    [
+     "Without AI",
+     "100",
+     92,
+     "#b9cfc6"
+    ],
+    [
+     "Took answers from AI",
+     "83",
+     76,
+     "#f0997b"
+    ]
+   ],
+   "src": "Students whose AI gave only hints did not lose marks. Source: Wharton, University of Pennsylvania, maths, schools in Turkey",
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 7
+  },
+  {
+   "type": "split",
+   "kicker": "Why?",
+   "title": "AI did the exercise, not the brain",
+   "cols": [
+    [
+     "Wrong way",
+     [
+      "“Give me the answer”",
+      "Copied it",
+      "Did not learn it"
+     ]
+    ],
+    [
+     "Right way",
+     [
+      "“Give me a hint”",
+      "Solved it",
+      "Understood it"
+     ]
+    ]
+   ],
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 7
+  },
+  {
+   "type": "chat",
+   "kicker": "Type this today",
+   "title": "Ask for a hint, not the answer",
+   "msgs": [
+    [
+     "me",
+     "Do not give me the answer. [[Give one hint]], then wait for my reply."
+    ],
+    [
+     "ai",
+     "Okay. First hint: what is given in the question?"
+    ]
+   ],
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 8
+  },
+  {
+   "type": "end",
+   "icon": "path",
+   "kicker": "Today’s challenge",
+   "title": "One question, only with hints",
+   "text": "Solve one question this way today. How many hints did it take? Tell us in the comments.",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 6
+  }
+ ]
+}

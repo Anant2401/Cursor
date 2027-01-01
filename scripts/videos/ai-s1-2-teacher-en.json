@@ -1,0 +1,117 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "gear",
+   "kicker": "AI and Me · 2",
+   "title": "Five lines that turn AI into a teacher",
+   "text": "Save these lines",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 4
+  },
+  {
+   "type": "chat",
+   "kicker": "Line 1: Explain",
+   "title": "Is the book too hard?",
+   "msgs": [
+    [
+     "bad",
+     "what is photosynthesis"
+    ],
+    [
+     "sys",
+     "Write this instead"
+    ],
+    [
+     "me",
+     "I am in Class 10. Explain photosynthesis in easy words [[with an example from a farm]]."
+    ]
+   ],
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 7.5
+  },
+  {
+   "type": "chat",
+   "kicker": "Line 2: Quiz me",
+   "title": "Finished reading? Now test it",
+   "msgs": [
+    [
+     "me",
+     "Ask me 5 questions from this chapter. [[One at a time]]. Wait for my answer before the next."
+    ]
+   ],
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 6.5
+  },
+  {
+   "type": "bars",
+   "kicker": "Why this works",
+   "title": "How much was remembered after a week?",
+   "rows": [
+    [
+     "Only read again and again",
+     "40%",
+     44,
+     "#b9cfc6"
+    ],
+    [
+     "Read, then tested themselves",
+     "61%",
+     67,
+     "#ef9f27"
+    ]
+   ],
+   "src": "Source: Roediger and Karpicke, Washington University in St. Louis, 2006",
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 6.5
+  },
+  {
+   "type": "chat",
+   "kicker": "Line 3: Hint",
+   "title": "Stuck?",
+   "msgs": [
+    [
+     "me",
+     "Do not give the answer. [[Give one hint only.]]"
+    ]
+   ],
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 4.5
+  },
+  {
+   "type": "chat",
+   "kicker": "Line 4: Mistake",
+   "title": "Solved it?",
+   "msgs": [
+    [
+     "me",
+     "This is my solution. [[Where is the first mistake?]] Do not tell me the right answer yet."
+    ]
+   ],
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 6
+  },
+  {
+   "type": "chat",
+   "kicker": "Line 5: I am the teacher",
+   "title": "The strongest line",
+   "msgs": [
+    [
+     "me",
+     "Now [[I will teach you]]. Be the student, and tell me what I missed."
+    ]
+   ],
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 6.5
+  },
+  {
+   "type": "end",
+   "icon": "path",
+   "kicker": "Today’s challenge",
+   "title": "Try Line 5",
+   "text": "Copy all five lines, free. Check the age rule of the AI app and ask at home first.",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 6
+  }
+ ]
+}

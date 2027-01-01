@@ -1,0 +1,106 @@
+{
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "ask",
+   "kicker": "AI and Me · 3",
+   "title": "AI made one mistake. Can you catch it?",
+   "text": "You have 5 seconds",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 3.5
+  },
+  {
+   "type": "chat",
+   "title": "Where is the mistake?",
+   "msgs": [
+    [
+     "me",
+     "When was Chhattisgarh formed?"
+    ],
+    [
+     "ai",
+     "Chhattisgarh was formed on 1 November 2001. It was part of Madhya Pradesh before. The state bird is the hill myna."
+    ]
+   ],
+   "src": "We made this example",
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 7
+  },
+  {
+   "type": "count",
+   "n": 3,
+   "kicker": "Where is it?",
+   "icon": "ask",
+   "bg": "#26215c",
+   "sec": 1
+  },
+  {
+   "type": "count",
+   "n": 2,
+   "kicker": "Where is it?",
+   "icon": "ask",
+   "bg": "#26215c",
+   "sec": 1
+  },
+  {
+   "type": "count",
+   "n": 1,
+   "kicker": "Where is it?",
+   "icon": "ask",
+   "bg": "#26215c",
+   "sec": 1
+  },
+  {
+   "type": "chat",
+   "title": "The year was wrong",
+   "msgs": [
+    [
+     "ai",
+     "Chhattisgarh was formed on 1 November [[2000]]."
+    ],
+    [
+     "sys",
+     "AI can sound sure even when it is wrong"
+    ]
+   ],
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 5.5
+  },
+  {
+   "type": "bars",
+   "title": "News questions: how many AI answers had a serious problem?",
+   "rows": [
+    [
+     "Answers with a serious problem",
+     "45%",
+     45,
+     "#f0997b"
+    ]
+   ],
+   "src": "Source: European Broadcasting Union and BBC, 2025. News questions only.",
+   "bg": "linear-gradient(160deg,#3c3489,#26215c)",
+   "sec": 6.5
+  },
+  {
+   "type": "steps",
+   "kicker": "One-minute check",
+   "title": "Three checks, every time",
+   "items": [
+    "Match it with your book or an official website",
+    "Ask “Where is this written?” and open the link yourself",
+    "Always check dates, numbers and names"
+   ],
+   "bg": "linear-gradient(160deg,#0f6e56,#085041)",
+   "sec": 8.5
+  },
+  {
+   "type": "end",
+   "icon": "path",
+   "kicker": "Today’s challenge",
+   "title": "Catch one AI mistake",
+   "text": "Ask AI about your own town. What did it get wrong? Tell us in the comments.",
+   "bg": "linear-gradient(160deg,#085041,#0b3d33)",
+   "sec": 6
+  }
+ ]
+}
