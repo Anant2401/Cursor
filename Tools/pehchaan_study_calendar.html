@@ -77,7 +77,7 @@ details.mo{border-bottom:1px solid var(--border)}details.mo summary{cursor:point
 <div class="card" id="form-card">
 <div class="step"><h2 data-t="q1"></h2><label for="f-exam" data-t="exam"></label><select id="f-exam"></select></div>
 <div class="step" id="step-when" hidden><h2 data-t="q2"></h2><div id="atts" role="radiogroup"></div><div id="own-date" hidden><label for="f-date" data-t="date"></label><input id="f-date" type="date"></div><p class="inote" id="att-link"></p><div style="margin-top:14px"><label for="f-buf" data-t="buf"></label><select id="f-buf"></select></div><div id="time"></div></div>
-<div class="step"><h2 data-t="q3"></h2><p class="inote" data-t="hnote"></p><div class="filters" style="margin-top:10px"><div><label for="f-hw" data-t="hw"></label><select id="f-hw"></select></div><div><label for="f-hs" data-t="hs"></label><select id="f-hs"></select></div></div></div>
+<div class="step" id="step-hrs" hidden><h2 data-t="q3"></h2><p class="inote" data-t="hnote"></p><div class="filters" style="margin-top:10px"><div><label for="f-hw" data-t="hw"></label><select id="f-hw"></select></div><div><label for="f-hs" data-t="hs"></label><select id="f-hs"></select></div></div></div>
 <div class="step" id="step-syl" hidden><h2 data-t="q4"></h2><p class="inote" data-t="snote"></p><p class="inote" id="syl-note"></p><div id="subs" style="margin-top:12px"></div><div class="addr"><input id="f-new" type="text" maxlength="30"><button type="button" class="addb" id="b-add" data-t="add"></button></div></div>
 </div>
 <div id="plan" aria-live="polite"></div>
@@ -184,7 +184,7 @@ function paint(){
 }
 function atts(){
   var L = t(), x = fam(), o = chances(), now = S.todayIST(), h = "";
-  el("step-when").hidden = !ST.exam; el("step-syl").hidden = !ST.exam;
+  el("step-when").hidden = el("step-hrs").hidden = !ST.exam; el("step-syl").hidden = !ST.exam;
   function card(id, top, mid, bot, cls){ return '<label class="att"><input type="radio" name="att" value="' + id + '"' + (ST.att === id ? " checked" : "") + '><span><b>' + top + '</b><em>' + mid + '</em>' + (bot ? '<small' + (cls ? ' class="' + cls + '"' : "") + '>' + bot + '</small>' : "") + '</span></label>'; }
   if (x) {
     h = o.c.map(function(c){
