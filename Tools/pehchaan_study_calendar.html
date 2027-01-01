@@ -59,7 +59,7 @@ body{font-family:'Poppins',sans-serif;background:radial-gradient(1200px 520px at
 .att{display:flex;gap:12px;align-items:flex-start;border:1.5px solid var(--border);border-radius:14px;padding:13px 14px;margin:0 0 8px;cursor:pointer;font-weight:400}.att:has(input:checked){border-color:var(--teal-dark);background:var(--teal-light)}.att input{width:20px;height:20px;padding:0;margin-top:2px;flex-shrink:0;accent-color:var(--teal-dark)}.att b{display:block;font-size:14.5px;color:var(--teal-dark);line-height:1.45}.att em{display:block;font-style:normal;font-size:14px;font-weight:600;color:var(--text);margin-top:2px}.att small{display:block;font-size:12.5px;line-height:1.6;color:#475569;margin-top:3px}.att small.hot{color:#8a2b12}.tagx{font-style:normal;font-size:12px;font-weight:600;color:#7A4A00;background:#FAEEDA;border-radius:8px;padding:2px 8px;margin-left:4px}#own-date{margin-top:12px}
 .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}.tiles div{background:var(--teal-light);border-radius:12px;padding:12px 10px}.tiles b{display:block;font-size:16px;line-height:1.35;color:var(--teal-dark)}.tiles span{font-size:12px;color:#475569}
 .subx{border-bottom:1px solid var(--border);padding:8px 0}.sub2{display:grid;grid-template-columns:minmax(0,1fr) 122px;gap:8px;align-items:center}.sub2 .chk{margin:0;font-size:14.5px}.sub2 select{padding:9px 8px;font-size:13px;min-height:40px}.subx.off select{visibility:hidden}.subx summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--teal-dark);padding:10px 0 10px 30px;min-height:40px}.subx details[open]{padding-bottom:12px}.tps{columns:2;column-gap:20px;margin-top:6px}.tps .chk{break-inside:avoid;align-items:flex-start;margin:0;padding:7px 0;line-height:1.5}
-.wkx{border-left:5px solid var(--c);padding:2px 0 4px 14px;margin:0 0 18px}.wkh{font-size:13.5px;color:var(--text)}.wkh b{font-size:14.5px;color:var(--teal-dark);margin-right:4px}.wkh small{display:block;font-size:12.5px;color:#475569;margin-top:2px}.now{color:#7A4A00;background:#FAEEDA;border-radius:8px;padding:2px 8px;font-size:12px;margin-left:8px}.mrow{display:flex;gap:10px}.md{flex:0 0 118px;font-weight:600;color:var(--teal-dark)}.pname{display:none}#p-msg:empty{display:none}
+.wkx{border-left:5px solid var(--c);padding:2px 0 4px 14px;margin:0 0 18px}.wkh{font-size:13.5px;color:var(--text)}.wkh b{font-size:14.5px;color:var(--teal-dark);margin-right:4px}.wkh small{display:block;font-size:12.5px;color:#475569;margin-top:2px}.now{color:#7A4A00;background:#FAEEDA;border-radius:8px;padding:2px 8px;font-size:12px;margin-left:8px}.mrow{display:flex;gap:10px}.md{flex:0 0 118px;font-weight:600;color:var(--teal-dark)}.qt{border-left:5px solid #EF9F27;padding:4px 0 4px 16px;margin-top:16px}.qt p{font-size:16px!important;font-weight:600;color:var(--teal-dark)!important;line-height:1.6;margin:0}.qt small{font-size:12.5px;color:#475569}.ln{display:block;font-style:normal;font-size:13px;line-height:1.6;color:#8A5200;margin-top:3px}.wn{margin-top:6px;font-size:13px;min-height:40px}#pp{display:none}#p-msg:empty{display:none}
 .addr{display:flex;gap:8px;margin-top:12px}.addr input{flex:1;min-width:0}
 .ph{display:grid;grid-template-columns:5px minmax(0,1fr);gap:14px;padding:10px 0}.ph i{border-radius:9px;background:var(--c)}.ph b{display:block;font-size:14.5px;color:var(--teal-dark)}.ph span{font-size:13px;line-height:1.65;color:var(--text)}.ph small{font-size:12.5px;color:var(--gray)}
 .tt{width:100%;border-collapse:collapse;font-size:13.5px}.tt th,.tt td{text-align:left;vertical-align:top;padding:9px 8px 9px 0;border-bottom:1px solid var(--border);line-height:1.6}.tt th{font-weight:600;color:var(--teal-dark);width:92px}
@@ -67,10 +67,10 @@ details.mo{border-bottom:1px solid var(--border)}details.mo summary{cursor:point
 .warn{background:#FAEEDA;border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.7;color:#5b3800;margin-top:12px}.tips{margin:0 0 0 1.1rem}.tips li{font-size:14px;line-height:1.7;margin-bottom:8px}
 @media(max-width:560px){.tiles{grid-template-columns:1fr 1fr}.tps{columns:1}}
 @page{size:A4;margin:12mm}
-@media print{details.mo{break-inside:auto}.wkx,.tick li,.tt tr{break-inside:avoid}.wrap{padding:0;max-width:none}.topbar{padding:0 0 10px}.card{overflow:visible!important}.tick li{margin:0!important;line-height:1.45!important}.tick label{padding:3px 0;font-size:12.5px;line-height:1.45}.tick input{width:16px;height:16px}.pb{margin-top:10px;padding-top:10px}.wkx{display:grid;grid-template-columns:170px 1fr;margin:0 0 8px;padding:0 0 0 10px}.wkh b{display:block}details.mo summary{padding:4px 0;min-height:0}.tt td,.tt th{padding:4px 8px 4px 0;font-size:12.5px}.pname{display:block;margin-bottom:16px!important}.tips,.tipsn{break-inside:avoid}.warn{border:1px solid #999;background:#fff}.wk .now{display:none}.disclaimer{display:none}}
+@media print{details.mo{break-inside:auto}.wkx,.tick li,.tt tr{break-inside:avoid}.wrap{padding:0;max-width:none}.topbar{padding:0 0 10px}.card{overflow:visible!important}.tick li{margin:0!important;line-height:1.45!important}.tick label{padding:3px 0;font-size:12.5px;line-height:1.45}.tick input{width:16px;height:16px}.pb{margin-top:10px;padding-top:10px}.wkx{display:grid;grid-template-columns:170px 1fr;margin:0 0 8px;padding:0 0 0 10px}.wkh b{display:block}details.mo summary{padding:4px 0;min-height:0}.tt td,.tt th{padding:4px 8px 4px 0;font-size:12.5px}body.pp>*{display:none!important}body.pp>#pp{display:block!important}body.pp{margin:0;background:#fff}#pp img{display:block;width:210mm;height:296.5mm;break-after:page}#pp img:last-child{break-after:auto}.tips,.tipsn{break-inside:avoid}.warn{border:1px solid #999;background:#fff}.wk .now{display:none}.disclaimer{display:none}}
 </style><script src="../assets/pehchaan_exam_status.js"></script><script src="../assets/pehchaan_journey.js"></script><script src="../assets/pehchaan_tool_links.js"></script><script src="../assets/pehchaan_tool_recommendations.js"></script>
 </head>
-<body class="pc-tool-ui">
+<body class="pc-tool-ui"><div id="pp" aria-hidden="true"></div>
 <div class="wrap"><div class="topbar"><a class="topbar-back" href="../index.html#tools" aria-label="Back to Pehchaan Careers tools">←</a><a class="topbar-brand" href="../index.html" aria-label="Back to Pehchaan Careers home"><div class="topbar-logo" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 22 A12 12 0 0 1 32 22 Z" fill="#EF9F27"/><line x1="20" y1="8" x2="20" y2="4" stroke="#EF9F27" stroke-width="2.2" stroke-linecap="round"/><line x1="27.5" y1="10" x2="30" y2="6.5" stroke="#EF9F27" stroke-width="2.2" stroke-linecap="round"/><line x1="12.5" y1="10" x2="10" y2="6.5" stroke="#EF9F27" stroke-width="2.2" stroke-linecap="round"/><line x1="32.5" y1="17" x2="36.5" y2="15" stroke="#EF9F27" stroke-width="2.2" stroke-linecap="round"/><line x1="7.5" y1="17" x2="3.5" y2="15" stroke="#EF9F27" stroke-width="2.2" stroke-linecap="round"/><path d="M6 36 L20 24 L34 36" stroke="#1D9E75" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 36 L20 26 L38 36" stroke="#1D9E75" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/></svg></div><div><div class="topbar-name">Pehchaan Careers</div><div class="topbar-tag">Your identity. Your path.</div></div></a></div>
 <div class="no-print lang" role="group" aria-label="Language" style="margin-bottom:14px"><button type="button" data-l="en" lang="en">English</button><button type="button" data-l="hi" lang="hi">हिंदी</button></div>
 <div class="hero-card"><div class="hero-tag" data-t="tag"></div><h1 data-t="h1"></h1><p data-t="lead"></p><div class="hero-stats"><div class="hero-stat"><div class="v">~2</div><div class="l" data-t="s1"></div></div><div class="hero-stat"><div class="v">0</div><div class="l" data-t="s2"></div></div><div class="hero-stat"><div class="v">₹0</div><div class="l" data-t="s3"></div></div></div></div>
@@ -79,6 +79,7 @@ details.mo{border-bottom:1px solid var(--border)}details.mo summary{cursor:point
 <div class="step" id="step-when" hidden><h2 data-t="q2"></h2><div id="atts" role="radiogroup"></div><div id="own-date" hidden><label for="f-date" data-t="date"></label><input id="f-date" type="date"></div><p class="inote" id="att-link"></p><div style="margin-top:14px"><label for="f-buf" data-t="buf"></label><select id="f-buf"></select></div><div id="time"></div></div>
 <div class="step" id="step-hrs" hidden><h2 data-t="q3"></h2><p class="inote" data-t="hnote"></p><div class="filters" style="margin-top:10px"><div><label for="f-hw" data-t="hw"></label><select id="f-hw"></select></div><div><label for="f-hs" data-t="hs"></label><select id="f-hs"></select></div></div></div>
 <div class="step" id="step-syl" hidden><h2 data-t="q4"></h2><p class="inote" data-t="snote"></p><p class="inote" id="syl-note"></p><div id="subs" style="margin-top:12px"></div><div class="addr"><input id="f-new" type="text" maxlength="30"><button type="button" class="addb" id="b-add" data-t="add"></button></div></div>
+<div class="step" id="step-me" hidden><h2 id="me-h"></h2><p class="inote" id="me-n"></p><div class="filters" style="margin-top:10px"><div><label for="i-name" id="l-name"></label><input id="i-name" type="text" maxlength="30" autocomplete="off"></div><div><label for="i-goal" id="l-goal"></label><input id="i-goal" type="text" maxlength="140" autocomplete="off"></div><div><label for="i-why" id="l-why"></label><input id="i-why" type="text" maxlength="140" autocomplete="off"></div><div><label for="i-rew" id="l-rew"></label><input id="i-rew" type="text" maxlength="140" autocomplete="off"></div><div><label for="i-who" id="l-who"></label><input id="i-who" type="text" maxlength="140" autocomplete="off"></div></div></div>
 </div>
 <div id="plan" aria-live="polite"></div>
 <div class="card no-print"><h2 data-t="moreh"></h2><div class="acts"><a href="pehchaan_deadline_calendar.html" data-t="m1"></a><a href="pehchaan_my_plan.html" data-t="m2"></a><a id="m-help" href="../guides/confused-after-10th-12th.html" data-t="m3"></a></div></div>
@@ -134,7 +135,7 @@ hi: { tag:"स्टडी कैलेंडर मेकर", h1:"आपका
 var SUB = { hin:["Hindi","हिंदी"], eng:["English","अंग्रेज़ी"], san:["Sanskrit","संस्कृत"], mat:["Maths","मैथ्स"], sci:["Science","विज्ञान"], sst:["Social Science","सामाजिक विज्ञान"], phy:["Physics","फ़िज़िक्स"], che:["Chemistry","केमिस्ट्री"], bio:["Biology","बायोलॉजी"], acc:["Accountancy","अकाउंटेंसी"], bst:["Business Studies","बिज़नेस स्टडीज़"], eco:["Economics","इकोनॉमिक्स"], his:["History","इतिहास"], pol:["Political Science","राजनीति विज्ञान"], geo:["Geography","भूगोल"], agr:["Agriculture","कृषि"], nap:["Nursing aptitude","नर्सिंग एप्टीट्यूड"], gk:["General knowledge","सामान्य ज्ञान"], rea:["Reasoning","रीज़निंग"], tap:["Teaching aptitude","टीचिंग एप्टीट्यूड"], gs:["General Studies","सामान्य अध्ययन"], csat:["Aptitude paper (CSAT)","एप्टीट्यूड पेपर (CSAT)"], cgk:["Chhattisgarh GK","छत्तीसगढ़ सामान्य ज्ञान"], dom:["Main subject","मुख्य विषय"], lan:["Language 1","भाषा 1"], gt:["General test","जनरल टेस्ट"], cdp:["Child development","बाल विकास"], evs:["Environment studies","पर्यावरण अध्ययन"], apt:["General aptitude","जनरल एप्टीट्यूड"], ess:["Essay and comprehension","निबंध और कॉम्प्रिहेंशन"] };
 var ANY = ["hin","eng","mat","sci","sst","phy","che","bio"];
 var KEY = "pehchaan_study_calendar_v2", DL = {}, EX = {}, TP = {}, ST, openK = "", LAST = null;
-function fresh(){ return { lang: "en", exam: "", att: "", date: "", buf: 2, hw: 2, hs: 3, sub: {}, mine: [], done: {}, start: "" }; }
+function fresh(){ return { lang: "en", exam: "", att: "", date: "", buf: 2, hw: 2, hs: 3, sub: {}, mine: [], done: {}, start: "", me: {}, wn: {}, style: "planner" }; }
 ST = fresh();
 try { var old = JSON.parse(localStorage.getItem(KEY) || "{}"); Object.keys(ST).forEach(function(k){ if (old[k] != null) ST[k] = old[k]; }); } catch (e) {}
 var ql = (/[?&]lang=(hi|en)\b/.exec(location.search) || [])[1]; if (ql) ST.lang = ql;
@@ -181,7 +182,7 @@ function paint(){
   el("f-exam").innerHTML = h + '<option value="other">' + L.other + '</option>'; el("f-exam").value = ST.exam; if (el("f-exam").value !== ST.exam) el("f-exam").value = "";
   [["f-hw",6,"hw",L.hr],["f-hs",8,"hs",L.hr],["f-buf",4,"buf",L.bw]].forEach(function(x){ var o = ""; for (var i = 1; i <= x[1]; i++) o += '<option value="' + i + '">' + x[3](i) + '</option>'; el(x[0]).innerHTML = o; el(x[0]).value = ST[x[2]]; });
   var now = S.todayIST(); el("f-date").value = ST.date; el("f-date").min = isoS(now + DAY); el("f-date").max = isoS(now + 730 * DAY);
-  atts(); subs(); render();
+  atts(); subs(); paintMe(); render();
 }
 function atts(){
   var L = t(), x = fam(), o = chances(), now = S.todayIST(), h = "";
@@ -299,22 +300,24 @@ function render(msg){
     el("time").innerHTML = '<div class="tiles">' + [dFull(P.end), Math.round((P.end - now) / DAY), P.buf ? dFull(P.fin) : "–", P.W].map(function(v, i){ return '<div><b>' + v + '</b><span>' + L.tl[i] + '</span></div>'; }).join("") + '</div>' + (P.buf < ST.buf ? '<div class="warn">' + (P.buf ? f(L.short1, { b: L.wks(P.buf), w: L.wks(+ST.buf) }) : L.short0) + '</div>' : "");
   }
   if (P.msg) return;
-  var c = cur(P), dn = P.wk.filter(wDone).length, C = { learn: "#1D9E75", prac: "#EF9F27", rev: "#534AB7", buf: "#64748B" };
-  var h = '<div class="card"><p class="pname">' + L.name + ': ______________________________</p><div class="plan-h">' + esc(f(L.title, { e: eTitle() })) + '</div><div class="plan-sub">' + f(L.sub, { a: dShort(P.a), b: dFull(P.end), h: L.hr(P.hrs) }) + '</div>';
-  h += '<div class="acts no-print"><button type="button" class="pri" id="b-pdf">' + L.pdf + '</button><button type="button" onclick="window.print()">' + L.pr + '</button><a target="_blank" rel="noopener noreferrer" id="b-wa" href="https://wa.me/?text=' + encodeURIComponent(share(P)) + '">' + L.wa + '</a></div><p class="inote no-print" id="p-msg" role="status">' + (msg || "") + '</p>';
+  setLines(P); var c = cur(P), dn = P.wk.filter(wDone).length, C = { learn: "#1D9E75", prac: "#EF9F27", rev: "#534AB7", buf: "#64748B" };
+  var h = '<div class="card"><div class="plan-h">' + esc(f(L.title, { e: eTitle() })) + '</div><div class="plan-sub">' + f(L.sub, { a: dShort(P.a), b: dFull(P.end), h: L.hr(P.hrs) }) + '</div>';
+  h += '<div class="qt"><p>' + Q[P.W % Q.length].s[li()] + '</p><small>' + Q[P.W % Q.length].by[li()] + '</small></div><div class="no-print" style="margin-top:16px"><label for="f-style">' + L.p.st + '</label><select id="f-style"><option value="planner">' + L.p.s1 + '</option><option value="short">' + L.p.s2 + '</option></select></div><div class="acts no-print"><button type="button" class="pri" id="b-pdf">' + L.pdf + '</button><button type="button" id="b-pr">' + L.pr + '</button><a target="_blank" rel="noopener noreferrer" id="b-wa" href="https://wa.me/?text=' + encodeURIComponent(share(P)) + '">' + L.wa + '</a></div><p class="inote no-print" id="p-msg" role="status">' + (msg || "") + '</p>';
   if (P.per) h += '<div class="warn">' + f(L.chw, { h: P.per < 10 ? Math.round(P.per * 2) / 2 : Math.round(P.per) }) + (P.per < 3 ? " " + L.chl2 : "") + '</div>';
   if (!P.r) h += '<div class="warn">' + L.alld + '</div>';
   if (ST.hw >= 5 || ST.hs >= 7) h += '<div class="warn">' + L.sleep + '</div>';
   h += '<div class="pb"><h2>' + L.mh + '</h2><ul class="tick">' + P.ms.map(function(m, i){ return '<li><label><input type="checkbox" data-d="M' + i + '"' + (ST.done["M" + i] ? " checked" : "") + '><span class="mrow"><b class="md">' + dFull(m[1]) + '</b><span>' + m[0] + '</span></span></label></li>'; }).join("") + '</ul></div>';
   h += '<div class="pb"><h2>' + L.wh + '</h2><p class="no-print">' + L.whn + '</p><div class="pbar no-print"><i id="w-bar" style="width:' + 100 * dn / P.wk.length + '%"></i></div><p id="w-n" class="no-print">' + f(L.prog, { d: dn, w: P.wk.length }) + '</p>';
   var mo = [], k = ""; P.wk.forEach(function(w){ var d = new Date(w.a), m = d.getUTCFullYear() + "-" + d.getUTCMonth(); if (m !== k) { mo.push({ n: L.mon[d.getUTCMonth()] + " " + d.getUTCFullYear(), w: [] }); k = m; } mo[mo.length - 1].w.push(w); });
-  h += mo.map(function(m){ return '<details class="mo"' + (m.w.indexOf(c) >= 0 || P.wk.length <= 6 ? " open" : "") + '><summary>' + m.n + '</summary>' + m.w.map(function(w){ return '<div class="wkx" style="--c:' + C[w.p] + '"><div class="wkh"><b>' + f(L.wk, { n: w.n }) + '</b> ' + rng(w.a, w.b) + (w === c ? '<span class="now">' + L.now + '</span>' : "") + '<small>' + L.ph[w.p] + '</small></div><ul class="tick">' + w.m.map(function(m, i){ var q = w.n + "." + i; return '<li><label><input type="checkbox" data-d="' + q + '"' + (ST.done[q] ? " checked" : "") + '><span>' + esc(m.s) + '</span></label></li>'; }).join("") + '</ul></div>'; }).join("") + '</details>'; }).join("");
+  h += mo.map(function(m){ return '<details class="mo"' + (m.w.indexOf(c) >= 0 || P.wk.length <= 6 ? " open" : "") + '><summary>' + m.n + '</summary>' + m.w.map(function(w){ return '<div class="wkx" style="--c:' + C[w.p] + '"><div class="wkh"><b>' + f(L.wk, { n: w.n }) + '</b> ' + rng(w.a, w.b) + (w === c ? '<span class="now">' + L.now + '</span>' : "") + '<small>' + L.ph[w.p] + '</small><em class="ln">' + w.line + '</em></div><ul class="tick">' + w.m.map(function(m, i){ var q = w.n + "." + i; return '<li><label><input type="checkbox" data-d="' + q + '"' + (ST.done[q] ? " checked" : "") + '><span>' + esc(m.s) + '</span></label></li>'; }).join("") + '</ul><input class="wn no-print" type="text" maxlength="160" data-wn="' + isoS(w.a) + '" value="' + esc(ST.wn[isoS(w.a)] || "") + '" placeholder="' + L.p.note + '" aria-label="' + f(L.wk, { n: w.n }) + ": " + L.p.note + '"></div>'; }).join("") + '</details>'; }).join("");
   h += '<div class="acts no-print"><button type="button" id="b-up">' + L.up + '</button></div><p class="inote no-print">' + L.upn + '</p></div>';
   h += '<div class="pb"><h2>' + L.tth + '</h2><table class="tt"><tbody>' + table(P, c.p).map(function(r, i){ return '<tr><th scope="row">' + L.days[i] + '</th><td>' + r.map(esc).join("<br>") + '</td></tr>'; }).join("") + '</tbody></table><p class="inote" style="margin-top:12px">' + L.ttn + '</p></div>';
   h += '<div class="pb"><h2>' + L.tipsh + '</h2><ul class="tips">' + L.tips.map(function(x){ return "<li>" + x + "</li>"; }).join("") + '</ul><p class="inote">' + L.tipsn + '</p></div><div class="acts"><button type="button" id="b-cl">' + L.cl + '</button></div></div>';
   el("plan").innerHTML = h;
   el("plan").querySelectorAll("[data-d]").forEach(function(n){ n.addEventListener("change", function(){ if (n.checked) ST.done[n.dataset.d] = 1; else delete ST.done[n.dataset.d]; save(); var d = P.wk.filter(wDone).length; el("w-bar").style.width = 100 * d / P.wk.length + "%"; el("w-n").textContent = f(L.prog, { d: d, w: P.wk.length }); el("b-wa").href = "https://wa.me/?text=" + encodeURIComponent(share(P)); }); });
-  el("b-pdf").addEventListener("click", function(){ sharePdf(P); });
+  el("b-pdf").addEventListener("click", function(){ sharePdf(P); }); el("b-pr").addEventListener("click", function(){ printPlan(P); });
+  el("f-style").value = ST.style; el("f-style").addEventListener("change", function(){ ST.style = el("f-style").value; save(); }); counts(P);
+  el("plan").querySelectorAll("[data-wn]").forEach(function(n){ n.addEventListener("input", function(){ if (n.value.trim()) ST.wn[n.dataset.wn] = n.value.trim(); else delete ST.wn[n.dataset.wn]; save(); }); });
   el("b-up").addEventListener("click", function(){
     P.wk.forEach(function(w){ w.m.forEach(function(m, i){ if (!m.k || !ST.done[w.n + "." + i]) return; var v = ST.sub[m.k]; if (m.i[0] == null) v.left = Math.max(0, (v.left || 0) - m.i.length); else { v.d = v.d || {}; m.i.forEach(function(z){ v.d[z] = 1; }); } }); });
     ST.start = ""; ST.done = {}; save(); subs(); render(L.upd); el("plan").scrollIntoView();
@@ -322,34 +325,112 @@ function render(msg){
   el("b-cl").addEventListener("click", function(){ if (!confirm(L.clq)) return; var l = ST.lang; ST = fresh(); ST.lang = l; openK = ""; save(); paint(); window.scrollTo(0, 0); });
 }
 
-/* PDF: each A4 page is drawn on a canvas (so Hindi letters join correctly) and placed in a small PDF file made here. */
-function pages(P){
-  var L = t(), PW = 1240, PH = 1754, M = 84, out = [], g, y, F = 'Poppins,"Noto Sans Devanagari",sans-serif';
-  function add(){ var c = document.createElement("canvas"); c.width = PW; c.height = PH; g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, PW, PH); g.textBaseline = "alphabetic"; out.push(c); y = M; }
+/* Lines to keep students going. Q: quotes whose source we checked (poet or book). LINE: our own words, by part of the plan. */
+var Q = [
+ { s: ["The journey of a thousand miles begins with a single step.","हज़ार मील का सफ़र एक कदम से शुरू होता है।"], by: ["Laozi, Tao Te Ching, chapter 64","लाओत्से, ताओ ते चिंग, अध्याय 64"] },
+ { s: ["करत करत अभ्यास के, जड़मति होत सुजान। (With steady practice, even a slow learner becomes wise.)","करत करत अभ्यास के, जड़मति होत सुजान। रसरी आवत जात ते, सिल पर परत निसान॥"], by: ["Kavi Vrind","कवि वृंद"] },
+ { s: ["Arise, awake, and stop not till the goal is reached.","उठो, जागो और लक्ष्य तक पहुँचने से पहले मत रुको।"], by: ["Swami Vivekananda","स्वामी विवेकानंद"] },
+ { s: ["Slowly, O mind, everything happens in its own time. The gardener may pour a hundred pots, but fruit comes in its season.","धीरे-धीरे रे मना, धीरे सब कुछ होय। माली सींचे सौ घड़ा, ऋतु आए फल होय॥"], by: ["Kabir","कबीर"] },
+ { s: ["Work gets done by effort, not by wishing.","उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः। (काम मेहनत से पूरे होते हैं, सिर्फ़ चाहने से नहीं।)"], by: ["Panchatantra","पंचतंत्र"] },
+ { s: ["Drop by drop, the pot fills.","बूँद-बूँद से घड़ा भरता है।"], by: ["Hindi proverb","हिंदी कहावत"] } ];
+var LINE = {
+ learn: [["Start small. One topic finished today is better than ten planned for tomorrow.","छोटी शुरुआत करें। आज पूरा किया एक टॉपिक, कल के लिए सोचे दस टॉपिक से बेहतर है।"],["You do not need a perfect day. You need a day that you start.","हर दिन एकदम सही होना ज़रूरी नहीं। शुरू करना ज़रूरी है।"],["Did not understand it today? That is normal. Look at it again in two days.","आज समझ नहीं आया? यह सामान्य है। दो दिन बाद फिर देखें।"],["Compare yourself with last week, not with your friend.","अपनी तुलना दोस्त से नहीं, अपने पिछले हफ़्ते से करें।"],["Ask your question. Your teacher would rather hear it now than after the exam.","सवाल पूछ लें। परीक्षा के बाद पछताने से अभी पूछना बेहतर है।"],["Small towns have big dreams. Yours matters too.","छोटे शहरों के सपने भी बड़े होते हैं। आपका सपना भी ज़रूरी है।"],["Tired? Study for just 20 minutes, then decide.","थकान है? बस 20 मिनट पढ़ें, फिर तय करें।"],["Slow progress is still progress.","धीरे चलना भी आगे बढ़ना है।"],["Keep your phone in another room for one hour. See how much you finish.","एक घंटे फ़ोन दूसरे कमरे में रखें। देखें कितना पूरा होता है।"],["Turn back to your first week. See how far you have come.","अपना पहला हफ़्ता देखें। आप कितना आगे आ चुके हैं।"]],
+ cu: [["A catch-up week does not mean you are behind. It was planned for you.","छूटा हुआ पूरा करने का मतलब पीछे रहना नहीं है। यह हफ़्ता इसी के लिए रखा है।"],["Breathe. Finish one old thing at a time.","गहरी साँस लें। एक बार में एक छूटा काम पूरा करें।"]],
+ prac: [["A mistake you find now is one you can fix before the exam.","अभी मिली गलती परीक्षा से पहले सुधर सकती है।"],["Low marks in practice only show you what to study next.","अभ्यास में कम नंबर सिर्फ़ यह बताते हैं कि आगे क्या पढ़ना है।"],["Finish the paper, even when it feels hard. That is practice too.","पेपर मुश्किल लगे तब भी पूरा करें। यह भी अभ्यास है।"],["Write the mistake. Write the reason. Move on.","गलती लिखें। कारण लिखें। आगे बढ़ें।"],["Every paper you solve makes the clock less scary.","हर पेपर के साथ घड़ी का डर कम होता है।"]],
+ rev: [["You have done the hard part. Now make it stay.","मुश्किल हिस्सा हो चुका है। अब उसे याद में बिठाएँ।"],["Trust your own notes. You wrote them for this week.","अपने नोट्स पर भरोसा रखें। आपने इन्हें इसी समय के लिए लिखा था।"],["Close the book and say it in your own words.","किताब बंद करें और अपने शब्दों में बोलें।"],["Calm revision works better than a last-minute rush.","आखिरी समय की भागदौड़ से शांत मन से दोहराना बेहतर है।"]],
+ buf: [["You have worked for this. Now rest, eat well and stay calm.","आपने इसके लिए मेहनत की है। अब आराम करें, ठीक से खाएँ और शांत रहें।"],["One exam does not decide your worth. Just give it your best.","एक परीक्षा आपकी कीमत तय नहीं करती। बस अपनी पूरी कोशिश करें।"]] };
+var PT = {
+en: { q5:"5. Make it yours", q5n:"Optional. It is printed on your planner and stays only on this phone. Leave anything empty to write it by hand.", name:"Your name", goal:"My goal", why:"Why it matters to me", rew:"My reward when I finish", who:"Who will encourage me", mine:"My study planner", his:"{n}’s study planner", st:"Style", s1:"Planner with space to write", s2:"Short list, fewer pages", pg:function(n){return n+(n===1?" page":" pages")},
+ note:"My note for this week", path:"My path", pathn:"Colour one circle each week you finish. The star is your exam.", don:"Done on", prom:"My promise", promt:"I will study about {h} on most days. If I miss a day, I will start again the next day. I will ask for help when I am stuck.", sign:"Signature", dt:"Date",
+ how:"How to study one topic", hows:["Read it once and mark what is new.","Close the book. Write what you remember.","Open the book and fix the gaps.","Solve 5 questions without help."], rvh:"When to revise it", rvs:["Same day","After 2 days","After 1 week","After 1 month"], help:"If it ever feels too heavy, talk to someone at home or a teacher. You can also call Tele-MANAS on 14416, free, day or night.",
+ nts:"My notes", tm:"Test marks", hard:"Hard topic", days:"Days I studied", dl:["M","T","W","T","F","S","S"], rate:"My week", mil:"Milestone",
+ pp:"My practice papers", ppc:["No.","Date","Paper","Marks","One thing to improve"], mk:"My mistakes notebook", mkc:["Topic","What I got wrong","The right way"],
+ ex:"Exam checklist", exs:["Admit card and photo ID are in my bag","I know the centre, the route and the reporting time","Pens and allowed items are ready","I slept well last night","I will read the whole paper before I start","I will do the questions I know first","I will keep 10 minutes to check","After the exam, I will not compare answers"], let:"A letter to myself, for exam morning", letn:"Write it now, on a good day. Read it that morning.", end:"Whatever the result, you kept going for this long. That habit will help you everywhere. There is always a next step, and we can help you find it: pehchaancareers.in" },
+hi: { q5:"5. इसे अपना बनाएँ", q5n:"ज़रूरी नहीं है। यह आपके प्लानर पर छपेगा और सिर्फ़ इसी फ़ोन में रहेगा। हाथ से लिखना हो तो खाली छोड़ दें।", name:"आपका नाम", goal:"मेरा लक्ष्य", why:"यह मेरे लिए क्यों ज़रूरी है", rew:"पूरा होने पर मेरा इनाम", who:"मेरा हौसला कौन बढ़ाएगा", mine:"मेरा स्टडी प्लानर", his:"{n} का स्टडी प्लानर", st:"स्टाइल", s1:"लिखने की जगह वाला प्लानर", s2:"छोटी सूची, कम पेज", pg:function(n){return n+" पेज"},
+ note:"इस हफ़्ते का मेरा नोट", path:"मेरा रास्ता", pathn:"हर पूरे हफ़्ते पर एक गोले में रंग भरें। तारा आपकी परीक्षा है।", don:"पूरा हुआ", prom:"मेरा वादा", promt:"मैं ज़्यादातर दिन करीब {h} पढ़ाई करूँगा/करूँगी। एक दिन छूट जाए तो अगले दिन फिर शुरू करूँगा/करूँगी। जहाँ अटक जाऊँ, वहाँ मदद माँगूँगा/माँगूँगी।", sign:"हस्ताक्षर", dt:"तारीख",
+ how:"एक टॉपिक कैसे पढ़ें", hows:["एक बार पढ़ें और जो नया है उस पर निशान लगाएँ।","किताब बंद करें। जो याद है, वह लिखें।","किताब खोलें और जो छूटा है उसे ठीक करें।","बिना मदद के 5 सवाल हल करें।"], rvh:"कब दोहराएँ", rvs:["उसी दिन","2 दिन बाद","1 हफ़्ते बाद","1 महीने बाद"], help:"कभी मन बहुत भारी लगे तो घर पर या किसी टीचर से बात करें। टेली-मानस को 14416 पर फ़ोन भी कर सकते हैं। यह मुफ़्त है, दिन-रात।",
+ nts:"मेरे नोट्स", tm:"टेस्ट के नंबर", hard:"मुश्किल टॉपिक", days:"किस दिन पढ़ा", dl:["सो","मं","बु","गु","शु","श","र"], rate:"मेरा हफ़्ता", mil:"पड़ाव",
+ pp:"मेरे हल किए पेपर", ppc:["नं.","तारीख","पेपर","नंबर","क्या सुधारना है"], mk:"मेरी गलतियों की कॉपी", mkc:["टॉपिक","क्या गलत हुआ","सही तरीका"],
+ ex:"परीक्षा की तैयारी सूची", exs:["एडमिट कार्ड और फ़ोटो आईडी बैग में हैं","सेंटर, रास्ता और पहुँचने का समय पता है","पेन और ज़रूरी चीज़ें तैयार हैं","रात में पूरी नींद ली है","शुरू करने से पहले पूरा पेपर पढ़ूँगा/पढ़ूँगी","पहले वे सवाल जो आते हैं","जाँचने के लिए 10 मिनट बचाऊँगा/बचाऊँगी","परीक्षा के बाद जवाब नहीं मिलाऊँगा/मिलाऊँगी"], let:"परीक्षा की सुबह के लिए, अपने नाम एक चिट्ठी", letn:"इसे आज लिखें, जब मन अच्छा हो। उस सुबह पढ़ें।", end:"नतीजा जो भी हो, आप इतने समय तक लगे रहे। यह आदत हर जगह काम आएगी। आगे का रास्ता हमेशा होता है, और उसे ढूँढने में हम मदद करेंगे: pehchaancareers.in" } };
+["en","hi"].forEach(function(l){ T[l].p = PT[l]; });
+function lineOf(w, i){ var a = LINE[w.c ? "cu" : w.p]; return a[i % a.length][li()]; }
+function setLines(P){ var c = {}; P.wk.forEach(function(w){ var k = w.c ? "cu" : w.p; c[k] = (c[k] || 0); w.line = lineOf(w, c[k]++); }); }
+
+/* PDF and print: each A4 page is drawn on one canvas (so Hindi letters join correctly) and saved as a picture. */
+var PW = 1240, PH = 1754, M = 76, INK = "#1A1A2E", TEAL = "#085041", AMB = "#8A5200", GREY = "#475569";
+function pages(P, style, total){
+  var L = t(), p = L.p, me = ST.me, out = [], g, y, n = 0, cv = pages.c = pages.c || document.createElement("canvas"), CW = PW - 2 * M, F = 'Poppins,"Noto Sans Devanagari",sans-serif';
+  cv.width = PW; cv.height = PH; g = cv.getContext("2d");
+  function close(){ if (!n) return; font(18); g.fillStyle = GREY; g.fillText("Pehchaan Careers · pehchaancareers.in", M, PH - 44); var s = f(L.page, { p: n, n: total || n }); g.fillText(s, PW - M - g.measureText(s).width, PH - 44); if (total) out.push(cv.toDataURL("image/jpeg", .85)); }
+  function add(){ close(); n++; g.fillStyle = "#fff"; g.fillRect(0, 0, PW, PH); y = M; }
   function font(s, w){ g.font = (w || 400) + " " + s + "px " + F; }
-  function wrap(s, mw){ var a = [], l = ""; String(s).split(" ").forEach(function(w){ var n = l ? l + " " + w : w; if (l && g.measureText(n).width > mw) { a.push(l); l = w; } else l = n; }); a.push(l); return a; }
+  function wrap(s, mw){ var a = [], l = ""; String(s).split(" ").forEach(function(w){ var z = l ? l + " " + w : w; if (l && g.measureText(z).width > mw) { a.push(l); l = w; } else l = z; }); a.push(l); return a; }
+  function high(s, size, w, mw, lh){ font(size, w); return wrap(s, mw).length * lh; }
   function text(s, x, size, w, col, mw, lh){ font(size, w); g.fillStyle = col; wrap(s, mw).forEach(function(l){ y += lh; g.fillText(l, x, y); }); }
-  function need(h){ if (y + h > PH - 110) add(); }
-  function box(x, yy, on){ g.lineWidth = 3; g.strokeStyle = "#085041"; g.strokeRect(x, yy, 26, 26); if (on) { g.beginPath(); g.moveTo(x + 5, yy + 14); g.lineTo(x + 11, yy + 20); g.lineTo(x + 22, yy + 6); g.stroke(); } }
-  function head(s){ need(120); y += 30; text(s, M, 30, 700, "#085041", PW - 2 * M, 40); y += 14; }
-  add(); font(24, 600); g.fillStyle = "#334155"; g.fillText(L.name + ": ________________________________", M, y + 20); y += 40;
-  text(f(L.title, { e: eTitle() }), M, 42, 700, "#085041", PW - 2 * M, 56);
-  text(f(L.sub, { a: dShort(P.a), b: dFull(P.end), h: L.hr(P.hrs) }), M, 24, 400, "#475569", PW - 2 * M, 38);
-  head(L.mh);
-  P.ms.forEach(function(m, i){ need(50); var y0 = y; box(M, y0 + 10, ST.done["M" + i]); font(24, 600); g.fillStyle = "#085041"; g.fillText(dFull(m[1]), M + 46, y0 + 32); text(m[0], M + 330, 24, 400, "#1A1A2E", PW - 2 * M - 330, 32); y += 14; });
-  head(L.wh);
+  function one(s, x, yy, size, w, col){ font(size, w); g.fillStyle = col; g.fillText(s, x, yy); return g.measureText(s).width; }
+  function need(h){ if (y + h > PH - 96) { add(); return true; } }
+  function rect(x, yy, w, h, col, fill){ if (fill) { g.fillStyle = fill; g.fillRect(x, yy, w, h); } g.lineWidth = 2; g.strokeStyle = col || "#9DB8AE"; g.strokeRect(x, yy, w, h); }
+  function rule(x, yy, w){ g.lineWidth = 1.5; g.strokeStyle = "#94A3B8"; g.setLineDash([3, 5]); g.beginPath(); g.moveTo(x, yy); g.lineTo(x + w, yy); g.stroke(); g.setLineDash([]); }
+  function box(x, yy, on){ g.lineWidth = 3; g.strokeStyle = TEAL; g.strokeRect(x, yy, 26, 26); if (on) { g.beginPath(); g.moveTo(x + 5, yy + 14); g.lineTo(x + 11, yy + 20); g.lineTo(x + 22, yy + 6); g.stroke(); } }
+  function star(cx, cy, r, fill){ g.beginPath(); for (var i = 0; i < 10; i++) { var a = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? r * .45 : r; g.lineTo(cx + q * Math.cos(a), cy + q * Math.sin(a)); } g.closePath(); g.lineWidth = 2.5; g.strokeStyle = fill ? "#EF9F27" : "#B98A3A"; if (fill) { g.fillStyle = "#EF9F27"; g.fill(); } g.stroke(); }
+  function head(s, h){ need((h || 0) + 90); y += 26; text(s, M, 30, 700, TEAL, CW, 40); y += 12; }
+  function quote(q){ var s = "“" + q.s[li()] + "”", h = high(s, 27, 600, CW - 50, 40) + 62; rect(M, y, 7, h, "#EF9F27", "#EF9F27"); y += 2; text(s, M + 34, 27, 600, TEAL, CW - 50, 40); text(q.by[li()], M + 34, 20, 400, GREY, CW - 50, 34); y += 26; }
+  function fill(lbl, val, x, yy, w, h){ rect(x, yy, w, h); one(lbl, x + 18, yy + 36, 21, 600, TEAL); if (val) { var k = y; y = yy + 42; text(val, x + 18, 23, 400, INK, w - 36, 34); y = k; } else for (var q = yy + 84; q < yy + h - 8; q += 44) rule(x + 18, q, w - 36); }
+  function tableOf(cols, ws, rows, rh){ var x = M; rect(M, y, CW, 46, "#9DB8AE", "#EEF7F3"); cols.forEach(function(c, i){ one(c, x + 12, y + 31, 20, 600, TEAL); x += ws[i] * CW; }); var top = y; y += 46; for (var i = 0; i < rows; i++) { rect(M, y, CW, rh); if (ws.length === 5) one(String(i + 1), M + 14, y + rh / 2 + 7, 20, 400, GREY); y += rh; } x = M; ws.slice(0, -1).forEach(function(w){ x += w * CW; g.lineWidth = 2; g.strokeStyle = "#9DB8AE"; g.beginPath(); g.moveTo(x, top); g.lineTo(x, y); g.stroke(); }); }
+  function miles(extra){ P.ms.forEach(function(m, i){ need(56); var y0 = y; box(M, y0 + 12, ST.done["M" + i]); one(dFull(m[1]), M + 46, y0 + 34, 23, 600, TEAL); text(m[0], M + 330, 23, 400, INK, extra ? 460 : CW - 330, 34); if (extra) { var x = PW - M - 260; x += one(p.don + ":", x, y0 + 34, 19, 400, GREY) + 10; rule(x, y0 + 38, PW - M - x); } y += 16; }); }
+  function times(h0){ head(L.tth, 200); table(P, cur(P).p).forEach(function(r, i){ var s = r.join(", "), X = M + 200, h = high(s, 21, 400, PW - M - X, 30) + 14; need(h); var y0 = y; one(L.days[i], M, y0 + 29, 21, 600, TEAL); text(s, X, 21, 400, INK, PW - M - X, 30); y = y0 + h; }); }
+
+  add();
+  if (style === "short") {
+    one(L.name + ": " + (me.name || "________________________________"), M, y + 20, 24, 600, GREY); y += 36;
+    text(f(L.title, { e: eTitle() }), M, 42, 700, TEAL, CW, 56); text(f(L.sub, { a: dShort(P.a), b: dFull(P.end), h: L.hr(P.hrs) }), M, 23, 400, GREY, CW, 38); y += 26; quote(Q[0]);
+    head(L.mh); miles(); head(L.wh);
+    P.wk.forEach(function(w){ var X = M + 262, mw = PW - M - X - 46, h = 0; w.m.forEach(function(m){ h += high(m.s, 22, 400, mw, 31) + 10; }); h = Math.max(h, 96) + 26; need(h); var y0 = y; g.fillStyle = "#D1E8DF"; g.fillRect(M, y0, CW, 2);
+      one(f(L.wk, { n: w.n }), M, y0 + 40, 25, 700, TEAL); one(rng(w.a, w.b), M, y0 + 70, 20, 600, GREY); y = y0 + 72; text(L.ph[w.p], M, 18, 400, GREY, 236, 26);
+      y = y0 + 12; w.m.forEach(function(m, i){ box(X, y + 7, ST.done[w.n + "." + i]); text(m.s, X + 46, 22, 400, INK, mw, 31); y += 10; }); y = y0 + h; });
+    times(); close(); return total ? out : n;
+  }
+
+  /* Page 1: the student's own page */
+  text(me.name ? f(p.his, { n: me.name }) : p.mine, M, 50, 700, TEAL, CW, 62); text(eTitle(), M, 33, 600, AMB, CW, 46); y += 26; quote(Q[2]); y += 24;
+  var tw = (CW - 48) / 4; [dFull(P.end), Math.round((P.end - P.now) / DAY), P.buf ? dFull(P.fin) : "–", P.W].forEach(function(v, i){ var x = M + i * (tw + 16); rect(x, y, tw, 104, "#9DB8AE", "#F3FAF7"); one(String(v), x + 16, y + 46, String(v).length > 13 ? 23 : 27, 700, TEAL); one(L.tl[i], x + 16, y + 82, 19, 400, GREY); }); y += 130;
+  var fw = (CW - 20) / 2; [["goal", "why"], ["rew", "who"]].forEach(function(r){ var h = 156; r.forEach(function(k){ if (me[k]) h = Math.max(h, high(me[k], 23, 400, fw - 36, 34) + 66); }); r.forEach(function(k, i){ fill(p[k], me[k], M + i * (fw + 20), y, fw, h); }); y += h + 18; });
+  head(L.mh, 320); miles(true);
+  var pr = f(p.promt, { h: L.hr(+ST.hw) }), ph = high(pr, 23, 400, CW - 48, 35) + 150; y += 16; need(ph); rect(M, y, CW, ph, "#EF9F27"); var y0 = y; one(p.prom, M + 24, y + 42, 25, 700, AMB); y += 50; text(pr, M + 24, 23, 400, INK, CW - 48, 35); var sx = M + 24 + one(p.sign + ":", M + 24, y0 + ph - 26, 20, 600, GREY) + 12; rule(sx, y0 + ph - 24, 380); var dx = M + 660; dx += one(p.dt + ":", dx, y0 + ph - 26, 20, 600, GREY) + 12; rule(dx, y0 + ph - 24, 220); y = y0 + ph;
+
+  /* Page 2: path, method, timetable */
+  add(); text(p.path, M, 36, 700, TEAL, CW, 44); text(p.pathn, M, 22, 400, GREY, CW, 36); y += 22;
+  var nn = P.wk.length + 1, cols = nn <= 24 ? 8 : nn <= 60 ? 10 : 14, sx2 = CW / cols, rr = Math.min(sx2 * .36, 44), rh = rr * 2 + 22, C = { learn: "#1D9E75", prac: "#EF9F27", rev: "#534AB7", buf: "#64748B" }, pos = [];
+  for (var i = 0; i < nn; i++) { var ro = Math.floor(i / cols), co = i % cols; if (ro % 2) co = cols - 1 - co; pos.push([M + sx2 * (co + .5), y + rr + 4 + ro * rh]); }
+  g.lineWidth = 5; g.strokeStyle = "#D6E6DF"; g.beginPath(); pos.forEach(function(q, i){ if (i) g.lineTo(q[0], q[1]); else g.moveTo(q[0], q[1]); }); g.stroke();
+  pos.forEach(function(q, i){ if (i === nn - 1) { g.beginPath(); g.arc(q[0], q[1], rr + 4, 0, 7); g.fillStyle = "#fff"; g.fill(); return star(q[0], q[1], rr + 2, true); } var w = P.wk[i]; g.beginPath(); g.arc(q[0], q[1], rr, 0, 7); g.fillStyle = wDone(w) ? "#CDEBDD" : "#fff"; g.fill(); g.lineWidth = 5; g.strokeStyle = C[w.p]; g.stroke(); font(Math.round(rr * .6), 600); g.fillStyle = TEAL; var s = String(w.n); g.fillText(s, q[0] - g.measureText(s).width / 2, q[1] + rr * .22); });
+  y += Math.ceil(nn / cols) * rh + 22; var lx = M; P.ph.map(function(x){ return x[0]; }).concat(P.buf ? ["buf"] : []).forEach(function(k){ g.beginPath(); g.arc(lx + 10, y, 9, 0, 7); g.lineWidth = 4; g.strokeStyle = C[k]; g.stroke(); lx += 30 + one(L.ph[k], lx + 28, y + 7, 19, 400, GREY) + 34; }); y += 14;
+  head(p.how, 200); p.hows.forEach(function(s, i){ var y1 = y; need(44); y1 = y; g.beginPath(); g.arc(M + 17, y1 + 23, 17, 0, 7); g.fillStyle = TEAL; g.fill(); font(19, 700); g.fillStyle = "#fff"; g.fillText(i + 1, M + 17 - g.measureText(i + 1).width / 2, y1 + 30); text(s, M + 50, 23, 400, INK, CW - 50, 32); y += 12; });
+  head(p.rvh, 90); p.rvs.forEach(function(s, i){ var x = M + i * (tw + 16); rect(x, y, tw, 60); box(x + 14, y + 17); one(s, x + 52, y + 38, 21, 400, INK); }); y += 72;
+  times(); y += 14; var hh = high(p.help, 21, 400, CW - 44, 32) + 30; need(hh); rect(M, y, CW, hh, "#9DB8AE", "#F3FAF7"); y += 8; text(p.help, M + 22, 21, 400, INK, CW - 44, 32);
+
+  /* Weekly pages */
+  add(); text(L.wh, M, 32, 700, TEAL, CW, 38); y += 14; var qi = 3;
   P.wk.forEach(function(w){
-    var X = M + 262, mw = PW - M - X - 46, h = 0; font(22, 400); w.m.forEach(function(m){ h += wrap(m.s, mw).length * 31 + 10; }); h = Math.max(h, 96) + 26; need(h);
-    var y0 = y; g.fillStyle = "#D1E8DF"; g.fillRect(M, y0, PW - 2 * M, 2);
-    font(25, 700); g.fillStyle = "#085041"; g.fillText(f(L.wk, { n: w.n }), M, y0 + 40); font(20, 600); g.fillStyle = "#334155"; g.fillText(rng(w.a, w.b), M, y0 + 70); y = y0 + 72; text(L.ph[w.p], M, 18, 400, "#64748B", 236, 26);
-    y = y0 + 12; w.m.forEach(function(m, i){ box(X, y + 7, ST.done[w.n + "." + i]); text(m.s, X + 46, 22, 400, "#1A1A2E", mw, 31); y += 10; });
-    y = y0 + h;
+    var mil = P.ms.filter(function(m, i){ return i < P.ms.length - 1 && m[1] === w.b; }), lw = 640, X = M + 24, NX = M + lw + 48, NW = PW - M - NX - 20, h = 62 + high(w.line, 20, 400, lw - 24, 29) + 12;
+    w.m.forEach(function(m){ h += high(m.s, 21, 400, lw - 66, 29) + 11; }); mil.forEach(function(m){ h += high(p.mil + ": " + m[0], 21, 600, lw - 66, 29) + 11; }); h = Math.max(h, 232) + 66;
+    need(h); var y0 = y; rect(M, y0, CW, h); g.fillStyle = C[w.p]; g.fillRect(M, y0, 8, h);
+    var wx = X + one(f(L.wk, { n: w.n }), X, y0 + 42, 27, 700, TEAL); one(rng(w.a, w.b), wx + 16, y0 + 42, 21, 600, GREY); font(19); var ps = g.measureText(L.ph[w.p]).width; one(L.ph[w.p], PW - M - 20 - ps, y0 + 40, 19, 400, GREY);
+    y = y0 + 52; text(w.line, X, 20, 400, AMB, lw - 24, 29); y += 10;
+    w.m.forEach(function(m, i){ box(X, y + 5, ST.done[w.n + "." + i]); text(m.s, X + 42, 21, 400, INK, lw - 66, 29); y += 11; });
+    mil.forEach(function(m){ star(X + 13, y + 18, 15, true); text(p.mil + ": " + m[0], X + 42, 21, 600, AMB, lw - 66, 29); y += 11; });
+    var q = y0 + 92, z = NX + one(p.tm + ":", NX, q, 19, 600, TEAL) + 10; rule(z, q + 3, 90); one("/", z + 98, q, 22, 400, GREY); rule(z + 114, q + 3, 90); q += 44; z = NX + one(p.hard + ":", NX, q, 19, 600, TEAL) + 10; rule(z, q + 3, NX + NW - z); q += 44; one(p.nts + ":", NX, q, 19, 600, TEAL);
+    var nt = ST.wn[isoS(w.a)]; if (nt) { y = q + 4; text(nt, NX, 20, 400, INK, NW, 30); } else for (q += 40; q < y0 + h - 78; q += 40) rule(NX, q, NW);
+    var by = y0 + h - 30; g.lineWidth = 1.5; g.strokeStyle = "#D1E8DF"; g.beginPath(); g.moveTo(M + 8, by - 32); g.lineTo(PW - M, by - 32); g.stroke(); var bx = X + one(p.days + ":", X, by + 6, 19, 600, TEAL) + 18; p.dl.forEach(function(d){ g.beginPath(); g.arc(bx + 15, by, 18, 0, 7); g.lineWidth = 2; g.strokeStyle = "#7FA596"; g.stroke(); font(15, 600); g.fillStyle = GREY; g.fillText(d, bx + 15 - g.measureText(d).width / 2, by + 5); bx += 46; }); z = NX + one(p.rate + ":", NX, by + 6, 19, 600, TEAL) + 24; for (var k = 0; k < 5; k++) star(z + k * 38, by, 15);
+    y = y0 + h + 16;
   });
-  head(L.tth);
-  table(P, cur(P).p).forEach(function(r, i){ var s = r.join(", "), X = M + 220, h; font(22, 400); h = wrap(s, PW - M - X).length * 31 + 16; need(h); var y0 = y; font(22, 600); g.fillStyle = "#085041"; g.fillText(L.days[i], M, y0 + 31); text(s, X, 22, 400, "#1A1A2E", PW - M - X, 31); y = y0 + h; });
-  need(120); y += 10; text(L.ttn, M, 20, 400, "#475569", PW - 2 * M, 30);
-  out.forEach(function(c, i){ g = c.getContext("2d"); font(18, 400); g.fillStyle = "#64748B"; g.fillText("Pehchaan Careers · pehchaancareers.in", M, PH - 48); var s = f(L.page, { p: i + 1, n: out.length }); g.fillText(s, PW - M - g.measureText(s).width, PH - 48); });
-  return out;
+  if (y < PH - 330) { y += 6; quote(Q[qi]); }
+
+  /* Practice, mistakes, exam day */
+  add(); text(p.pp, M, 32, 700, TEAL, CW, 40); y += 14; tableOf(p.ppc, [.07, .15, .3, .14, .34], 10, 54); y += 26; text(p.mk, M, 32, 700, TEAL, CW, 40); y += 14; tableOf(p.mkc, [.24, .38, .38], 10, 72);
+  add(); text(p.ex, M, 32, 700, TEAL, CW, 40); y += 12; p.exs.forEach(function(s){ var y1 = y; box(M, y1 + 9); text(s, M + 46, 23, 400, INK, CW - 46, 34); y += 12; });
+  y += 22; text(p.let, M, 32, 700, TEAL, CW, 40); text(p.letn, M, 21, 400, GREY, CW, 34); for (i = 0; i < 9; i++) { y += 52; rule(M, y, CW); } y += 44; quote(Q[1]); y += 24; var eh = high(p.end, 23, 600, CW - 48, 36) + 36; rect(M, y, CW, eh, "#EF9F27"); y += 10; text(p.end, M + 24, 23, 600, TEAL, CW - 48, 36);
+  close(); return total ? out : n;
 }
 function makePdf(cs){
   var parts = [], len = 0, off = [], enc = new TextEncoder();
@@ -357,22 +438,30 @@ function makePdf(cs){
   function obj(n, s){ off[n] = len; put(n + " 0 obj\n" + s + "\nendobj\n"); }
   put("%PDF-1.4\n"); obj(1, "<</Type/Catalog/Pages 2 0 R>>"); obj(2, "<</Type/Pages/Count " + cs.length + "/Kids[" + cs.map(function(c, i){ return (3 + i * 3) + " 0 R"; }).join(" ") + "]>>");
   cs.forEach(function(c, i){
-    var n = 3 + i * 3, s = atob(c.toDataURL("image/jpeg", .85).split(",")[1]), b = new Uint8Array(s.length), q = "q 595 0 0 842 0 0 cm /I Do Q"; for (var j = 0; j < s.length; j++) b[j] = s.charCodeAt(j);
+    var n = 3 + i * 3, s = atob(c.split(",")[1]), b = new Uint8Array(s.length), q = "q 595 0 0 842 0 0 cm /I Do Q"; for (var j = 0; j < s.length; j++) b[j] = s.charCodeAt(j);
     obj(n, "<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</XObject<</I " + (n + 2) + " 0 R>>>>/Contents " + (n + 1) + " 0 R>>"); obj(n + 1, "<</Length " + q.length + ">>stream\n" + q + "\nendstream");
-    off[n + 2] = len; put((n + 2) + " 0 obj\n<</Type/XObject/Subtype/Image/Width " + c.width + "/Height " + c.height + "/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length " + b.length + ">>stream\n"); put(b); put("\nendstream\nendobj\n");
+    off[n + 2] = len; put((n + 2) + " 0 obj\n<</Type/XObject/Subtype/Image/Width " + PW + "/Height " + PH + "/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length " + b.length + ">>stream\n"); put(b); put("\nendstream\nendobj\n");
   });
   var x = len, N = 3 + cs.length * 3; put("xref\n0 " + N + "\n0000000000 65535 f \n"); for (var k = 1; k < N; k++) put(("000000000" + off[k]).slice(-10) + " 00000 n \n"); put("trailer<</Size " + N + "/Root 1 0 R>>\nstartxref\n" + x + "\n%%EOF");
   return new Blob(parts, { type: "application/pdf" });
 }
-function sharePdf(P){
-  var L = t(), m = el("p-msg"), b = el("b-pdf"), s = "पढ़ाई Aa"; m.textContent = L.pdfw; b.disabled = true;
-  Promise.all([400, 600, 700].map(function(w){ return document.fonts ? document.fonts.load(w + ' 24px Poppins', s) : 0; })).catch(function(){}).then(function(){
-    var blob = makePdf(pages(P)), name = "Pehchaan-study-plan.pdf", file = null; try { file = new File([blob], name, { type: "application/pdf" }); } catch (e) {}
-    function dl(){ var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){ URL.revokeObjectURL(a.href); }, 60000); m.textContent = L.pdfd; }
-    if (file && navigator.canShare && navigator.canShare({ files: [file] })) return navigator.share({ files: [file], title: f(L.title, { e: eTitle() }) }).then(function(){ m.textContent = ""; }, function(e){ if (e && e.name === "AbortError") m.textContent = ""; else dl(); });
-    dl();
-  }).catch(function(){ m.textContent = L.pdfe; }).then(function(){ b.disabled = false; });
-}
+function fonts(){ return Promise.all([400, 600, 700].map(function(w){ return document.fonts ? document.fonts.load(w + ' 24px Poppins', "पढ़ाई Aa") : 0; })).catch(function(){}); }
+function drawn(P){ setLines(P); return pages(P, ST.style, pages(P, ST.style, 0)); }
+function busy(job){ var L = t(), m = el("p-msg"), bs = [el("b-pdf"), el("b-pr")]; m.textContent = L.pdfw; bs.forEach(function(b){ b.disabled = true; }); fonts().then(job).catch(function(){ m.textContent = L.pdfe; }).then(function(){ bs.forEach(function(b){ b.disabled = false; }); }); }
+function sharePdf(P){ busy(function(){
+  var L = t(), m = el("p-msg"), blob = makePdf(drawn(P)), name = "Pehchaan-study-planner.pdf", file = null; try { file = new File([blob], name, { type: "application/pdf" }); } catch (e) {}
+  function dl(){ var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){ URL.revokeObjectURL(a.href); }, 60000); m.textContent = L.pdfd; }
+  if (file && navigator.canShare && navigator.canShare({ files: [file] })) return navigator.share({ files: [file], title: f(L.title, { e: eTitle() }) }).then(function(){ m.textContent = ""; }, function(e){ if (e && e.name === "AbortError") m.textContent = ""; else dl(); });
+  dl();
+}); }
+function printPlan(P){ busy(function(){
+  var d = el("pp"); d.innerHTML = '<style>@page{size:A4;margin:0}</style>' + drawn(P).map(function(s){ return '<img alt="" src="' + s + '">'; }).join("");
+  return Promise.all([].map.call(d.querySelectorAll("img"), function(i){ return i.decode ? i.decode().catch(function(){}) : 0; })).then(function(){ el("p-msg").textContent = ""; document.body.classList.add("pp"); window.print(); });
+}); }
+window.addEventListener("afterprint", function(){ if (document.body.classList.contains("pp")) { document.body.classList.remove("pp"); el("pp").innerHTML = ""; } });
+function paintMe(){ var p = t().p; el("me-h").textContent = p.q5; el("me-n").textContent = p.q5n; ["name","goal","why","rew","who"].forEach(function(k){ el("l-" + k).textContent = p[k]; el("i-" + k).value = ST.me[k] || ""; }); el("step-me").hidden = !ST.exam; }
+["name","goal","why","rew","who"].forEach(function(k){ el("i-" + k).addEventListener("input", function(){ ST.me[k] = el("i-" + k).value.trim(); save(); }); });
+var cntT; function counts(P){ clearTimeout(cntT); cntT = setTimeout(function(){ fonts().then(function(){ if (LAST !== P || !el("f-style")) return; var p = t().p; setLines(P); ["planner","short"].forEach(function(s, i){ el("f-style").options[i].textContent = [p.s1, p.s2][i] + " (" + p.pg(pages(P, s, 0)) + ")"; }); }); }, 250); }
 
 document.querySelectorAll(".lang button").forEach(function(b){ b.addEventListener("click", function(){ ST.lang = b.dataset.l; save(); paint(); }); });
 function choose(k){
