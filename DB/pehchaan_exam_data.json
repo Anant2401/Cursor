@@ -698,16 +698,7 @@
           "weight": "35%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "KVPY / Inspire Scholarship (DST)",
-          "url": "https://online-inspire.gov.in/"
-        },
-        {
-          "name": "Aditya Birla Scholarship",
-          "url": "https://abscholarships.com/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://jeemain.nta.nic.in",
       "official_notification_link": "https://jeemain.nta.nic.in"
     },
@@ -748,12 +739,7 @@
           "weight": "30%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "KVPY / Inspire Scholarship",
-          "url": "https://online-inspire.gov.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://jeemain.nta.nic.in",
       "official_notification_link": "https://jeemain.nta.nic.in"
     },
@@ -790,16 +776,7 @@
           "weight": "30%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "IIT Fee Waiver (EWS/SC/ST)",
-          "url": "https://jeeadv.ac.in"
-        },
-        {
-          "name": "HDFC Educational Crisis Scholarship",
-          "url": "https://www.hdfcbank.com/personal/resources/learning-centre/invest/hdfc-educational-crisis-scholarship"
-        }
-      ],
+      "scholarships": [],
       "official": "https://jeeadv.ac.in",
       "official_notification_link": "https://jeeadv.ac.in"
     },
@@ -839,18 +816,13 @@
           "weight": "18%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "Reliance Foundation Scholarship",
-          "url": "https://scholarships.reliancefoundation.org/"
-        },
-        {
-          "name": "National Scholarship Portal (NSP)",
-          "url": "https://scholarships.gov.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://neet.nta.nic.in",
-      "official_notification_link": "https://neet.nta.nic.in"
+      "official_notification_link": "https://neet.nta.nic.in",
+      "scholarship_ids": [
+        "reliance_ug",
+        "pmusp"
+      ]
     },
     {
       "id": "upsc26pre",
@@ -887,16 +859,7 @@
           "weight": "15%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "PM Scholarship for Central Police",
-          "url": "https://scholarships.gov.in/"
-        },
-        {
-          "name": "Smiles Foundation Scholarship",
-          "url": "https://www.smilesfoundation.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://upsc.gov.in",
       "official_notification_link": "https://upsc.gov.in/pages/active-examinations"
     },
@@ -973,16 +936,7 @@
           "weight": "25%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "NLU Fee Waiver (SC/ST/OBC)",
-          "url": "https://consortiumofnlus.ac.in"
-        },
-        {
-          "name": "Lex Access Scholarship (LegalEdge)",
-          "url": "https://legaledge.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://consortiumofnlus.ac.in",
       "official_notification_link": "https://consortiumofnlus.ac.in/clat-2027"
     },
@@ -1019,12 +973,7 @@
           "weight": "25%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "Army Welfare Education Society",
-          "url": "https://www.awesindia.com/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://upsc.gov.in",
       "official_notification_link": "https://upsc.gov.in/pages/active-examinations"
     },
@@ -1173,14 +1122,12 @@
           "weight": "20%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "National Scholarship Portal",
-          "url": "https://scholarships.gov.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://ibps.in",
-      "official_notification_link": "https://ibps.in/crp-common-recruitment-process/"
+      "official_notification_link": "https://ibps.in/crp-common-recruitment-process/",
+      "scholarship_ids": [
+        "pmusp"
+      ]
     },
     {
       "id": "ibps26clerk",
@@ -1371,18 +1318,14 @@
           "weight": "25%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "Central Sector Scholarship (MHRD)",
-          "url": "https://scholarships.gov.in/"
-        },
-        {
-          "name": "DU Fee Concession (SC/ST/PH)",
-          "url": "https://du.ac.in/du/index.php?page=scholarship"
-        }
-      ],
+      "scholarships": [],
       "official": "https://cuet.samarth.ac.in",
-      "official_notification_link": "https://cuet.samarth.ac.in"
+      "official_notification_link": "https://cuet.samarth.ac.in",
+      "scholarship_ids": [
+        "pmusp",
+        "inspire_she",
+        "reliance_ug"
+      ]
     },
     {
       "id": "cuet27",
@@ -1417,20 +1360,16 @@
           "weight": "25%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "Central Sector Scholarship (MHRD)",
-          "url": "https://scholarships.gov.in/"
-        },
-        {
-          "name": "DU Fee Concession (SC/ST/PH)",
-          "url": "https://du.ac.in/du/index.php?page=scholarship"
-        }
-      ],
+      "scholarships": [],
       "official": "https://cuet.samarth.ac.in",
       "official_notification_link": "https://cuet.samarth.ac.in",
       "date_ids": [
         "cuet27"
+      ],
+      "scholarship_ids": [
+        "pmusp",
+        "inspire_she",
+        "reliance_ug"
       ]
     },
     {
@@ -1467,12 +1406,7 @@
           "weight": "25%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "NCHM Merit Scholarship",
-          "url": "https://nchmjee.nta.nic.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://nchmjee.nta.nic.in",
       "official_notification_link": "https://nchmjee.nta.nic.in"
     },
@@ -1511,16 +1445,7 @@
           "weight": "30%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "IIM Fee Waiver (NC-OBC/SC/ST)",
-          "url": "https://iimcat.ac.in"
-        },
-        {
-          "name": "Aditya Birla Scholarship (Post-MBA)",
-          "url": "https://abscholarships.com/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://iimcat.ac.in",
       "official_notification_link": "https://iimcat.ac.in"
     },
@@ -1594,12 +1519,7 @@
           "weight": "75%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "JRF Fellowship (₹37,000/month)",
-          "url": "https://ugcnet.nta.nic.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://ugcnet.nta.nic.in",
       "official_notification_link": "https://ugcnet.nta.nic.in"
     },
@@ -1638,18 +1558,12 @@
           "weight": "20%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "ICAI Merit-cum-Need Scholarship",
-          "url": "https://icai.org/post.html?post_id=12"
-        },
-        {
-          "name": "Reliance Foundation Scholarship",
-          "url": "https://scholarships.reliancefoundation.org/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://icai.org",
-      "official_notification_link": "https://icai.org/new_post.html?post_id=11338"
+      "official_notification_link": "https://icai.org/new_post.html?post_id=11338",
+      "scholarship_ids": [
+        "reliance_ug"
+      ]
     },
     {
       "id": "csexam",
@@ -1685,12 +1599,7 @@
           "weight": "25%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "ICSI Merit Scholarship",
-          "url": "https://www.icsi.edu/student/scholarships/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://icsi.edu",
       "official_notification_link": "https://www.icsi.edu/student/examinations/"
     },
@@ -1762,20 +1671,14 @@
           "weight": "20%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "NIFT Merit Scholarship",
-          "url": "https://nift.ac.in/admission"
-        },
-        {
-          "name": "National Scholarship Portal",
-          "url": "https://scholarships.gov.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://nift.ac.in",
       "official_notification_link": "https://nift.ac.in/admission",
       "date_ids": [
         "niftee27"
+      ],
+      "scholarship_ids": [
+        "pmusp"
       ]
     },
     {
@@ -1810,20 +1713,17 @@
           "weight": "35%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "KVPY / Inspire Scholarship",
-          "url": "https://online-inspire.gov.in/"
-        },
-        {
-          "name": "Reliance Foundation Scholarship",
-          "url": "https://scholarships.reliancefoundation.org/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://jeemain.nta.nic.in",
       "official_notification_link": "https://jeemain.nta.nic.in",
       "date_ids": [
         "jee27s1"
+      ],
+      "scholarship_ids": [
+        "reliance_ug",
+        "pragati",
+        "saksham",
+        "pmusp"
       ]
     },
     {
@@ -1858,20 +1758,17 @@
           "weight": "35%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "KVPY / Inspire Scholarship",
-          "url": "https://online-inspire.gov.in/"
-        },
-        {
-          "name": "Reliance Foundation Scholarship",
-          "url": "https://scholarships.reliancefoundation.org/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://jeemain.nta.nic.in",
       "official_notification_link": "https://jeemain.nta.nic.in",
       "date_ids": [
         "jee27s2"
+      ],
+      "scholarship_ids": [
+        "reliance_ug",
+        "pragati",
+        "saksham",
+        "pmusp"
       ]
     },
     {
@@ -1906,20 +1803,16 @@
           "weight": "20%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "Reliance Foundation Health Scholarship",
-          "url": "https://scholarships.reliancefoundation.org/"
-        },
-        {
-          "name": "NSP — Post-Matric Scholarship",
-          "url": "https://scholarships.gov.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://neet.nta.nic.in",
       "official_notification_link": "https://neet.nta.nic.in",
       "date_ids": [
         "neet27"
+      ],
+      "scholarship_ids": [
+        "reliance_ug",
+        "pmusp",
+        "yasasvi_college"
       ]
     },
     {
@@ -1952,12 +1845,7 @@
           "weight": "15%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "Chanakya IAS Academy Free Scholarship",
-          "url": "https://www.chanakyaiasacademy.com/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://upsc.gov.in",
       "official_notification_link": "https://upsc.gov.in/pages/active-examinations",
       "date_ids": [
@@ -1985,7 +1873,12 @@
       "high_weightage_topics": [],
       "scholarships": [],
       "official": "https://cgssb.cgstate.gov.in",
-      "official_notification_link": "https://cgssb.cgstate.gov.in"
+      "official_notification_link": "https://cgssb.cgstate.gov.in",
+      "scholarship_ids": [
+        "cg_postmatric",
+        "pragati",
+        "saksham"
+      ]
     },
     {
       "id": "cgbed27",
@@ -2007,7 +1900,10 @@
       "high_weightage_topics": [],
       "scholarships": [],
       "official": "https://cgssb.cgstate.gov.in",
-      "official_notification_link": "https://cgssb.cgstate.gov.in"
+      "official_notification_link": "https://cgssb.cgstate.gov.in",
+      "scholarship_ids": [
+        "cg_postmatric"
+      ]
     },
     {
       "id": "cgdeled27",
@@ -2029,7 +1925,10 @@
       "high_weightage_topics": [],
       "scholarships": [],
       "official": "https://cgssb.cgstate.gov.in",
-      "official_notification_link": "https://cgssb.cgstate.gov.in"
+      "official_notification_link": "https://cgssb.cgstate.gov.in",
+      "scholarship_ids": [
+        "cg_postmatric"
+      ]
     },
     {
       "id": "cgppht27",
@@ -2051,7 +1950,13 @@
       "high_weightage_topics": [],
       "scholarships": [],
       "official": "https://cgssb.cgstate.gov.in",
-      "official_notification_link": "https://cgssb.cgstate.gov.in"
+      "official_notification_link": "https://cgssb.cgstate.gov.in",
+      "scholarship_ids": [
+        "cg_postmatric",
+        "pragati",
+        "saksham",
+        "pmusp"
+      ]
     },
     {
       "id": "cgnursing27",
@@ -2073,7 +1978,10 @@
       "high_weightage_topics": [],
       "scholarships": [],
       "official": "https://cgssb.cgstate.gov.in",
-      "official_notification_link": "https://cgssb.cgstate.gov.in"
+      "official_notification_link": "https://cgssb.cgstate.gov.in",
+      "scholarship_ids": [
+        "cg_postmatric"
+      ]
     },
     {
       "id": "ssc27cgl",
@@ -2166,7 +2074,11 @@
       "high_weightage_topics": [],
       "scholarships": [],
       "official": "https://jeeadv.ac.in",
-      "official_notification_link": "https://jeeadv.ac.in"
+      "official_notification_link": "https://jeeadv.ac.in",
+      "scholarship_ids": [
+        "pmusp",
+        "yasasvi_college"
+      ]
     },
     {
       "id": "afcat27_1",
@@ -2285,7 +2197,11 @@
       "high_weightage_topics": [],
       "scholarships": [],
       "official": "https://consortiumofnlus.ac.in",
-      "official_notification_link": "https://consortiumofnlus.ac.in"
+      "official_notification_link": "https://consortiumofnlus.ac.in",
+      "scholarship_ids": [
+        "pmusp",
+        "yasasvi_college"
+      ]
     },
     {
       "id": "clat27",
@@ -2321,12 +2237,7 @@
           "weight": "25%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "NLU Merit-cum-Means Scholarship",
-          "url": "https://consortiumofnlus.ac.in"
-        }
-      ],
+      "scholarships": [],
       "official": "https://consortiumofnlus.ac.in",
       "official_notification_link": "https://consortiumofnlus.ac.in/clat-2027"
     },
@@ -2401,16 +2312,7 @@
           "weight": "15%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "PSU Stipend during MTech via GATE",
-          "url": "https://gate.iitkgp.ac.in"
-        },
-        {
-          "name": "MHRD Scholarship (GATE MTech)",
-          "url": "https://gate.iitkgp.ac.in"
-        }
-      ],
+      "scholarships": [],
       "official": "https://gate2027.iitm.ac.in/",
       "official_notification_link": "https://gate2027.iitm.ac.in/important_dates",
       "date_ids": [
@@ -2445,12 +2347,7 @@
           "weight": "35%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "Army Welfare Education Society",
-          "url": "https://www.awesindia.com/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://upsc.gov.in",
       "official_notification_link": "https://upsc.gov.in/pages/active-examinations",
       "date_ids": [
@@ -2485,12 +2382,7 @@
           "weight": "35%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "Army Welfare Education Society",
-          "url": "https://www.awesindia.com/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://upsc.gov.in",
       "official_notification_link": "https://upsc.gov.in/pages/active-examinations",
       "date_ids": [
@@ -2568,16 +2460,7 @@
           "weight": "20%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "NAPS Apprenticeship Incentive",
-          "url": "https://www.apprenticeshipindia.gov.in/"
-        },
-        {
-          "name": "NSDC Skills Scholarship",
-          "url": "https://www.nsdcindia.org/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://ncvtmis.gov.in",
       "official_notification_link": "https://ncvtmis.gov.in/pages/Trainee/admissionNotice.aspx"
     },
@@ -2609,16 +2492,14 @@
           "weight": "30%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "CG State Agriculture Scholarship",
-          "url": "https://vyapam.cgstate.gov.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://cgssb.cgstate.gov.in",
       "official_notification_link": "https://cgssb.cgstate.gov.in",
       "date_ids": [
         "cgpat27"
+      ],
+      "scholarship_ids": [
+        "cg_postmatric"
       ]
     },
     {
@@ -2651,12 +2532,7 @@
           "weight": "30%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "CG Civil Services Institute Free Coaching",
-          "url": "https://cgpsc.choice.gov.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://psc.cg.gov.in",
       "official_notification_link": "https://psc.cg.gov.in",
       "date_ids": [
@@ -2766,16 +2642,17 @@
           "weight": "34%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "CG State Scholarship for Technical Education",
-          "url": "https://scholarships.gov.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://cgssb.cgstate.gov.in",
       "official_notification_link": "https://cgssb.cgstate.gov.in",
       "date_ids": [
         "cgpet27"
+      ],
+      "scholarship_ids": [
+        "cg_postmatric",
+        "pragati",
+        "saksham",
+        "pmusp"
       ]
     },
     {
@@ -2906,12 +2783,7 @@
           "weight": "15%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "MPSC Free Coaching (Rajyaseva Purvpariksha)",
-          "url": "https://mpsc.gov.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://mpsc.gov.in",
       "official_notification_link": "https://mpsc.gov.in/downloadFile"
     },
@@ -3064,18 +2936,12 @@
           "weight": "10%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "DU SC/ST Fee Concession",
-          "url": "https://du.ac.in"
-        },
-        {
-          "name": "Central Sector Scholarship",
-          "url": "https://scholarships.gov.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://du.ac.in",
-      "official_notification_link": "https://du.ac.in/index.php?page=admissions"
+      "official_notification_link": "https://du.ac.in/index.php?page=admissions",
+      "scholarship_ids": [
+        "pmusp"
+      ]
     },
     {
       "id": "dl_delhi_police",
@@ -3147,12 +3013,7 @@
           "weight": "50%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "IPU Merit Scholarship",
-          "url": "https://ipu.ac.in"
-        }
-      ],
+      "scholarships": [],
       "official": "https://ipu.ac.in",
       "official_notification_link": "https://ipu.ac.in/admissions"
     },
@@ -3190,14 +3051,12 @@
           "weight": "30%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "NSP Post-Matric Scholarship",
-          "url": "https://scholarships.gov.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://delhi.gov.in",
-      "official_notification_link": "https://health.delhigovt.nic.in"
+      "official_notification_link": "https://health.delhigovt.nic.in",
+      "scholarship_ids": [
+        "pmusp"
+      ]
     },
     {
       "id": "up_uppcl",
@@ -3272,12 +3131,7 @@
           "weight": "15%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "UP IAS Free Coaching (SC/ST/OBC)",
-          "url": "https://uppsc.up.nic.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://uppsc.up.nic.in",
       "official_notification_link": "https://uppsc.up.nic.in/pub_notice.aspx"
     },
@@ -3436,12 +3290,7 @@
           "weight": "15%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "KPSC Free Coaching (SC/ST)",
-          "url": "https://kpsc.kar.nic.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://kpsc.kar.nic.in",
       "official_notification_link": "https://kpsc.kar.nic.in/NewNotification.aspx"
     },
@@ -3805,12 +3654,7 @@
           "weight": "30%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "PM Scholarship for Agriculture (ICAR)",
-          "url": "https://icar.org.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://esb.mp.gov.in",
       "official_notification_link": "https://esb.mp.gov.in/e_default.html"
     },
@@ -4340,12 +4184,7 @@
           "weight": "34%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "Jharkhand Mukhyamantri Fellowship",
-          "url": "https://ekalyan.cgg.gov.in/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://jceceb.jharkhand.gov.in",
       "official_notification_link": "https://jceceb.jharkhand.gov.in/notifications.aspx"
     },
@@ -5297,12 +5136,7 @@
           "weight": "15%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "WB Minority Affairs Scholarship",
-          "url": "https://wbmdfcscholarship.com/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://pscwb.org.in",
       "official_notification_link": "https://pscwb.org.in/notification"
     },
@@ -5718,12 +5552,7 @@
           "weight": "34%"
         }
       ],
-      "scholarships": [
-        {
-          "name": "Anna University Scholarship (SC/ST)",
-          "url": "https://www.annauniv.edu/"
-        }
-      ],
+      "scholarships": [],
       "official": "https://www.tneaonline.org",
       "official_notification_link": "https://www.tneaonline.org"
     },

@@ -1,29 +1,340 @@
 {
-  "meta": { "last_checked": "2026-12-30", "session": "2026–27" },
+  "meta": {
+    "last_checked": "2027-01-01",
+    "session": "2026–27",
+    "note": "This is the ONE list of scholarships and supported loans for the whole site. Scholarship Finder, Career ROI, Exam Roadmap and Financing all read it by id. confidence: official = read on a government website; reported = as reported by news and scholarship sites. opens = when the form opened last time, so students know when to start checking."
+  },
   "schemes": [
-    { "id": "cg_postmatric", "name": "CG Post-Matric Scholarship", "by": "Government of Chhattisgarh", "type": "scholarship", "amount": "Depends on your course and whether you live in a hostel", "apply_end": "2026-12-30",
-      "rule": { "state": "CG", "categories": ["sc", "st", "obc"], "levels": ["diploma", "ug_tech", "ug_general", "pg"], "income_by_category": { "sc": 250000, "st": 250000, "obc": 100000 } },
-      "points": ["Family income up to ₹2.5 lakh a year for SC and ST, and up to ₹1 lakh for OBC.", "Class 11 and 12 students apply through a separate school portal."], "url": "https://postmatric-scholarship.cg.nic.in", "confidence": "reported" },
-    { "id": "pmusp", "name": "PM-USP Central Sector Scholarship", "by": "Ministry of Education", "type": "scholarship", "amount": "₹12,000 a year in graduation, ₹20,000 a year in post-graduation", "apply_end": "2026-12-31",
-      "rule": { "levels": ["ug_tech", "ug_general", "pg"], "income": 450000 },
-      "points": ["You need to be in the top 20 percentile of your Class 12 board.", "New forms are for first-year students. Others apply for renewal.", "Family income up to ₹4.5 lakh a year."], "url": "https://scholarships.gov.in/", "confidence": "official" },
-    { "id": "pragati", "name": "AICTE Pragati (for girls)", "by": "AICTE", "type": "scholarship", "amount": "₹50,000 a year", "apply_end": "2026-12-31",
-      "rule": { "levels": ["diploma", "ug_tech"], "girl": true, "income": 800000 },
-      "points": ["First year of a technical degree or diploma, or second year by lateral entry.", "Your college must be AICTE-approved.", "Up to two girls in one family. Family income up to ₹8 lakh a year."], "url": "https://scholarships.gov.in/", "confidence": "reported" },
-    { "id": "saksham", "name": "AICTE Saksham (students with disability)", "by": "AICTE", "type": "scholarship", "amount": "₹50,000 a year", "apply_end": "2026-12-31",
-      "rule": { "levels": ["diploma", "ug_tech"], "disability": true, "income": 800000 },
-      "points": ["Disability of 40% or more, with a valid certificate.", "Your college must be AICTE-approved.", "Family income up to ₹8 lakh a year."], "url": "https://scholarships.gov.in/", "confidence": "reported" },
-    { "id": "swanath", "name": "AICTE Swanath", "by": "AICTE", "type": "scholarship", "amount": "₹50,000 a year", "apply_end": "2026-12-31",
-      "rule": { "levels": ["diploma", "ug_tech"], "swanath": true, "income": 800000 },
-      "points": ["For orphans, students who lost a parent to Covid-19, and children of armed or central paramilitary forces personnel martyred in action.", "Family income up to ₹8 lakh a year."], "url": "https://scholarships.gov.in/", "confidence": "reported" },
-    { "id": "cg_loan", "name": "CG Higher Education Loan Interest Subsidy", "by": "Government of Chhattisgarh", "type": "loan", "amount": "Loan up to ₹4 lakh at 1% interest, or interest-free in Maoist-affected districts", 
-      "rule": { "state": "CG", "levels": ["diploma", "ug_tech", "pg"], "income": 200000 },
-      "points": ["For 35 technical and professional courses, studied in Chhattisgarh.", "Family income up to ₹2 lakh a year.", "These rules were announced in August 2024. Ask your college or the Technical Education Department if they are still the same.", "This is a loan. You must repay it."], "url": "https://theprint.in/india/chhattisgarh-students-from-poor-families-in-naxal-hit-areas-to-get-interest-free-education-loan/2244451/", "link_label": "Read the news report", "confidence": "reported" },
-    { "id": "pm_vidyalaxmi", "name": "PM Vidyalaxmi Education Loan", "by": "Ministry of Education", "type": "loan", "amount": "3% interest support on loans up to ₹10 lakh, during the course and one year after",
-      "rule": { "levels": ["ug_tech", "ug_general", "pg"], "income": 800000 },
-      "points": ["Only for admission on merit to colleges on the scheme's quality list. Check that yours is listed.", "Not available if you already get another government scholarship or fee refund.", "Family income up to ₹8 lakh a year for the interest support.", "This is a loan. You must repay it."], "url": "https://www.myscheme.gov.in/schemes/pmvs", "confidence": "official" },
-    { "id": "csis", "name": "Full interest subsidy (PM-USP CSIS)", "by": "Ministry of Education", "type": "loan", "amount": "Government pays the interest on loans up to ₹10 lakh during the course and one year after",
-      "rule": { "levels": ["ug_tech", "pg"], "income": 450000 },
-      "points": ["For technical and professional courses at approved colleges.", "Family income up to ₹4.5 lakh a year.", "This is a loan. You must repay it."], "url": "https://www.myscheme.gov.in/schemes/pmvs", "confidence": "official" }
+    {
+      "id": "cg_postmatric",
+      "name": "CG Post-Matric Scholarship",
+      "by": "Government of Chhattisgarh",
+      "type": "scholarship",
+      "amount": "Depends on your course and whether you live in a hostel",
+      "apply_end": "2026-12-30",
+      "rule": {
+        "state": "CG",
+        "categories": [
+          "sc",
+          "st",
+          "obc"
+        ],
+        "levels": [
+          "diploma",
+          "ug_tech",
+          "ug_general",
+          "pg"
+        ],
+        "income_by_category": {
+          "sc": 250000,
+          "st": 250000,
+          "obc": 100000
+        }
+      },
+      "points": [
+        "Family income up to ₹2.5 lakh a year for SC and ST, and up to ₹1 lakh for OBC.",
+        "Class 11 and 12 students apply through a separate school portal."
+      ],
+      "url": "https://postmatric-scholarship.cg.nic.in",
+      "confidence": "reported",
+      "opens": "Renewal forms opened on 20 June and new forms on 1 August in 2026."
+    },
+    {
+      "id": "pmusp",
+      "name": "PM-USP Central Sector Scholarship",
+      "by": "Ministry of Education",
+      "type": "scholarship",
+      "amount": "₹12,000 a year in graduation, ₹20,000 a year in post-graduation",
+      "apply_end": "2026-12-31",
+      "rule": {
+        "levels": [
+          "ug_tech",
+          "ug_general",
+          "pg"
+        ],
+        "income": 450000
+      },
+      "points": [
+        "You need to be in the top 20 percentile of your Class 12 board.",
+        "New forms are for first-year students. Others apply for renewal.",
+        "Family income up to ₹4.5 lakh a year."
+      ],
+      "url": "https://scholarships.gov.in/",
+      "confidence": "official",
+      "opens": "The National Scholarship Portal opened on 1 June in 2026."
+    },
+    {
+      "id": "pragati",
+      "name": "AICTE Pragati (for girls)",
+      "by": "AICTE",
+      "type": "scholarship",
+      "amount": "₹50,000 a year",
+      "apply_end": "2026-12-31",
+      "rule": {
+        "levels": [
+          "diploma",
+          "ug_tech"
+        ],
+        "girl": true,
+        "income": 800000
+      },
+      "points": [
+        "First year of a technical degree or diploma, or second year by lateral entry.",
+        "Your college must be AICTE-approved.",
+        "Up to two girls in one family. Family income up to ₹8 lakh a year."
+      ],
+      "url": "https://scholarships.gov.in/",
+      "confidence": "reported",
+      "opens": "The National Scholarship Portal opened on 1 June in 2026."
+    },
+    {
+      "id": "saksham",
+      "name": "AICTE Saksham (students with disability)",
+      "by": "AICTE",
+      "type": "scholarship",
+      "amount": "₹50,000 a year",
+      "apply_end": "2026-12-31",
+      "rule": {
+        "levels": [
+          "diploma",
+          "ug_tech"
+        ],
+        "disability": true,
+        "income": 800000
+      },
+      "points": [
+        "Disability of 40% or more, with a valid certificate.",
+        "Your college must be AICTE-approved.",
+        "Family income up to ₹8 lakh a year."
+      ],
+      "url": "https://scholarships.gov.in/",
+      "confidence": "reported",
+      "opens": "The National Scholarship Portal opened on 1 June in 2026."
+    },
+    {
+      "id": "swanath",
+      "name": "AICTE Swanath",
+      "by": "AICTE",
+      "type": "scholarship",
+      "amount": "₹50,000 a year",
+      "apply_end": "2026-12-31",
+      "rule": {
+        "levels": [
+          "diploma",
+          "ug_tech"
+        ],
+        "swanath": true,
+        "income": 800000
+      },
+      "points": [
+        "For orphans, students who lost a parent to Covid-19, and children of armed or central paramilitary forces personnel martyred in action.",
+        "Family income up to ₹8 lakh a year."
+      ],
+      "url": "https://scholarships.gov.in/",
+      "confidence": "reported",
+      "opens": "The National Scholarship Portal opened on 1 June in 2026."
+    },
+    {
+      "id": "cg_bpl",
+      "name": "CG BPL Scholarship for college students",
+      "by": "Higher Education Department, Chhattisgarh",
+      "type": "scholarship",
+      "amount": "₹300 a month in graduation, ₹500 a month in post-graduation",
+      "rule": {
+        "state": "CG",
+        "levels": [
+          "ug_general",
+          "pg"
+        ]
+      },
+      "points": [
+        "Your parent or guardian must have a BPL card.",
+        "You must study in a government college under the Higher Education Department.",
+        "You cannot get it together with any other scholarship. Compare the amounts and choose one."
+      ],
+      "opens": "Ask your college office when its form opens.",
+      "url": "https://www.myscheme.gov.in/schemes/bplscs",
+      "confidence": "official"
+    },
+    {
+      "id": "cg_outside_engg",
+      "name": "CG scholarship for engineering outside the state",
+      "by": "Technical Education Department, Chhattisgarh",
+      "type": "scholarship",
+      "amount": "₹2,000 a month",
+      "rule": {
+        "state": "CG",
+        "levels": [
+          "ug_tech"
+        ]
+      },
+      "points": [
+        "You must be a native resident of Chhattisgarh.",
+        "Only for engineering degrees in recognised colleges outside Chhattisgarh.",
+        "Ask the Technical Education Department if it is open this year."
+      ],
+      "url": "https://www.myscheme.gov.in/schemes/sfcssots",
+      "confidence": "official"
+    },
+    {
+      "id": "yasasvi_college",
+      "name": "PM YASASVI Top Class College Education",
+      "by": "Ministry of Social Justice and Empowerment",
+      "type": "scholarship",
+      "amount": "Full tuition fee up to a limit, and living expenses",
+      "rule": {
+        "levels": [
+          "ug_tech",
+          "ug_general",
+          "pg"
+        ],
+        "categories": [
+          "obc"
+        ],
+        "income": 250000
+      },
+      "points": [
+        "For OBC, EBC and DNT students. If you are EBC or DNT, check this one too.",
+        "Only for colleges on the scheme's list, such as IITs, NLUs, AIIMS and IIMs.",
+        "Family income up to ₹2.5 lakh a year."
+      ],
+      "opens": "The National Scholarship Portal opened on 1 June in 2026.",
+      "url": "https://www.myscheme.gov.in/schemes/pm-yasasvitcceobcebcdnts",
+      "confidence": "official"
+    },
+    {
+      "id": "inspire_she",
+      "name": "INSPIRE Scholarship (SHE) for science",
+      "by": "Department of Science and Technology",
+      "type": "scholarship",
+      "amount": "₹80,000 a year",
+      "apply_end": "2026-12-07",
+      "rule": {
+        "levels": [
+          "ug_general"
+        ]
+      },
+      "points": [
+        "For B.Sc., B.S. and integrated M.Sc. students in basic science, such as Physics, Chemistry, Maths or Biology.",
+        "You need to be in the top 1% of your Class 12 board, or have a high rank in JEE or NEET.",
+        "12,000 students are chosen each year."
+      ],
+      "opens": "The form opened on 7 November in 2026.",
+      "url": "https://online-inspire.gov.in/",
+      "confidence": "reported"
+    },
+    {
+      "id": "reliance_ug",
+      "name": "Reliance Foundation Undergraduate Scholarship",
+      "by": "Reliance Foundation (private)",
+      "type": "scholarship",
+      "amount": "Up to ₹2 lakh over the whole degree",
+      "apply_end": "2026-10-05",
+      "rule": {
+        "levels": [
+          "ug_tech",
+          "ug_general"
+        ]
+      },
+      "points": [
+        "For first-year students in a full-time degree, in any stream.",
+        "At least 60% in Class 12. There is also a family income limit, so check it on the website.",
+        "You must take an online aptitude test. There is no fee."
+      ],
+      "opens": "The form opened on 14 August in 2026.",
+      "url": "https://www.scholarships.reliancefoundation.org",
+      "confidence": "reported"
+    },
+    {
+      "id": "coal_wards",
+      "name": "Coal India scholarship (includes SECL)",
+      "by": "Coal India Limited",
+      "type": "scholarship",
+      "amount": "Cash awards for top board marks, and help with fees in technical and medical colleges",
+      "rule": {
+        "levels": [
+          "diploma",
+          "ug_tech"
+        ],
+        "state": "CG"
+      },
+      "points": [
+        "Only for children of Coal India employees, such as SECL staff.",
+        "The cash award needs 90% or more in Class 10 or 12 boards.",
+        "Your parent applies through their welfare office. Ask there for this year's amount and last date."
+      ],
+      "url": "https://www.coal.nic.in/sites/default/files/2026-02/chap8AnnualReport2026en.pdf",
+      "link_label": "Read the annual report",
+      "confidence": "official"
+    },
+    {
+      "id": "cg_loan",
+      "name": "CG Higher Education Loan Interest Subsidy",
+      "by": "Government of Chhattisgarh",
+      "type": "loan",
+      "amount": "Loan up to ₹4 lakh at 1% interest, or interest-free in Maoist-affected districts",
+      "rule": {
+        "state": "CG",
+        "levels": [
+          "diploma",
+          "ug_tech",
+          "pg"
+        ],
+        "income": 200000
+      },
+      "points": [
+        "For 35 technical and professional courses, studied in Chhattisgarh.",
+        "Family income up to ₹2 lakh a year.",
+        "These rules were announced in August 2024. Ask your college or the Technical Education Department if they are still the same.",
+        "This is a loan. You must repay it."
+      ],
+      "url": "https://theprint.in/india/chhattisgarh-students-from-poor-families-in-naxal-hit-areas-to-get-interest-free-education-loan/2244451/",
+      "link_label": "Read the news report",
+      "confidence": "reported"
+    },
+    {
+      "id": "pm_vidyalaxmi",
+      "name": "PM Vidyalaxmi Education Loan",
+      "by": "Ministry of Education",
+      "type": "loan",
+      "amount": "3% interest support on loans up to ₹10 lakh, during the course and one year after",
+      "rule": {
+        "levels": [
+          "ug_tech",
+          "ug_general",
+          "pg"
+        ],
+        "income": 800000
+      },
+      "points": [
+        "Only for admission on merit to colleges on the scheme's quality list. Check that yours is listed.",
+        "Not available if you already get another government scholarship or fee refund.",
+        "Family income up to ₹8 lakh a year for the interest support.",
+        "This is a loan. You must repay it."
+      ],
+      "url": "https://www.myscheme.gov.in/schemes/pmvs",
+      "confidence": "official"
+    },
+    {
+      "id": "csis",
+      "name": "Full interest subsidy (PM-USP CSIS)",
+      "by": "Ministry of Education",
+      "type": "loan",
+      "amount": "Government pays the interest on loans up to ₹10 lakh during the course and one year after",
+      "rule": {
+        "levels": [
+          "ug_tech",
+          "pg"
+        ],
+        "income": 450000
+      },
+      "points": [
+        "For technical and professional courses at approved colleges.",
+        "Family income up to ₹4.5 lakh a year.",
+        "This is a loan. You must repay it."
+      ],
+      "url": "https://www.myscheme.gov.in/schemes/pmvs",
+      "confidence": "official"
+    }
   ]
 }

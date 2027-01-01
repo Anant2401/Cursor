@@ -873,6 +873,14 @@ async function loadPehchaanExamData() {
     var dates = null;
     try { dates = await (await fetch('../DB/pehchaan_deadlines.json', { cache: 'no-store' })).json(); } catch (errDates) {}
     PehchaanExamDates.apply(data.exams, dates);
+    try {
+      var aid = await (await fetch('../DB/pehchaan_scholarships.json', { cache: 'no-store' })).json(), aidById = {};
+      aid.schemes.forEach(function (x) { aidById[x.id] = x; });
+      data.exams.forEach(function (ex) {
+        var more = ((ex && ex.scholarship_ids) || []).map(function (k) { return aidById[k]; }).filter(Boolean).map(function (x) { return { name: x.name + ': ' + x.amount, url: x.url }; });
+        if (more.length) ex.scholarships = more.concat(ex.scholarships || []);
+      });
+    } catch (errAid) {}
     if (dates && dates.meta && dates.meta.last_checked) data.last_updated_global = dates.meta.last_checked;
     (data.exams || []).forEach(function (ex) {
       if (ex && ex.date_awaited) ex.status = 'check';
@@ -1536,7 +1544,7 @@ function buildTimeline(exams) {
           html += '<li>' + nm + '</li>';
         }
       });
-      html += '</ul></div>';
+      html += '</ul><a href="pehchaan_scholarship_finder.html" style="font-size:12px;font-weight:600;color:var(--teal-dark);">See which scholarships fit you →</a></div>';
     }
     html += '</div></div>';
   });

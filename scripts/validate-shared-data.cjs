@@ -49,5 +49,17 @@ for (const r of read("DB/pehchaan_private_sector_roles.json").roles) {
   if (Math.max(...n) > a[1] * 1.5) errs.push(`private job ${r.private_role_id}: fresher pay is far above Salary Explorer`);
 }
 
+/* Scholarships: only pehchaan_scholarships.json describes them */
+const sch = new Map(read("DB/pehchaan_scholarships.json").schemes.map((s) => [s.id, s]));
+const useIds = (who, list) => (list || []).forEach((i) => { if (!sch.has(i)) errs.push(`${who}: scholarship "${i}" is not in pehchaan_scholarships.json`); });
+for (const e of ex.exams) useIds(`exam roadmap ${e.id || e.exam_id}`, e.scholarship_ids);
+for (const c of read("DB/pehchaan_career_roi_reality_bridge_data.json").careers) for (const p of c.education_paths) { useIds(`career roi ${c.id}/${p.id}`, p.scholarship_ids); if (p.financial_aid_ids) errs.push(`career roi ${c.id}/${p.id}: use scholarship_ids`); }
+const fin = read("DB/pehchaan_financing_reality_data.json"); useIds("financing", fin.scholarship_ids); useIds("financing", fin.loan_ids);
+const SAME = { sch_cg_postmatric: ["cg_postmatric"], sch_pmusp: ["pmusp"], sch_aicte: ["pragati", "saksham", "swanath"] };
+for (const i of dl.items) if (i.group === "scholarship") {
+  if (!SAME[i.id]) { errs.push(`deadlines ${i.id}: add it to SAME in scripts/validate-shared-data.cjs`); continue; }
+  for (const k of SAME[i.id]) if ((sch.get(k) || {}).apply_end !== i.apply_end) errs.push(`deadlines ${i.id}: last date differs from scholarship "${k}"`);
+}
+
 if (errs.length) { console.error("validate-shared-data: FAILED\n - " + errs.join("\n - ")); process.exit(1); }
 console.log(`validate-shared-data: OK (${used.size} exam dates shared)`);
